@@ -1,0 +1,5260 @@
+{
+  "folder": "og8wrDFlz15MmE5b",
+  "name": "Кунико",
+  "type": "character",
+  "img": "tokenizer/pc-images/kuniko.Avatar.webp?1796036850559",
+  "system": {
+    "usesDreadPowers": false,
+    "health": {
+      "max": 10,
+      "lethal": 8,
+      "aggravated": 10,
+      "value": 8,
+      "marked": "0,0,0,0,0,0,0,0,0,0"
+    },
+    "description": "<p>мельчешение постоянное, сидя на стуле внимание зачекал на телефоне белые нити светятся сквозь телефон заклинание 20 лет назад вызжена надпись [CLEAR] (белый шум заменяется на белые экраны и слышно писк) по радио играет старая передача</p><p>сунган индастрис (1995)главные враги (2003)тенсон (с милитехом) сунган друзья арасака</p><p></p><p></p><p>Акулис (спец охотник на людей, преследует тех кто нарушил табу, и приводит на суд с 10 лет в бизнесе у него 34 военных импланта он принес на суд 60 человек за последний квартал пол года работает</p><p></p><p>4 лифта в одном 110 в другом 80</p><p></p><p>они ищут - добровольцев для новых експерементальных имплантов откликнулось за все время 3 человека 1 из них густав монк (все висят)</p><p></p><p>заклинание дюрейшин 100 лет 2155 (сдавать кровь) 2075 (2025 начало</p>",
+    "notes": "одежда - Мини-юбка\nволосы - Торчащие/вьющиеся \nКольцо в носу\nЯпонец\nБанда кочевников \nродители Погибли в катастрофе\nв небольшой деревушки или поселке, далеко от города\nДружелюбный и отзывчивый\nНикого\nЛюбовь\nЛюди ненадежны. На них нельзя полагаться.\nИнструмент\nдруг брат или сестра (женщина)\n(мерит на 2 стиль боевой)\nкорпорат  мне должен \nдруг коллега (пизда) \nвраг (женщина) враг дества (просто не нравимся друг другу) она меня не любит ударит в спину (правительство против меня) \n\nВторая одержимость (с Gnosis 3): придумать\n",
+    "derivedTraits": {
+      "size": {
+        "value": 0,
+        "mod": 0
+      },
+      "speed": {
+        "value": 0,
+        "mod": 0
+      },
+      "defense": {
+        "value": 0,
+        "mod": 0
+      },
+      "armor": {
+        "value": 0,
+        "mod": 0
+      },
+      "ballistic": {
+        "value": 0,
+        "mod": 0
+      },
+      "initiativeMod": {
+        "value": 0,
+        "mod": 0
+      },
+      "perception": {
+        "value": 0,
+        "mod": 0
+      },
+      "health": {
+        "value": 0,
+        "mod": 0
+      },
+      "willpower": {
+        "value": 0,
+        "mod": 0
+      },
+      "stability": {
+        "value": 0,
+        "mod": 0
+      }
+    },
+    "generalModifiers": {
+      "allDicePools": {
+        "value": 0
+      },
+      "physicalDicePools": {
+        "value": 0
+      },
+      "socialDicePools": {
+        "value": 0
+      },
+      "mentalDicePools": {
+        "value": 0
+      }
+    },
+    "isNameKnown": false,
+    "isTypeKnown": false,
+    "isDead": false,
+    "potency": 1,
+    "attributes_physical": {
+      "strength": {
+        "value": 1
+      },
+      "dexterity": {
+        "value": 4
+      },
+      "stamina": {
+        "value": 2
+      }
+    },
+    "attributes_social": {
+      "presence": {
+        "value": 2
+      },
+      "manipulation": {
+        "value": 1
+      },
+      "composure": {
+        "value": 3
+      }
+    },
+    "attributes_mental": {
+      "intelligence": {
+        "value": 5
+      },
+      "wits": {
+        "value": 1
+      },
+      "resolve": {
+        "value": 3
+      }
+    },
+    "skills_physical": {
+      "athletics": {
+        "value": 0,
+        "specialties": [],
+        "isRote": false
+      },
+      "brawl": {
+        "value": 1,
+        "specialties": [],
+        "isRote": false
+      },
+      "drive": {
+        "value": 1,
+        "specialties": [],
+        "isRote": false
+      },
+      "firearms": {
+        "value": 0,
+        "specialties": [],
+        "isRote": false
+      },
+      "larceny": {
+        "value": 5,
+        "specialties": [
+          "Электронные замки"
+        ],
+        "isRote": false
+      },
+      "stealth": {
+        "value": 0,
+        "specialties": [],
+        "isRote": false
+      },
+      "survival": {
+        "value": 0,
+        "specialties": [],
+        "isRote": false
+      },
+      "weaponry": {
+        "value": 0,
+        "specialties": [],
+        "isRote": false
+      }
+    },
+    "skills_social": {
+      "animalKen": {
+        "value": 0,
+        "specialties": [],
+        "isRote": false
+      },
+      "empathy": {
+        "value": 0,
+        "specialties": [],
+        "isRote": false
+      },
+      "expression": {
+        "value": 0,
+        "specialties": [],
+        "isRote": false
+      },
+      "intimidation": {
+        "value": 0,
+        "specialties": [],
+        "isRote": false
+      },
+      "persuasion": {
+        "value": 1,
+        "specialties": [],
+        "isRote": false
+      },
+      "socialize": {
+        "value": 0,
+        "specialties": [],
+        "isRote": false
+      },
+      "streetwise": {
+        "value": 1,
+        "specialties": [],
+        "isRote": false
+      },
+      "subterfuge": {
+        "value": 2,
+        "specialties": [],
+        "isRote": false
+      }
+    },
+    "skills_mental": {
+      "academics": {
+        "value": 0,
+        "specialties": [],
+        "isRote": false
+      },
+      "computer": {
+        "value": 7,
+        "specialties": [
+          "Взлом ICE"
+        ],
+        "isRote": true
+      },
+      "crafts": {
+        "value": 0,
+        "specialties": [],
+        "isRote": true
+      },
+      "investigation": {
+        "value": 1,
+        "specialties": [],
+        "isRote": false
+      },
+      "medicine": {
+        "value": 2,
+        "specialties": [
+          "Кибертех"
+        ],
+        "isRote": false
+      },
+      "occult": {
+        "value": 2,
+        "specialties": [],
+        "isRote": false
+      },
+      "politics": {
+        "value": 0,
+        "specialties": [],
+        "isRote": false
+      },
+      "science": {
+        "value": 0,
+        "specialties": [],
+        "isRote": true
+      }
+    },
+    "age": 20,
+    "sex": "F/М",
+    "faction": "",
+    "virtue": "Любознательный",
+    "vice": "Высокомерный",
+    "beats": 0,
+    "experience": 0,
+    "progress": [
+      {
+        "name": "1",
+        "beats": 1,
+        "arcaneBeats": 0
+      },
+      {
+        "name": "найти друга",
+        "beats": 1,
+        "arcaneBeats": 0
+      },
+      {
+        "name": "драм провал",
+        "beats": 1,
+        "arcaneBeats": 0
+      },
+      {
+        "name": "конец партии",
+        "beats": 1,
+        "arcaneBeats": 0
+      },
+      {
+        "name": "проебланить",
+        "beats": 1,
+        "arcaneBeats": 0
+      },
+      {
+        "name": "спастись ",
+        "beats": 1,
+        "arcaneBeats": 0
+      },
+      {
+        "name": "конец прошлой сессиии",
+        "beats": 1,
+        "arcaneBeats": 0
+      },
+      {
+        "name": "сдался",
+        "beats": 1,
+        "arcaneBeats": 0
+      },
+      {
+        "name": "драм провал",
+        "beats": 1,
+        "arcaneBeats": 0
+      },
+      {
+        "name": "от дма",
+        "beats": 2,
+        "arcaneBeats": 0
+      },
+      {
+        "name": "конец сессиии",
+        "beats": 1,
+        "arcaneBeats": 0
+      }
+    ],
+    "willpower": {
+      "value": 3,
+      "max": 6
+    },
+    "aspirations": "Короткая: Пережить рейд\nКороткая: Узнать больше заклинании\nДолгосрочная: Попасть за черный заслон и вернуться\n\nдокементы на имя - Розита Лопес\n\nзапомнила важную песенку\n\n1\n2черный лед \n3файл черный лед\n4 стена (нету)\n5 узел управления\n6 черный лед\n7 узел безопасности (двери) (карты доступа передача данных и тд)\n8 лед\n9 ядро (обслуживания)\n\n(шестого 10, пятого 4, четвертого - 4, второго 2 первого один)\n\n",
+    "integrity": 2,
+    "scelestiType": "Rabashak",
+    "storedParadox": 0,
+    "patternParadox": 0,
+    "shadowName": "Миннето Бусолини",
+    "mage_traits": {
+      "gnosis": {
+        "value": 2
+      },
+      "wisdom": {
+        "value": 2
+      },
+      "joining": {
+        "value": 1
+      },
+      "activeSpellMaximum": {
+        "value": 0
+      }
+    },
+    "mana": {
+      "value": 10,
+      "max": 11
+    },
+    "arcaneBeats": 0,
+    "arcaneExperience": 0,
+    "obsessions": "Узнать, что на самом деле живёт в Цифровой Бездне и где находится последний сервер Антропик",
+    "nimbus": "Moros. Рядом с ним экраны на миг рябят и показывают обратную свастику, металл покрывается налётом, в воздухе пахнет озоном. \nTilt: окружающим кажется, что всё вокруг старое, сломанное и вот-вот откажет.",
+    "path": "Moros",
+    "order": "Free Council",
+    "legacy": "",
+    "arcana_gross": {
+      "forces": {
+        "value": 2,
+        "isInferior": false,
+        "isRuling": false,
+        "final": 2,
+        "isModified": false
+      },
+      "life": {
+        "value": 0,
+        "isInferior": false,
+        "isRuling": false,
+        "final": 0,
+        "isModified": false
+      },
+      "matter": {
+        "value": 3,
+        "isInferior": false,
+        "isRuling": true,
+        "final": 3,
+        "isModified": false
+      },
+      "space": {
+        "value": 0,
+        "isInferior": false,
+        "isRuling": false,
+        "final": 0,
+        "isModified": false
+      },
+      "time": {
+        "value": 1,
+        "isInferior": false,
+        "isRuling": false,
+        "final": 1,
+        "isModified": false
+      }
+    },
+    "arcana_subtle": {
+      "death": {
+        "value": 0,
+        "isInferior": false,
+        "isRuling": true,
+        "final": 0,
+        "isModified": false
+      },
+      "fate": {
+        "value": 0,
+        "isInferior": false,
+        "isRuling": false,
+        "final": 0,
+        "isModified": false
+      },
+      "mind": {
+        "value": 0,
+        "isInferior": false,
+        "isRuling": false,
+        "final": 0,
+        "isModified": false
+      },
+      "prime": {
+        "value": 0,
+        "isInferior": false,
+        "isRuling": false,
+        "final": 0,
+        "isModified": false
+      },
+      "spirit": {
+        "value": 0,
+        "isInferior": true,
+        "isRuling": false,
+        "final": 0,
+        "isModified": false
+      }
+    },
+    "clan": "",
+    "bloodline": "",
+    "covenant": "",
+    "family": "",
+    "vampireAge": 0,
+    "vampire_traits": {
+      "bloodPotency": {
+        "value": 0
+      },
+      "humanity": {
+        "value": 7
+      }
+    },
+    "touchstones_vampire": {
+      "1": "",
+      "2": "",
+      "3": "",
+      "4": "",
+      "5": "",
+      "6": "",
+      "7": "",
+      "8": "",
+      "9": "",
+      "10": ""
+    },
+    "vitae": {
+      "value": 0,
+      "max": 0
+    },
+    "banes": "",
+    "disciplines_common": {
+      "celerity": {
+        "value": 0,
+        "isClan": false
+      },
+      "resilience": {
+        "value": 0,
+        "isClan": false
+      },
+      "vigor": {
+        "value": 0,
+        "isClan": false
+      },
+      "animalism": {
+        "value": 0,
+        "isClan": false
+      },
+      "obfuscate": {
+        "value": 0,
+        "isClan": false
+      },
+      "cruac": {
+        "value": 0,
+        "isClan": false
+      }
+    },
+    "disciplines_unique": {
+      "auspex": {
+        "value": 0,
+        "isClan": false
+      },
+      "dominate": {
+        "value": 0,
+        "isClan": false
+      },
+      "majesty": {
+        "value": 0,
+        "isClan": false
+      },
+      "nightmare": {
+        "value": 0,
+        "isClan": false
+      },
+      "protean": {
+        "value": 0,
+        "isClan": false
+      },
+      "thebanSorcery": {
+        "value": 0,
+        "isClan": false
+      }
+    },
+    "disciplines_own": {},
+    "seeming": "",
+    "kith": "",
+    "court": "",
+    "trueFaeTitles": "",
+    "faeTitle": "",
+    "frailties": "",
+    "mienDescription": "",
+    "seemingBlessing": "",
+    "seemingCurse": "",
+    "kithBlessing": "",
+    "touchstones_changeling": {
+      "1": "",
+      "2": ""
+    },
+    "glamour": {
+      "value": 10,
+      "max": 10
+    },
+    "clarity": {
+      "value": 2,
+      "max": 2,
+      "severe": 2
+    },
+    "goblinDebt": {
+      "value": 10,
+      "max": 10
+    },
+    "changeling_traits": {
+      "wyrd": {
+        "value": 1
+      },
+      "mantle": {
+        "value": 1
+      }
+    },
+    "auspice": "",
+    "tribe": "",
+    "werewolf_traits": {
+      "primalUrge": {
+        "value": 1
+      },
+      "harmony": {
+        "value": 7
+      }
+    },
+    "werewolf_renown": {
+      "purity": {
+        "value": 0
+      },
+      "glory": {
+        "value": 0
+      },
+      "honor": {
+        "value": 0
+      },
+      "wisdom": {
+        "value": 0
+      },
+      "cunning": {
+        "value": 0
+      }
+    },
+    "essence": {
+      "value": 0,
+      "max": 10
+    },
+    "isDreaming": false,
+    "attributes_physical_dream": {
+      "power": {
+        "value": 0
+      }
+    },
+    "attributes_social_dream": {
+      "finesse": {
+        "value": 0
+      }
+    },
+    "attributes_mental_dream": {
+      "resistance": {
+        "value": 0
+      }
+    },
+    "dream_health": {
+      "max": 5,
+      "lethal": 5,
+      "aggravated": 5,
+      "value": 5
+    },
+    "incarnation": "",
+    "agenda": "",
+    "catalyst": "",
+    "aether": {
+      "value": 7,
+      "max": 10
+    },
+    "demon_traits": {
+      "primum": {
+        "value": 1
+      }
+    },
+    "cipher": "",
+    "cipherVisible": false,
+    "finalTruth": "",
+    "finalTruthVisible": false,
+    "cell": "",
+    "compact": "",
+    "conspiracy": "",
+    "theCode": "",
+    "hunter_traits": {
+      "advanced_armory": {
+        "value": 0
+      },
+      "benediction": {
+        "value": 0
+      },
+      "elixir": {
+        "value": 0
+      }
+    },
+    "touchstones_hunter": {
+      "1": "",
+      "2": "",
+      "3": "",
+      "4": "",
+      "5": "",
+      "6": "",
+      "7": "",
+      "8": "",
+      "9": "",
+      "10": ""
+    },
+    "geistId": "",
+    "burden": "",
+    "remembranceTraits": [],
+    "sineater_traits": {
+      "synergy": {
+        "value": 1
+      }
+    },
+    "touchstones_sineater": {
+      "1": "",
+      "2": "",
+      "3": "",
+      "4": "",
+      "5": "",
+      "6": "",
+      "7": "",
+      "8": "",
+      "9": "",
+      "10": ""
+    },
+    "plasm": {
+      "value": 10,
+      "max": 10
+    },
+    "haunts": {
+      "boneyard": {
+        "value": 0,
+        "hasAffinity": false
+      },
+      "caul": {
+        "value": 0,
+        "hasAffinity": false
+      },
+      "curse": {
+        "value": 0,
+        "hasAffinity": false
+      },
+      "dirge": {
+        "value": 0,
+        "hasAffinity": false
+      },
+      "marionette": {
+        "value": 0,
+        "hasAffinity": false
+      },
+      "memoria": {
+        "value": 0,
+        "hasAffinity": false
+      },
+      "oracle": {
+        "value": 0,
+        "hasAffinity": false
+      },
+      "rage": {
+        "value": 0,
+        "hasAffinity": false
+      },
+      "shroud": {
+        "value": 0,
+        "hasAffinity": false
+      },
+      "tomb": {
+        "value": 0,
+        "hasAffinity": false
+      },
+      "void": {
+        "value": 0,
+        "hasAffinity": false
+      },
+      "well": {
+        "value": 0,
+        "hasAffinity": false
+      }
+    },
+    "mummy_traits": {
+      "memory": {
+        "value": 3,
+        "max": 10
+      },
+      "sekhem": {
+        "value": 10,
+        "max": 10
+      }
+    },
+    "mummy_pillars": {
+      "ab": {
+        "value": 0,
+        "points": 0
+      },
+      "ba": {
+        "value": 0,
+        "points": 0
+      },
+      "ka": {
+        "value": 0,
+        "points": 0
+      },
+      "ren": {
+        "value": 0,
+        "points": 0
+      },
+      "sheut": {
+        "value": 0,
+        "points": 0
+      }
+    },
+    "deviantOrigin": "",
+    "deviantClade": "",
+    "deviantForms": "",
+    "isDevoted": false,
+    "deviant_traits": {
+      "acclimation": {
+        "value": 0
+      },
+      "stability": {
+        "major": 5,
+        "medium": 5,
+        "value": 5
+      }
+    },
+    "prometheanLineage": "",
+    "prometheanRefinement": "",
+    "prometheanRole": "",
+    "refinementCondition": "",
+    "journeyttr": "no",
+    "dateOfCreation": "",
+    "pandoranType": "",
+    "praecipitatusType": "",
+    "pandoranRank": 1,
+    "stolenPyros": 0,
+    "magnitude": 0,
+    "promethean_traits": {
+      "pilgrimage": {
+        "value": 1
+      },
+      "azoth": {
+        "value": 1
+      },
+      "pyros": {
+        "value": 5,
+        "max": 10
+      }
+    },
+    "characterType": "mage",
+    "characterVariant": "mage",
+    "lodge": "",
+    "touchstone_flesh": "",
+    "touchstone_spirit": "",
+    "kuruthTriggers": "",
+    "hunterAspect": "",
+    "auspiceBenefit": "",
+    "hunterCell": "",
+    "hunterCompact": "",
+    "hunterConspiracy": "",
+    "decree": "",
+    "guild": "",
+    "judge": "",
+    "mummy_touchstones": "",
+    "cult": {
+      "name": "",
+      "type": "conspiracy",
+      "virtue": "",
+      "vice": "",
+      "reach": null,
+      "grasp": null,
+      "beats": null,
+      "exp": null,
+      "doctrines": ""
+    }
+  },
+  "prototypeToken": {
+    "name": "Кунико",
+    "displayName": 0,
+    "actorLink": true,
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "texture": {
+      "src": "tokenizer/pc-images/kuniko.Token.webp?1796036850559",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false
+  },
+  "items": [
+    {
+      "name": "Hishu",
+      "type": "form",
+      "img": "systems/mta/icons/forms/Hishu.svg",
+      "system": {
+        "effects": [
+          {
+            "name": "derivedTraits.perception",
+            "value": 1,
+            "overFive": true
+          }
+        ],
+        "effectsActive": false,
+        "specialEffects": [],
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "description": "",
+        "description_short": "Sheep's Clothing",
+        "subname": "Human"
+      },
+      "_id": "gK4fXCQBGhuEC7Wb",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "Dalu",
+      "type": "form",
+      "img": "systems/mta/icons/forms/Dalu.svg",
+      "system": {
+        "effects": [
+          {
+            "name": "attributes_physical.strength",
+            "value": 1,
+            "overFive": true
+          },
+          {
+            "name": "attributes_physical.stamina",
+            "value": 1,
+            "overFive": true
+          },
+          {
+            "name": "attributes_social.manipulation",
+            "value": -1,
+            "overFive": true
+          },
+          {
+            "name": "derivedTraits.size",
+            "value": 1,
+            "overFive": true
+          },
+          {
+            "name": "derivedTraits.perception",
+            "value": 2,
+            "overFive": true
+          }
+        ],
+        "effectsActive": false,
+        "specialEffects": [],
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "description": "",
+        "description_short": "Teeth/Claws +0L\nDefense vs. Firearms\nMild Lunacy\nBadass Motherfucker",
+        "subname": "Near-Human"
+      },
+      "_id": "6wRqBreYBaoEeYPO",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "Gauru",
+      "type": "form",
+      "img": "systems/mta/icons/forms/Gauru.svg",
+      "system": {
+        "effects": [
+          {
+            "name": "attributes_physical.strength",
+            "value": 3,
+            "overFive": true
+          },
+          {
+            "name": "attributes_physical.dexterity",
+            "value": 1,
+            "overFive": true
+          },
+          {
+            "name": "attributes_physical.stamina",
+            "value": 2,
+            "overFive": true
+          },
+          {
+            "name": "derivedTraits.size",
+            "value": 2,
+            "overFive": true
+          },
+          {
+            "name": "derivedTraits.perception",
+            "value": 3,
+            "overFive": true
+          }
+        ],
+        "effectsActive": false,
+        "specialEffects": [],
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "description": "",
+        "description_short": "Teeth/Claws +2L\n(Initiative +3)\nDefense vs. Firearms\nFull Lunacy\nRegeneration\nRage\nPrimal Fear",
+        "subname": "Wolf-Man"
+      },
+      "_id": "tbgt2iUX1kXksAEg",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "Urshul",
+      "type": "form",
+      "img": "systems/mta/icons/forms/Urshul.svg",
+      "system": {
+        "effects": [
+          {
+            "name": "attributes_physical.strength",
+            "value": 2,
+            "overFive": true
+          },
+          {
+            "name": "attributes_physical.dexterity",
+            "value": 2,
+            "overFive": true
+          },
+          {
+            "name": "attributes_physical.stamina",
+            "value": 2,
+            "overFive": true
+          },
+          {
+            "name": "attributes_social.manipulation",
+            "value": -1,
+            "overFive": true
+          },
+          {
+            "name": "derivedTraits.size",
+            "value": 1,
+            "overFive": true
+          },
+          {
+            "name": "derivedTraits.speed",
+            "value": 3,
+            "overFive": true
+          },
+          {
+            "name": "derivedTraits.perception",
+            "value": 3,
+            "overFive": true
+          }
+        ],
+        "effectsActive": false,
+        "specialEffects": [],
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "description": "",
+        "description_short": "Teeth +2L/Claws +1L\nDefense vs. Firearms\nModerate Lunacy\nWeaken the Prey",
+        "subname": "Near-Wolf"
+      },
+      "_id": "DFebMfgn9KqFiob1",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "Urhan",
+      "type": "form",
+      "img": "systems/mta/icons/forms/Urhan.svg",
+      "system": {
+        "effects": [
+          {
+            "name": "attributes_physical.dexterity",
+            "value": 2,
+            "overFive": true
+          },
+          {
+            "name": "attributes_physical.stamina",
+            "value": 1,
+            "overFive": true
+          },
+          {
+            "name": "attributes_social.manipulation",
+            "value": -1,
+            "overFive": true
+          },
+          {
+            "name": "derivedTraits.size",
+            "value": -1,
+            "overFive": true
+          },
+          {
+            "name": "derivedTraits.speed",
+            "value": 3,
+            "overFive": true
+          },
+          {
+            "name": "derivedTraits.perception",
+            "value": 4,
+            "overFive": true
+          }
+        ],
+        "effectsActive": false,
+        "specialEffects": [],
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "description": "",
+        "description_short": "Teeth +1L\nChase Down",
+        "subname": "Wolf"
+      },
+      "_id": "zWhDYihcp4OTmz7J",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "Order Status: Свободный Совет",
+      "type": "merit",
+      "_id": "oCCxKr1vIWc7C6QN",
+      "img": "systems/mta/icons/placeholders/Merit.svg",
+      "system": {
+        "effects": [],
+        "effectsActive": true,
+        "specialEffects": [],
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "description": "<p>Статус в Свободном Совете ●.</p>",
+        "rating": 1
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100000,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "High Speech",
+      "type": "merit",
+      "_id": "JyMs4h7hSe4vg2V7",
+      "img": "systems/mta/icons/placeholders/Merit.svg",
+      "system": {
+        "effects": [],
+        "effectsActive": true,
+        "specialEffects": [
+          "highSpeech"
+        ],
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "description": "<p>Янтра: +2 куба к заклинанию. Нельзя рефлексивно, удлиняет время каста.</p>",
+        "rating": 1
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 200000,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "Mystery Cult Initiation: «Сабреддит Арча»",
+      "type": "merit",
+      "_id": "6a1PKvsLrgOQ3ntG",
+      "img": "systems/mta/icons/placeholders/Merit.svg",
+      "system": {
+        "effects": [],
+        "effectsActive": true,
+        "specialEffects": [],
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "description": "<p>Награды по уровням: ● Contacts; ●● Library (Computer); ●●● Professional Training ●●; ●●●● Hallow ●●●; ●●●●● Retainer ●●●.</p>",
+        "rating": 5
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 300000,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "[Культ ●] Contacts: подполье нетраннеров",
+      "type": "merit",
+      "_id": "i0Z0ALZcwNjKHeII",
+      "img": "systems/mta/icons/placeholders/Merit.svg",
+      "system": {
+        "effects": [],
+        "effectsActive": true,
+        "specialEffects": [],
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "description": "<p>Источник информации: подполье нетраннеров.</p>",
+        "rating": 1
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 400000,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "[Культ ●●] Library: Computer",
+      "type": "merit",
+      "_id": "Qr3XSFgJCkaCqnQK",
+      "img": "systems/mta/icons/placeholders/Merit.svg",
+      "system": {
+        "effects": [],
+        "effectsActive": true,
+        "specialEffects": [],
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "description": "<p>+1 ко всем продолжительным броскам Computer.</p>",
+        "rating": 1
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 500000,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "[Культ ●●●] Professional Training ●●: Нетраннер",
+      "type": "merit",
+      "_id": "yfylZ8EVeIz4J7ut",
+      "img": "systems/mta/icons/placeholders/Merit.svg",
+      "system": {
+        "effects": [],
+        "effectsActive": true,
+        "specialEffects": [],
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "description": "<p>Asset Skills: Computer, Crafts. ● Networking: Contacts ●● (нетраннеры). ●● Continuing Education: 9-again на броски Asset Skills.</p>",
+        "rating": 2
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 600000,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "[Культ ●●●●] Hallow ●●●: серверная культа",
+      "type": "merit",
+      "_id": "mglhJ1LcaEL4qPr0",
+      "img": "systems/mta/icons/placeholders/Merit.svg",
+      "system": {
+        "effects": [],
+        "effectsActive": true,
+        "specialEffects": [],
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "description": "<p>3 Маны в сутки; несобранная Мана копится в тассе.</p>",
+        "rating": 3
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 700000,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "[Культ ●●●●●] Retainer ●●●: риппердок культа",
+      "type": "merit",
+      "_id": "akShZ5PFyhPQF0zB",
+      "img": "systems/mta/icons/placeholders/Merit.svg",
+      "system": {
+        "effects": [],
+        "effectsActive": true,
+        "specialEffects": [],
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "description": "<p>Риппердок: 6 кубов на операции (Wits + Medicine (Кибертех)). Ставит импланты по правилу альтернативного приобретения.</p>",
+        "rating": 3
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 800000,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "[Имплант] Нейропроцессор + 7 опций       (9 RAM)",
+      "type": "merit",
+      "_id": "zCvLROOJwRIMGdNZ",
+      "img": "systems/mta/icons/placeholders/Merit.svg",
+      "system": {
+        "effects": [],
+        "effectsActive": true,
+        "specialEffects": [],
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "description": "<p>Ур. 4: база 1 + 3 за 7 опций (+1 за каждые две).</p><p>Опции: интерфейсные разъёмы + кибермодем-линк, Smartgun link, 5 чипов.</p>",
+        "rating": 4
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 900000,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "[Имплант] PowerAct Beta",
+      "type": "merit",
+      "_id": "6cwH00ylSe6fp7eJ",
+      "img": "systems/mta/icons/placeholders/Merit.svg",
+      "system": {
+        "effects": [
+          {
+            "name": "attributes_physical.strength",
+            "value": 3,
+            "overFive": true
+          }
+        ],
+        "effectsActive": true,
+        "specialEffects": [],
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "description": "<p>Ур. 2. Strength +3.</p>",
+        "rating": 2
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 1000000,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "[Имплант] Greffe cérébrale ×2",
+      "type": "merit",
+      "_id": "QFR6516za3rFwHOE",
+      "img": "systems/mta/icons/placeholders/Merit.svg",
+      "system": {
+        "effects": [
+          {
+            "name": "attributes_mental.intelligence",
+            "value": 2,
+            "overFive": true
+          },
+          {
+            "name": "attributes_mental.wits",
+            "value": 2,
+            "overFive": true
+          },
+          {
+            "name": "attributes_physical.strength",
+            "value": -1,
+            "overFive": true
+          }
+        ],
+        "effectsActive": true,
+        "specialEffects": [],
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "description": "<p>Ур. 2. Intelligence +2, Wits +2, Strength −1.</p>",
+        "rating": 2
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 1100000,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "[Имплант] Mentor Beta",
+      "type": "merit",
+      "_id": "kiuf6srtBk5JLCKk",
+      "img": "systems/mta/icons/placeholders/Merit.svg",
+      "system": {
+        "effects": [
+          {
+            "name": "attributes_mental.intelligence",
+            "value": 2,
+            "overFive": true
+          },
+          {
+            "name": "attributes_mental.wits",
+            "value": 1,
+            "overFive": true
+          }
+        ],
+        "effectsActive": true,
+        "specialEffects": [],
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "description": "<p>Ур. 2. Intelligence +2, Wits +1. В стрессе 1 шанс из 10 на припадок.</p>",
+        "rating": 2
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 1200000,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "[Имплант] Fastpath Beta",
+      "type": "merit",
+      "_id": "fDXevgy7QMVmNiP3",
+      "img": "systems/mta/icons/placeholders/Merit.svg",
+      "system": {
+        "effects": [
+          {
+            "name": "attributes_physical.dexterity",
+            "value": 2,
+            "overFive": true
+          }
+        ],
+        "effectsActive": true,
+        "specialEffects": [],
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "description": "<p>Ур. 1. Dexterity +2. Несовместим с Sandevistan и Kerenzikov.</p>",
+        "rating": 1
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 1300000,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "[Имплант] Néo-myéline",
+      "type": "merit",
+      "_id": "gMsDQKBIRVYycam6",
+      "img": "systems/mta/icons/placeholders/Merit.svg",
+      "system": {
+        "effects": [
+          {
+            "name": "attributes_physical.dexterity",
+            "value": 1,
+            "overFive": true
+          }
+        ],
+        "effectsActive": true,
+        "specialEffects": [],
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "description": "<p>Ур. 1. Dexterity +1.</p>",
+        "rating": 1
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 1400000,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "[Имплант] Muscle & Bone Lace III",
+      "type": "merit",
+      "_id": "wj4kBFVxYrRYd0PA",
+      "img": "systems/mta/icons/placeholders/Merit.svg",
+      "system": {
+        "effects": [
+          {
+            "name": "attributes_physical.stamina",
+            "value": 3,
+            "overFive": true
+          }
+        ],
+        "effectsActive": true,
+        "specialEffects": [],
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "description": "<p>Ур. 1. Stamina +3.</p>",
+        "rating": 1
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 1500000,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "ПК в руке— Клауд-Код (Orden Tool)",
+      "type": "yantra",
+      "_id": "EqevdOrR3HbiN3eY",
+      "img": "systems/mta/icons/placeholders/Yantra.svg",
+      "system": {
+        "description": "<p>Посвящённый инструмент: +1 куб, Парадокс −2.</p>",
+        "subtype": "tool",
+        "isDedicated": true,
+        "diceBonus": 1
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "H&K MPK-11 (смарт)",
+      "type": "firearm",
+      "_id": "f7LlQK67FtmsFd4S",
+      "img": "systems/mta/icons/placeholders/Firearm.svg",
+      "system": {
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "damage": 4,
+        "initiativeMod": -2,
+        "penetration": 0,
+        "noSuccessesToDamage": false,
+        "applyDefense": false,
+        "damageType": "lethal",
+        "autofireModes": [
+          "short",
+          "medium",
+          "long"
+        ],
+        "strengthReq": 2,
+        "traits": [],
+        "diceBonus": 2,
+        "size": 2,
+        "equipped": false,
+        "isMagical": false,
+        "magicType": "",
+        "magicClass": "",
+        "unlockAttribute": "",
+        "quantity": 1,
+        "durability": 2,
+        "structure": {
+          "value": 3,
+          "max": 3
+        },
+        "mana": {
+          "value": 0,
+          "max": 0
+        },
+        "description": "<p>Урон 4, бонус +2 (смартлинк), Инициатива −2. Автоогонь. 12mm, 30 патронов.</p>",
+        "availability": 3,
+        "effects": [],
+        "effectsActive": false,
+        "specialEffects": [],
+        "ranges": {
+          "short": 20,
+          "medium": 40,
+          "long": 80
+        },
+        "capacity": 30,
+        "magazine": {
+          "name": "New Ammo",
+          "type": "ammo",
+          "_id": "C05n3GyUF6gFxWNn",
+          "img": "systems/mta/icons/placeholders/Ammo.svg",
+          "system": {
+            "equipped": true,
+            "isMagical": false,
+            "magicType": "",
+            "magicClass": "",
+            "unlockAttribute": "",
+            "quantity": 30,
+            "durability": 1,
+            "structure": {
+              "value": 1,
+              "max": 1
+            },
+            "mana": {
+              "value": 0,
+              "max": 0
+            },
+            "description": "",
+            "availability": 2,
+            "cartridge": "12mm"
+          },
+          "effects": [],
+          "folder": null,
+          "sort": 0,
+          "ownership": {
+            "default": 0
+          },
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.367",
+            "systemId": "mta",
+            "systemVersion": "0.19.3",
+            "createdTime": 1795187450950,
+            "modifiedTime": 1795192188209,
+            "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        },
+        "cartridge": "12mm",
+        "clip": {
+          "value": 30,
+          "max": 30
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796044983371,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "Militech Arms Avenger (смарт)",
+      "type": "firearm",
+      "_id": "JYu6n22X633DpX5L",
+      "img": "systems/mta/icons/placeholders/Firearm.svg",
+      "system": {
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "damage": 2,
+        "initiativeMod": -1,
+        "penetration": 0,
+        "noSuccessesToDamage": false,
+        "applyDefense": false,
+        "damageType": "lethal",
+        "autofireModes": [
+          null,
+          null,
+          null
+        ],
+        "strengthReq": 2,
+        "traits": [],
+        "diceBonus": 2,
+        "size": 2,
+        "equipped": false,
+        "isMagical": false,
+        "magicType": "",
+        "magicClass": "",
+        "unlockAttribute": "",
+        "quantity": 1,
+        "durability": 2,
+        "structure": {
+          "value": 3,
+          "max": 3
+        },
+        "mana": {
+          "value": 0,
+          "max": 0
+        },
+        "description": "<p>Урон 2, бонус +2 (смартлинк), Инициатива −1. 9mm, 10 патронов. Скрытое ношение.</p>",
+        "availability": 3,
+        "effects": [],
+        "effectsActive": false,
+        "specialEffects": [],
+        "ranges": {
+          "short": 20,
+          "medium": 40,
+          "long": 80
+        },
+        "capacity": 10,
+        "magazine": {
+          "name": "New Ammo",
+          "type": "ammo",
+          "_id": "C05n3GyUF6gFxWNn",
+          "img": "systems/mta/icons/placeholders/Ammo.svg",
+          "system": {
+            "equipped": true,
+            "isMagical": false,
+            "magicType": "",
+            "magicClass": "",
+            "unlockAttribute": "",
+            "quantity": 10,
+            "durability": 1,
+            "structure": {
+              "value": 1,
+              "max": 1
+            },
+            "mana": {
+              "value": 0,
+              "max": 0
+            },
+            "description": "",
+            "availability": 2,
+            "cartridge": "9mm"
+          },
+          "effects": [],
+          "folder": null,
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.367",
+            "systemId": "mta",
+            "systemVersion": "0.19.3",
+            "createdTime": null,
+            "modifiedTime": 1795704932584,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "ownership": {
+            "default": 0
+          }
+        },
+        "cartridge": "9mm",
+        "clip": {
+          "value": 10,
+          "max": 10
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796044982960,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "Лёгкая бронекуртка (SP 14)",
+      "type": "armor",
+      "_id": "yUQOnc3ryOqEysBn",
+      "img": "systems/mta/icons/placeholders/Armor.svg",
+      "system": {
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "strengthReq": 1,
+        "traits": [],
+        "equipped": true,
+        "isMagical": false,
+        "magicType": "",
+        "magicClass": "",
+        "unlockAttribute": "",
+        "quantity": 1,
+        "durability": 2,
+        "structure": {
+          "value": 4,
+          "max": 4
+        },
+        "mana": {
+          "value": 0,
+          "max": 0
+        },
+        "description": "<p>Броня 2/2, без штрафов.</p>",
+        "availability": 2,
+        "effects": [],
+        "effectsActive": false,
+        "specialEffects": [],
+        "rating": 2,
+        "ballistic": 2,
+        "defenseMod": 0,
+        "speedMod": 0,
+        "coverage": {
+          "torso": true,
+          "arms": true,
+          "legs": true,
+          "head": true
+        },
+        "initiativeMod": 0
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796037027517,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "Кибердека нетраннера",
+      "type": "equipment",
+      "_id": "jbapOHkEzGzeCEwa",
+      "img": "systems/mta/icons/placeholders/Equipment.svg",
+      "system": {
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "diceBonus": 3,
+        "size": 1,
+        "equipped": true,
+        "isMagical": false,
+        "magicType": "",
+        "magicClass": "",
+        "unlockAttribute": "",
+        "quantity": 1,
+        "durability": 1,
+        "structure": {
+          "value": 2,
+          "max": 2
+        },
+        "mana": {
+          "value": 0,
+          "max": 0
+        },
+        "description": "<p>+3 к Computer при подключении через разъёмы.</p>",
+        "availability": 4,
+        "effects": [],
+        "effectsActive": false,
+        "specialEffects": []
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100000,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "Электронная отмычка (кодбрейкер)",
+      "type": "equipment",
+      "_id": "VrmJAF1CXISADWcG",
+      "img": "systems/mta/icons/placeholders/Equipment.svg",
+      "system": {
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "diceBonus": 2,
+        "size": 1,
+        "equipped": false,
+        "isMagical": false,
+        "magicType": "",
+        "magicClass": "",
+        "unlockAttribute": "",
+        "quantity": 1,
+        "durability": 1,
+        "structure": {
+          "value": 2,
+          "max": 2
+        },
+        "mana": {
+          "value": 0,
+          "max": 0
+        },
+        "description": "<p>+2 к Larceny на электронные замки.</p>",
+        "availability": 2,
+        "effects": [],
+        "effectsActive": false,
+        "specialEffects": []
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 200000,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "Набор риппердока",
+      "type": "equipment",
+      "_id": "NkO7rsVT7zvwX1uk",
+      "img": "systems/mta/icons/placeholders/Equipment.svg",
+      "system": {
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "diceBonus": 2,
+        "size": 1,
+        "equipped": false,
+        "isMagical": false,
+        "magicType": "",
+        "magicClass": "",
+        "unlockAttribute": "",
+        "quantity": 1,
+        "durability": 1,
+        "structure": {
+          "value": 2,
+          "max": 2
+        },
+        "mana": {
+          "value": 0,
+          "max": 0
+        },
+        "description": "<p>+2 к Medicine (Кибертех) на установку и ремонт имплантов.</p>",
+        "availability": 3,
+        "effects": [],
+        "effectsActive": false,
+        "specialEffects": []
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 300000,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "Набор техника",
+      "type": "equipment",
+      "_id": "lYeZuK2wxilBCx24",
+      "img": "systems/mta/icons/placeholders/Equipment.svg",
+      "system": {
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "diceBonus": 2,
+        "size": 1,
+        "equipped": false,
+        "isMagical": false,
+        "magicType": "",
+        "magicClass": "",
+        "unlockAttribute": "",
+        "quantity": 1,
+        "durability": 1,
+        "structure": {
+          "value": 2,
+          "max": 2
+        },
+        "mana": {
+          "value": 0,
+          "max": 0
+        },
+        "description": "<p>+2 к Crafts на ремонт, сборку и модификацию.</p>",
+        "availability": 2,
+        "effects": [],
+        "effectsActive": false,
+        "specialEffects": []
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 400000,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "Remote Control (Рот)",
+      "type": "spell",
+      "_id": "XYM0shZFdM4HEiu8",
+      "img": "systems/mta/icons/placeholders/Matter.svg",
+      "system": {
+        "arcanum": "matter",
+        "practice": "Compelling",
+        "primaryFactor": "Potency",
+        "withstand": "",
+        "level": 1,
+        "roteSkill": "Computer",
+        "creator": "",
+        "description": "<p>Управляешь механизмом или электроникой: включить, выключить, открыть, навести, двигать. Потенция — успехи для его действий. По импланту в живом человеке — штраф, равный уровню импланта.</p>",
+        "isRote": true,
+        "isPraxis": false,
+        "isInured": false,
+        "isBefouled": false,
+        "addons": []
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 2012500,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "Alter Conductivity (Рот)",
+      "type": "spell",
+      "_id": "TWQXCZEOwxnG7DaR",
+      "img": "systems/mta/icons/placeholders/Matter.svg",
+      "system": {
+        "arcanum": "matter",
+        "practice": "Weaving",
+        "primaryFactor": "Potency",
+        "withstand": "",
+        "level": 3,
+        "roteSkill": "Computer",
+        "creator": "",
+        "description": "<p>Меняет проводимость цели: вырубает электрические устройства и кибернетику (не биоварь).</p>",
+        "isRote": true,
+        "isPraxis": false,
+        "isInured": false,
+        "isBefouled": false,
+        "addons": []
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 2025000,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "Transmission (Рот)",
+      "type": "spell",
+      "_id": "WjRVFj5opeU0KtFJ",
+      "img": "systems/mta/icons/placeholders/Forces.svg",
+      "system": {
+        "arcanum": "forces",
+        "practice": "Ruling",
+        "primaryFactor": "Duration",
+        "withstand": "",
+        "level": 2,
+        "roteSkill": "Computer",
+        "creator": "",
+        "description": "<p>Захват сигнала: подмена данных, адресата, частоты.</p>",
+        "isRote": true,
+        "isPraxis": false,
+        "isInured": false,
+        "isBefouled": false,
+        "addons": []
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 2050000,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "Tune In (Праксис)",
+      "type": "spell",
+      "_id": "QuXOLQGerUP6UgVt",
+      "img": "systems/mta/icons/placeholders/Forces.svg",
+      "system": {
+        "arcanum": "forces",
+        "practice": "Knowing",
+        "primaryFactor": "Duration",
+        "withstand": "",
+        "level": 1,
+        "roteSkill": "",
+        "creator": "",
+        "description": "<p>Видишь и слышишь беспроводной трафик без оборудования.</p>",
+        "isRote": false,
+        "isPraxis": true,
+        "isInured": false,
+        "isBefouled": false,
+        "addons": []
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 1993750,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "Kinetic Blow",
+      "type": "spell",
+      "_id": "RmfyQK9abDCAAOOc",
+      "img": "systems/mta/icons/placeholders/Forces.svg",
+      "system": {
+        "arcanum": "forces",
+        "practice": "Ruling",
+        "primaryFactor": "Duration",
+        "withstand": "",
+        "level": 2,
+        "roteSkill": "",
+        "creator": "",
+        "description": "<p>Удары без оружия получают бонус оружия = Потенция (до 5) и наносят летальный урон. +1 Reach: Knocked Down. +1 Reach: Stunned. +1 Reach: работает на холодное оружие. +2 Reach: пули получают Armor Piercing = Потенция.</p>",
+        "isRote": false,
+        "isPraxis": false,
+        "isInured": false,
+        "isBefouled": false,
+        "addons": []
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 1946485,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "Machine Invisibility",
+      "type": "spell",
+      "_id": "1t3E9lh1OQltFylt",
+      "img": "systems/mta/icons/placeholders/Matter.svg",
+      "system": {
+        "arcanum": "matter",
+        "practice": "Veiling",
+        "primaryFactor": "Duration",
+        "withstand": "",
+        "level": 2,
+        "roteSkill": "",
+        "creator": "",
+        "description": "<p>Камеры, микрофоны, сенсоры и дроны не фиксируют цель.</p>",
+        "isRote": false,
+        "isPraxis": false,
+        "isInured": false,
+        "isBefouled": false,
+        "addons": []
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 1960157,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "Craftsman's Eye",
+      "type": "spell",
+      "_id": "Rcz5MQCjTYNWljTj",
+      "img": "systems/mta/icons/placeholders/Matter.svg",
+      "system": {
+        "arcanum": "matter",
+        "practice": "Knowing",
+        "primaryFactor": "Duration",
+        "withstand": "",
+        "level": 1,
+        "roteSkill": "",
+        "creator": "",
+        "description": "<p>Точный состав предмета: вес, плотность, материалы.</p><p>+1 Reach: всё, что спрятано внутри. +1 Reach: слабое место — Durability −1 за точку Потенции, пока предмет не починят.</p>",
+        "isRote": false,
+        "isPraxis": false,
+        "isInured": false,
+        "isBefouled": false,
+        "addons": []
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 1949219,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "Find the Balance",
+      "type": "spell",
+      "_id": "aKaB2F2I3RfLlQl5",
+      "img": "systems/mta/icons/placeholders/Matter.svg",
+      "system": {
+        "arcanum": "matter",
+        "practice": "Ruling",
+        "primaryFactor": "Duration",
+        "withstand": "",
+        "level": 2,
+        "roteSkill": "",
+        "creator": "",
+        "description": "<p>Инструмент, которому важны баланс и вес, даёт 9-again, пока действует заклинание. +1 Reach: 8-again.</p>",
+        "isRote": false,
+        "isPraxis": false,
+        "isInured": false,
+        "isBefouled": false,
+        "addons": []
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 1954688,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "Crucible (Рот)",
+      "type": "spell",
+      "_id": "yDOgv1YRb6J2IxrS",
+      "img": "systems/mta/icons/placeholders/Matter.svg",
+      "system": {
+        "arcanum": "matter",
+        "practice": "Perfecting",
+        "primaryFactor": "Potency",
+        "withstand": "",
+        "level": 3,
+        "roteSkill": "Computer",
+        "creator": "",
+        "description": "<p>Инструмент даёт 8-again на число бросков, равное Потенции.</p><p>+1 Reach и 1 Мана: качество рота на эти броски. Пока действует заклинание, 1 Мана даёт качество рота ещё на Потенцию бросков.</p>",
+        "isRote": true,
+        "isPraxis": false,
+        "isInured": false,
+        "isBefouled": false,
+        "addons": []
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 2100000,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "Nigredo and Albedo",
+      "type": "spell",
+      "_id": "5hPNIl59vfB06WiW",
+      "img": "systems/mta/icons/placeholders/Matter.svg",
+      "system": {
+        "arcanum": "matter",
+        "practice": "Fraying",
+        "primaryFactor": "Potency",
+        "withstand": "",
+        "level": 3,
+        "roteSkill": "",
+        "creator": "",
+        "description": "<p>Урон или ремонт объекта = Потенция. +1 Reach: игнорирует Durability.</p>",
+        "isRote": false,
+        "isPraxis": false,
+        "isInured": false,
+        "isBefouled": false,
+        "addons": []
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 1976563,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "Aegis",
+      "type": "spell",
+      "_id": "XeVPioYwT0Yt93nZ",
+      "img": "systems/mta/icons/placeholders/Matter.svg",
+      "system": {
+        "arcanum": "matter",
+        "practice": "Weaving",
+        "primaryFactor": "Duration",
+        "withstand": "",
+        "level": 3,
+        "roteSkill": "",
+        "creator": "",
+        "description": "<p>За каждый уровень Потенции: +1 к баллистической или общей броне надетой вещи, или −1 к её штрафу Защиты. +1 Reach: броня неуязвима к Armor Piercing. Главный фактор: Длительность.</p>",
+        "isRote": false,
+        "isPraxis": false,
+        "isInured": false,
+        "isBefouled": false,
+        "addons": [],
+        "isFavorite": false
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 1987500,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "Influence Electricity",
+      "type": "spell",
+      "_id": "IH1fh5XdGcAULxzH",
+      "img": "systems/mta/icons/placeholders/Forces.svg",
+      "system": {
+        "arcanum": "forces",
+        "practice": "Compelling",
+        "primaryFactor": "Duration",
+        "withstand": "",
+        "level": 1,
+        "roteSkill": "",
+        "creator": "",
+        "description": "<p>Включает и выключает приборы, даже под паролем. 1 Мана.</p>",
+        "isRote": false,
+        "isPraxis": false,
+        "isInured": false,
+        "isBefouled": false,
+        "addons": []
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 1921875,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "Control Electricity",
+      "type": "spell",
+      "_id": "HiZbiSeXU5mrbCHL",
+      "img": "systems/mta/icons/placeholders/Forces.svg",
+      "system": {
+        "arcanum": "forces",
+        "practice": "Ruling",
+        "primaryFactor": "Duration",
+        "withstand": "",
+        "level": 2,
+        "roteSkill": "",
+        "creator": "",
+        "description": "<p>Перенаправляет ток; дуга из проводки. 1 Мана.</p>",
+        "isRote": false,
+        "isPraxis": false,
+        "isInured": false,
+        "isBefouled": false,
+        "addons": []
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 1943750,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "Shaping",
+      "type": "spell",
+      "_id": "Q2I3SspdRJwUoTtR",
+      "img": "systems/mta/icons/placeholders/Matter.svg",
+      "system": {
+        "arcanum": "matter",
+        "practice": "Ruling",
+        "primaryFactor": "Potency",
+        "withstand": "Durability",
+        "level": 2,
+        "roteSkill": "",
+        "creator": "",
+        "description": "<p>+1 Reach: твёрдые тела. По оружию: −1 к бонусу и урону за уровень Потенции, при 0 оружие бесполезно.</p>",
+        "isRote": false,
+        "isPraxis": false,
+        "isInured": false,
+        "isBefouled": false,
+        "addons": []
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 1965625,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "Counterspell (Matter / Forces / Time)",
+      "type": "attainment",
+      "_id": "7LOyUvjO9Cx7rBYX",
+      "img": "systems/mta/icons/placeholders/Matter.svg",
+      "system": {
+        "effects": [],
+        "effectsActive": false,
+        "specialEffects": [],
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "description": "<p>Контрзаклинание против Matter, Forces, Time: Clash of Wills, Gnosis + Аркан.</p>",
+        "level": 1,
+        "arcanum": "matter",
+        "legacy": ""
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "Permanence",
+      "type": "attainment",
+      "_id": "KpTLxSJ8DN3PUajk",
+      "img": "systems/mta/icons/placeholders/Matter.svg",
+      "system": {
+        "effects": [],
+        "effectsActive": false,
+        "specialEffects": [],
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "description": "<p>1 Мана вместо Reach на Advanced Duration для заклинаний, где Материя — старший Аркан.</p>",
+        "level": 2,
+        "arcanum": "matter",
+        "legacy": ""
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "Mage Armor: Matter (ВКЛ)",
+      "type": "attainment",
+      "_id": "bpTVAxCQ4gaw6SUa",
+      "img": "systems/mta/icons/placeholders/Matter.svg",
+      "system": {
+        "effects": [
+          {
+            "name": "derivedTraits.armor",
+            "value": 3,
+            "overFive": true
+          }
+        ],
+        "effectsActive": false,
+        "specialEffects": [],
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "description": "<p>1 Мана, сцена: броня 3, неуязвима к Armor Piercing.</p>",
+        "level": 2,
+        "arcanum": "matter",
+        "legacy": ""
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796037047754,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "Бафф: Aegis на куртке (ВКЛ)",
+      "type": "attainment",
+      "_id": "jWwE7KgQBQMNoSi2",
+      "img": "systems/mta/icons/placeholders/Matter.svg",
+      "system": {
+        "effects": [
+          {
+            "name": "derivedTraits.armor",
+            "value": 3,
+            "overFive": true
+          },
+          {
+            "name": "derivedTraits.ballistic",
+            "value": 2,
+            "overFive": true
+          }
+        ],
+        "effectsActive": true,
+        "specialEffects": [],
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "description": "<p>Aegis П3 на куртке: общая броня +2, баллистическая +1, неуязвима к Armor Piercing.</p>",
+        "level": 3,
+        "arcanum": "matter",
+        "legacy": ""
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796037036063,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "Grounding",
+      "type": "attainment",
+      "_id": "mxQpBumi2Ye9xTbM",
+      "img": "systems/mta/icons/placeholders/Forces.svg",
+      "system": {
+        "effects": [],
+        "effectsActive": false,
+        "specialEffects": [],
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "description": "<p>1 Мана, рефлексивно, до конца сцены: квикхаки по тебе и ЭМИ по твоей электронике −2. Против магии — Clash of Wills, Gnosis + Forces.</p>",
+        "level": 2,
+        "arcanum": "forces",
+        "legacy": ""
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "New Ammo",
+      "type": "ammo",
+      "_id": "C05n3GyUF6gFxWNn",
+      "img": "systems/mta/icons/placeholders/Ammo.svg",
+      "system": {
+        "equipped": true,
+        "isMagical": false,
+        "magicType": "",
+        "magicClass": "",
+        "unlockAttribute": "",
+        "quantity": 100,
+        "durability": 1,
+        "structure": {
+          "value": 1,
+          "max": 1
+        },
+        "mana": {
+          "value": 0,
+          "max": 0
+        },
+        "description": "",
+        "availability": 2,
+        "cartridge": "9mm"
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "[Дека] Нетраннинг",
+      "type": "equipment",
+      "_id": "ws5e0asPQczzMf7Y",
+      "img": "systems/mta/icons/placeholders/Equipment.svg",
+      "system": {
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "diceBonus": 0,
+        "size": 0,
+        "equipped": true,
+        "isMagical": false,
+        "magicType": "",
+        "magicClass": "",
+        "unlockAttribute": "",
+        "quantity": 1,
+        "durability": 0,
+        "structure": {
+          "value": 0,
+          "max": 0
+        },
+        "mana": {
+          "value": 0,
+          "max": 0
+        },
+        "description": "<p><strong>Бросок:</strong> Int + Computer + бонус хака − защита цели. 9-again (Professional Training), включается в окне броска. Против ICE +1 (специализация «Взлом ICE»). Willpower: +3 куба.</p><p><strong>Защита цели:</strong> человек — Resolve (элита: ещё ICE 1–3); сеть здания — 0 / −2 / −4.</p><p><strong>Действие:</strong> любой хак — одно действие.</p><p><strong>RAM:</strong> запас 9 (бонус деки × 3). Каждый хак тратит RAM до броска; без нужного RAM хак не запустить. +1 RAM в начале каждого своего хода, полный запас после сцены. Текущий запас — количество у предмета «[Дека] RAM».</p><p><strong>1–4 успеха:</strong> эффект хака.</p><p><strong>5+ успехов (исключительный успех):</strong> эффект и бонус на выбор: второй хак сразу (оплачивается RAM отдельно), цель не замечает взлом или эффект длится дольше.</p><p><strong>0 успехов:</strong> ничего не происходит, RAM потрачен.</p><p><strong>Драматический провал:</strong> 1–3 летальных урона мимо брони или Condition «Засвечен». Случается при 1 на кубе шанса; обычный провал можно сделать драматическим и взять веху.</p><p><strong>Куб шанса:</strong> если пул опустился до 0 и ниже — 1 куб, успех только на 10.</p>",
+        "availability": 3,
+        "effects": [],
+        "effectsActive": false,
+        "specialEffects": []
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 500000,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "[Дека] RAM",
+      "type": "equipment",
+      "_id": "y7iWnWL3xupzLUt7",
+      "img": "systems/mta/icons/placeholders/Equipment.svg",
+      "system": {
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "diceBonus": 0,
+        "size": 0,
+        "equipped": true,
+        "isMagical": false,
+        "magicType": "",
+        "magicClass": "",
+        "unlockAttribute": "",
+        "quantity": 9,
+        "durability": 0,
+        "structure": {
+          "value": 0,
+          "max": 0
+        },
+        "mana": {
+          "value": 0,
+          "max": 0
+        },
+        "description": "<p><b>Запас RAM:</b> количество = текущий RAM, максимум 9. +1 в начале каждого своего хода, полный запас после сцены.</p>",
+        "availability": 3,
+        "effects": [],
+        "effectsActive": false,
+        "specialEffects": []
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 2300000,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "[Квикхак] Ping (1 RAM)",
+      "type": "equipment",
+      "_id": "p48FUMHSn6RyZYMN",
+      "img": "systems/mta/icons/placeholders/Equipment.svg",
+      "system": {
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "без броска",
+          "ignoreUnskilled": false
+        },
+        "diceBonus": 0,
+        "size": 0,
+        "equipped": true,
+        "isMagical": false,
+        "magicType": "",
+        "magicClass": "",
+        "unlockAttribute": "",
+        "quantity": 1,
+        "durability": 0,
+        "structure": {
+          "value": 0,
+          "max": 0
+        },
+        "mana": {
+          "value": 0,
+          "max": 0
+        },
+        "description": "<p><b>RAM:</b> 1</p><p><b>Бросок:</b> нет.</p><p><b>Эффект:</b> до конца сцены видишь всю электронику и людей с хромом вокруг, даже за стенами.</p><p><b>Дальше:</b> по целям, видимым через Ping, можно хакать без прямой видимости.</p>",
+        "availability": 3,
+        "effects": [],
+        "effectsActive": false,
+        "specialEffects": []
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 600000,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "[Квикхак] Sonic Shock (1 RAM)",
+      "type": "equipment",
+      "_id": "UNhuCjlDIygJXKZb",
+      "img": "systems/mta/icons/placeholders/Equipment.svg",
+      "system": {
+        "dicePool": {
+          "value": 3,
+          "attributes": [
+            "attributes_mental.intelligence",
+            "skills_mental.computer"
+          ],
+          "macro": "",
+          "comment": "9-again; − Resolve цели (элита: ещё ICE 1–3)",
+          "ignoreUnskilled": false
+        },
+        "diceBonus": 0,
+        "size": 0,
+        "equipped": true,
+        "isMagical": false,
+        "magicType": "",
+        "magicClass": "",
+        "unlockAttribute": "",
+        "quantity": 1,
+        "durability": 0,
+        "structure": {
+          "value": 0,
+          "max": 0
+        },
+        "mana": {
+          "value": 0,
+          "max": 0
+        },
+        "description": "<p><b>RAM:</b> 1</p><p><b>Бросок:</b> Int + Computer + 3 − Resolve цели (элита: ещё ICE 1–3). 9-again. Против ICE +1 (специализация).</p><p><b>Эффект:</b> Tilt Deafened (оба уха): −2 ко всем боевым броскам; броски, где нужен слух, — только куб шанса. Связь и вызов подмоги не работают.</p><p><b>5+ успехов:</b> эффект и бонус на выбор: второй хак сразу (оплачивается RAM отдельно), цель не замечает взлом или эффект длится дольше.</p>",
+        "availability": 3,
+        "effects": [],
+        "effectsActive": false,
+        "specialEffects": []
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 700000,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "[Квикхак] Reboot Optics (2 RAM)",
+      "type": "equipment",
+      "_id": "yLKpQDcmwtnIVh3L",
+      "img": "systems/mta/icons/placeholders/Equipment.svg",
+      "system": {
+        "dicePool": {
+          "value": 3,
+          "attributes": [
+            "attributes_mental.intelligence",
+            "skills_mental.computer"
+          ],
+          "macro": "",
+          "comment": "9-again; − Resolve цели (элита: ещё ICE 1–3)",
+          "ignoreUnskilled": false
+        },
+        "diceBonus": 0,
+        "size": 0,
+        "equipped": true,
+        "isMagical": false,
+        "magicType": "",
+        "magicClass": "",
+        "unlockAttribute": "",
+        "quantity": 1,
+        "durability": 0,
+        "structure": {
+          "value": 0,
+          "max": 0
+        },
+        "mana": {
+          "value": 0,
+          "max": 0
+        },
+        "description": "<p><b>RAM:</b> 2</p><p><b>Цель:</b> только с кибероптикой.</p><p><b>Бросок:</b> Int + Computer + 3 − Resolve цели (элита: ещё ICE 1–3). 9-again. Против ICE +1 (специализация).</p><p><b>Эффект:</b> Tilt Blinded (оба глаза): −5 ко всем броскам, где нужно зрение, включая атаки; цель теряет Защиту.</p><p><b>5+ успехов:</b> эффект и бонус на выбор: второй хак сразу (оплачивается RAM отдельно), цель не замечает взлом или эффект длится дольше.</p>",
+        "availability": 3,
+        "effects": [],
+        "effectsActive": false,
+        "specialEffects": []
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 950000,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "[Квикхак] Weapon Glitch (1 RAM)",
+      "type": "equipment",
+      "_id": "bL4aB3Y90DocGgcY",
+      "img": "systems/mta/icons/placeholders/Equipment.svg",
+      "system": {
+        "dicePool": {
+          "value": 3,
+          "attributes": [
+            "attributes_mental.intelligence",
+            "skills_mental.computer"
+          ],
+          "macro": "",
+          "comment": "9-again; − Resolve цели (элита: ещё ICE 1–3)",
+          "ignoreUnskilled": false
+        },
+        "diceBonus": 0,
+        "size": 0,
+        "equipped": true,
+        "isMagical": false,
+        "magicType": "",
+        "magicClass": "",
+        "unlockAttribute": "",
+        "quantity": 1,
+        "durability": 0,
+        "structure": {
+          "value": 0,
+          "max": 0
+        },
+        "mana": {
+          "value": 0,
+          "max": 0
+        },
+        "description": "<p><b>RAM:</b> 1</p><p><b>Цель:</b> огнестрел с электроникой.</p><p><b>Бросок:</b> Int + Computer + 3 − Resolve цели (элита: ещё ICE 1–3). 9-again. Против ICE +1 (специализация).</p><p><b>Эффект:</b> оружие цели не стреляет.</p><p><b>Снятие:</b> цель тратит действие на перезагрузку.</p><p><b>5+ успехов:</b> эффект и бонус на выбор: второй хак сразу (оплачивается RAM отдельно), цель не замечает взлом или эффект длится дольше.</p>",
+        "availability": 3,
+        "effects": [],
+        "effectsActive": false,
+        "specialEffects": []
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 900000,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "[Квикхак] Cripple Movement (2 RAM)",
+      "type": "equipment",
+      "_id": "ry0nGQY9xd8wmOov",
+      "img": "systems/mta/icons/placeholders/Equipment.svg",
+      "system": {
+        "dicePool": {
+          "value": 2,
+          "attributes": [
+            "attributes_mental.intelligence",
+            "skills_mental.computer"
+          ],
+          "macro": "",
+          "comment": "9-again; − Resolve цели (элита: ещё ICE 1–3)",
+          "ignoreUnskilled": false
+        },
+        "diceBonus": 0,
+        "size": 0,
+        "equipped": true,
+        "isMagical": false,
+        "magicType": "",
+        "magicClass": "",
+        "unlockAttribute": "",
+        "quantity": 1,
+        "durability": 0,
+        "structure": {
+          "value": 0,
+          "max": 0
+        },
+        "mana": {
+          "value": 0,
+          "max": 0
+        },
+        "description": "<p><b>RAM:</b> 2</p><p><b>Бросок:</b> Int + Computer + 2 − Resolve цели (элита: ещё ICE 1–3). 9-again. Против ICE +1 (специализация).</p><p><b>Эффект:</b> Tilt Leg Wrack (одна нога): Скорость вдвое, −2 к броскам с движением и к Защите.</p><p><b>5+ успехов:</b> обе ноги: цель падает и не может встать.</p>",
+        "availability": 3,
+        "effects": [],
+        "effectsActive": false,
+        "specialEffects": []
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 1000000,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "[Квикхак] Cyberware Malfunction (2 RAM)",
+      "type": "equipment",
+      "_id": "CdTKwShTsL6NiWSz",
+      "img": "systems/mta/icons/placeholders/Equipment.svg",
+      "system": {
+        "dicePool": {
+          "value": 2,
+          "attributes": [
+            "attributes_mental.intelligence",
+            "skills_mental.computer"
+          ],
+          "macro": "",
+          "comment": "9-again; − Resolve цели (элита: ещё ICE 1–3)",
+          "ignoreUnskilled": false
+        },
+        "diceBonus": 0,
+        "size": 0,
+        "equipped": true,
+        "isMagical": false,
+        "magicType": "",
+        "magicClass": "",
+        "unlockAttribute": "",
+        "quantity": 1,
+        "durability": 0,
+        "structure": {
+          "value": 0,
+          "max": 0
+        },
+        "mana": {
+          "value": 0,
+          "max": 0
+        },
+        "description": "<p><b>RAM:</b> 2</p><p><b>Цель:</b> один имплант.</p><p><b>Бросок:</b> Int + Computer + 2 − Resolve цели (элита: ещё ICE 1–3). 9-again. Против ICE +1 (специализация).</p><p><b>Эффект:</b> имплант выключен до конца сцены, его бонусы пропадают. Кибер-рука: Tilt Arm Wrack — цель роняет то, что держала.</p><p><b>5+ успехов:</b> эффект и бонус на выбор: второй хак сразу (оплачивается RAM отдельно), цель не замечает взлом или эффект длится дольше.</p>",
+        "availability": 3,
+        "effects": [],
+        "effectsActive": false,
+        "specialEffects": []
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 1100000,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "[Квикхак] Short Circuit (3 RAM)",
+      "type": "equipment",
+      "_id": "IcGOKGEmFOAhJkgH",
+      "img": "systems/mta/icons/placeholders/Equipment.svg",
+      "system": {
+        "dicePool": {
+          "value": 2,
+          "attributes": [
+            "attributes_mental.intelligence",
+            "skills_mental.computer"
+          ],
+          "macro": "",
+          "comment": "9-again; − Resolve цели (элита: ещё ICE 1–3)",
+          "ignoreUnskilled": false
+        },
+        "diceBonus": 0,
+        "size": 0,
+        "equipped": true,
+        "isMagical": false,
+        "magicType": "",
+        "magicClass": "",
+        "unlockAttribute": "",
+        "quantity": 1,
+        "durability": 0,
+        "structure": {
+          "value": 0,
+          "max": 0
+        },
+        "mana": {
+          "value": 0,
+          "max": 0
+        },
+        "description": "<p><b>RAM:</b> 3</p><p><b>Бросок:</b> Int + Computer + 2 − Resolve цели (элита: ещё ICE 1–3). 9-again. Против ICE +1 (специализация).</p><p><b>Урон:</b> летальный = половина успехов (округление вверх), минимум 2. Броня не защищает.</p><p><b>Эффект:</b> Tilt Stunned: цель теряет следующее действие, её Защита вдвое до её хода.</p><p><b>5+ успехов:</b> эффект и бонус на выбор: второй хак сразу (оплачивается RAM отдельно), цель не замечает взлом или эффект длится дольше.</p>",
+        "availability": 3,
+        "effects": [],
+        "effectsActive": false,
+        "specialEffects": []
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 1200000,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "[Квикхак] Overheat (2 RAM)",
+      "type": "equipment",
+      "_id": "pjGxJH4DDRxcecFt",
+      "img": "systems/mta/icons/placeholders/Equipment.svg",
+      "system": {
+        "dicePool": {
+          "value": 2,
+          "attributes": [
+            "attributes_mental.intelligence",
+            "skills_mental.computer"
+          ],
+          "macro": "",
+          "comment": "9-again; − Resolve цели (элита: ещё ICE 1–3)",
+          "ignoreUnskilled": false
+        },
+        "diceBonus": 0,
+        "size": 0,
+        "equipped": true,
+        "isMagical": false,
+        "magicType": "",
+        "magicClass": "",
+        "unlockAttribute": "",
+        "quantity": 1,
+        "durability": 0,
+        "structure": {
+          "value": 0,
+          "max": 0
+        },
+        "mana": {
+          "value": 0,
+          "max": 0
+        },
+        "description": "<p><b>RAM:</b> 2</p><p><b>Бросок:</b> Int + Computer + 2 − Resolve цели (элита: ещё ICE 1–3). 9-again. Против ICE +1 (специализация).</p><p><b>Эффект:</b> в начале каждого своего хода цель получает 2 летальных урона, броня не защищает.</p><p><b>Снятие:</b> цель тратит действие, чтобы остыть.</p><p><b>5+ успехов:</b> эффект и бонус на выбор: второй хак сразу (оплачивается RAM отдельно), цель не замечает взлом или эффект длится дольше.</p>",
+        "availability": 3,
+        "effects": [],
+        "effectsActive": false,
+        "specialEffects": []
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 925000,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "[Квикхак] Synapse Burnout (4 RAM)",
+      "type": "equipment",
+      "_id": "AZ8MnaNR5CbfRoUX",
+      "img": "systems/mta/icons/placeholders/Equipment.svg",
+      "system": {
+        "dicePool": {
+          "value": 1,
+          "attributes": [
+            "attributes_mental.intelligence",
+            "skills_mental.computer"
+          ],
+          "macro": "",
+          "comment": "9-again; − Resolve цели (элита: ещё ICE 1–3)",
+          "ignoreUnskilled": false
+        },
+        "diceBonus": 0,
+        "size": 0,
+        "equipped": true,
+        "isMagical": false,
+        "magicType": "",
+        "magicClass": "",
+        "unlockAttribute": "",
+        "quantity": 1,
+        "durability": 0,
+        "structure": {
+          "value": 0,
+          "max": 0
+        },
+        "mana": {
+          "value": 0,
+          "max": 0
+        },
+        "description": "<p><b>RAM:</b> 4</p><p><b>Бросок:</b> Int + Computer + 1 − Resolve цели (элита: ещё ICE 1–3). 9-again. Против ICE +1 (специализация).</p><p><b>Урон:</b> летальный = половина успехов (округление вверх) + 2. Броня не защищает.</p><p><b>5+ успехов:</b> эффект и бонус на выбор: второй хак сразу (оплачивается RAM отдельно), цель не замечает взлом или эффект длится дольше.</p>",
+        "availability": 3,
+        "effects": [],
+        "effectsActive": false,
+        "specialEffects": []
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 1250000,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "[Квикхак] Puppet (4 RAM)",
+      "type": "equipment",
+      "_id": "Dv9GbM6FwBo25dCU",
+      "img": "systems/mta/icons/placeholders/Equipment.svg",
+      "system": {
+        "dicePool": {
+          "value": 1,
+          "attributes": [
+            "attributes_mental.intelligence",
+            "skills_mental.computer"
+          ],
+          "macro": "",
+          "comment": "9-again; − Resolve цели (элита: ещё ICE 1–3)",
+          "ignoreUnskilled": false
+        },
+        "diceBonus": 0,
+        "size": 0,
+        "equipped": true,
+        "isMagical": false,
+        "magicType": "",
+        "magicClass": "",
+        "unlockAttribute": "",
+        "quantity": 1,
+        "durability": 0,
+        "structure": {
+          "value": 0,
+          "max": 0
+        },
+        "mana": {
+          "value": 0,
+          "max": 0
+        },
+        "description": "<p><b>RAM:</b> 4</p><p><b>Бросок:</b> Int + Computer + 1 − Resolve цели (элита: ещё ICE 1–3). 9-again. Против ICE +1 (специализация).</p><p><b>Эффект:</b> в следующий ход цели ты решаешь, что она делает и куда идёт.</p><p><b>Ограничение:</b> нельзя заставить цель убить себя.</p><p><b>5+ успехов:</b> эффект и бонус на выбор: второй хак сразу (оплачивается RAM отдельно), цель не замечает взлом или эффект длится дольше.</p>",
+        "availability": 3,
+        "effects": [],
+        "effectsActive": false,
+        "specialEffects": []
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 1500000,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "[Квикхак] System Reset (5 RAM)",
+      "type": "equipment",
+      "_id": "TlNKy2ubLtFAxby3",
+      "img": "systems/mta/icons/placeholders/Equipment.svg",
+      "system": {
+        "dicePool": {
+          "value": 1,
+          "attributes": [
+            "attributes_mental.intelligence",
+            "skills_mental.computer"
+          ],
+          "macro": "",
+          "comment": "9-again; − Resolve цели (элита: ещё ICE 1–3)",
+          "ignoreUnskilled": false
+        },
+        "diceBonus": 0,
+        "size": 0,
+        "equipped": true,
+        "isMagical": false,
+        "magicType": "",
+        "magicClass": "",
+        "unlockAttribute": "",
+        "quantity": 1,
+        "durability": 0,
+        "structure": {
+          "value": 0,
+          "max": 0
+        },
+        "mana": {
+          "value": 0,
+          "max": 0
+        },
+        "description": "<p><b>RAM:</b> 5</p><p><b>Бросок:</b> Int + Computer + 1 − Resolve цели (элита: ещё ICE 1–3). 9-again. Против ICE +1 (специализация).</p><p><b>Эффект:</b> Tilt Insensate: цель отключается до конца сцены.</p><p><b>Снятие:</b> любой урон будит цель; за 1 Willpower цель может действовать один ход.</p><p><b>5+ успехов:</b> эффект и бонус на выбор: второй хак сразу (оплачивается RAM отдельно), цель не замечает взлом или эффект длится дольше.</p>",
+        "availability": 3,
+        "effects": [],
+        "effectsActive": false,
+        "specialEffects": []
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 1600000,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "[Сеть] Взлом (1 RAM)",
+      "type": "equipment",
+      "_id": "t6AjZ70R8BAWVDbM",
+      "img": "systems/mta/icons/placeholders/Equipment.svg",
+      "system": {
+        "dicePool": {
+          "value": 4,
+          "attributes": [
+            "attributes_mental.intelligence",
+            "skills_mental.computer"
+          ],
+          "macro": "",
+          "comment": "9-again; − защита сети: 0 / −2 / −4 / −6 (на вайбах)",
+          "ignoreUnskilled": false
+        },
+        "diceBonus": 0,
+        "size": 0,
+        "equipped": true,
+        "isMagical": false,
+        "magicType": "",
+        "magicClass": "",
+        "unlockAttribute": "",
+        "quantity": 1,
+        "durability": 0,
+        "structure": {
+          "value": 0,
+          "max": 0
+        },
+        "mana": {
+          "value": 0,
+          "max": 0
+        },
+        "description": "<p><b>RAM:</b> 1</p><p><b>Бросок:</b> Int + Computer + 4 − защита сети (0 / −2 / −4 / −6). 9-again. Против ICE +1 (специализация).</p><p><b>Эффект:</b> входишь в сеть здания и видишь её карту: камеры, двери, турели, файлы, ICE.</p><p><b>Дальше:</b> в этой сети всё открыто для остальных сетевых действий.</p><p><b>5+ успехов:</b> эффект и бонус на выбор: второй хак сразу (оплачивается RAM отдельно), цель не замечает взлом или эффект длится дольше.</p>",
+        "availability": 3,
+        "effects": [],
+        "effectsActive": false,
+        "specialEffects": []
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 1700000,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "[Сеть] Контроль (2 RAM)",
+      "type": "equipment",
+      "_id": "EW9CYdnxofRAWyH7",
+      "img": "systems/mta/icons/placeholders/Equipment.svg",
+      "system": {
+        "dicePool": {
+          "value": 4,
+          "attributes": [
+            "attributes_mental.intelligence",
+            "skills_mental.computer"
+          ],
+          "macro": "",
+          "comment": "9-again; − защита сети: 0 / −2 / −4 / −6 (на вайбах)",
+          "ignoreUnskilled": false
+        },
+        "diceBonus": 0,
+        "size": 0,
+        "equipped": true,
+        "isMagical": false,
+        "magicType": "",
+        "magicClass": "",
+        "unlockAttribute": "",
+        "quantity": 1,
+        "durability": 0,
+        "structure": {
+          "value": 0,
+          "max": 0
+        },
+        "mana": {
+          "value": 0,
+          "max": 0
+        },
+        "description": "<p><b>RAM:</b> 2</p><p><b>Бросок:</b> Int + Computer + 4 − защита сети (0 / −2 / −4 / −6). 9-again. Против ICE +1 (специализация).</p><p><b>Эффект:</b> камеры, двери, лифты, свет, сигнализация, турели и дроны выполняют команды. Турели и дроны атакуют своим пулом.</p><p><b>5+ успехов:</b> эффект и бонус на выбор: второй хак сразу (оплачивается RAM отдельно), цель не замечает взлом или эффект длится дольше.</p>",
+        "availability": 3,
+        "effects": [],
+        "effectsActive": false,
+        "specialEffects": []
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 1950000,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "[Сеть] Добыча (1 RAM)",
+      "type": "equipment",
+      "_id": "IZHZSRfyr4d93oJy",
+      "img": "systems/mta/icons/placeholders/Equipment.svg",
+      "system": {
+        "dicePool": {
+          "value": 4,
+          "attributes": [
+            "attributes_mental.intelligence",
+            "skills_mental.computer"
+          ],
+          "macro": "",
+          "comment": "9-again; − защита сети: 0 / −2 / −4 / −6 (на вайбах)",
+          "ignoreUnskilled": false
+        },
+        "diceBonus": 0,
+        "size": 0,
+        "equipped": true,
+        "isMagical": false,
+        "magicType": "",
+        "magicClass": "",
+        "unlockAttribute": "",
+        "quantity": 1,
+        "durability": 0,
+        "structure": {
+          "value": 0,
+          "max": 0
+        },
+        "mana": {
+          "value": 0,
+          "max": 0
+        },
+        "description": "<p><b>RAM:</b> 1</p><p><b>Бросок:</b> Int + Computer + 4 − защита сети (0 / −2 / −4 / −6). 9-again. Против ICE +1 (специализация).</p><p><b>Эффект:</b> файл, коды доступа или деньги.</p><p><b>Condition Informed:</b> по теме файла. На связанном небоевом броске можно снять: провал станет 1 успехом, успех — исключительным.</p><p><b>5+ успехов:</b> эффект и бонус на выбор: второй хак сразу (оплачивается RAM отдельно), цель не замечает взлом или эффект длится дольше.</p>",
+        "availability": 3,
+        "effects": [],
+        "effectsActive": false,
+        "specialEffects": []
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 1900000,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "[Сеть] Вирус (3 RAM)",
+      "type": "equipment",
+      "_id": "IrlTjAi7P35bRkdm",
+      "img": "systems/mta/icons/placeholders/Equipment.svg",
+      "system": {
+        "dicePool": {
+          "value": 4,
+          "attributes": [
+            "attributes_mental.intelligence",
+            "skills_mental.computer"
+          ],
+          "macro": "",
+          "comment": "9-again; − защита сети: 0 / −2 / −4 / −6 (на вайбах)",
+          "ignoreUnskilled": false
+        },
+        "diceBonus": 0,
+        "size": 0,
+        "equipped": true,
+        "isMagical": false,
+        "magicType": "",
+        "magicClass": "",
+        "unlockAttribute": "",
+        "quantity": 1,
+        "durability": 0,
+        "structure": {
+          "value": 0,
+          "max": 0
+        },
+        "mana": {
+          "value": 0,
+          "max": 0
+        },
+        "description": "<p><b>RAM:</b> 3</p><p><b>Бросок:</b> Int + Computer + 4 − защита сети (0 / −2 / −4 / −6). 9-again. Против ICE +1 (специализация).</p><p><b>Эффект:</b> постоянное изменение в сети: турели не видят команду, камеры пишут пустоту, дверь всегда открыта.</p><p><b>Длительность:</b> пока вирус не найдут.</p><p><b>5+ успехов:</b> эффект и бонус на выбор: второй хак сразу (оплачивается RAM отдельно), цель не замечает взлом или эффект длится дольше.</p>",
+        "availability": 3,
+        "effects": [],
+        "effectsActive": false,
+        "specialEffects": []
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 2000000,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "[Сеть] Следы (1 RAM)",
+      "type": "equipment",
+      "_id": "ozr0MFdoi5ejEwn8",
+      "img": "systems/mta/icons/placeholders/Equipment.svg",
+      "system": {
+        "dicePool": {
+          "value": 4,
+          "attributes": [
+            "attributes_mental.intelligence",
+            "skills_mental.computer"
+          ],
+          "macro": "",
+          "comment": "9-again; − защита сети: 0 / −2 / −4 / −6 (на вайбах)",
+          "ignoreUnskilled": false
+        },
+        "diceBonus": 0,
+        "size": 0,
+        "equipped": true,
+        "isMagical": false,
+        "magicType": "",
+        "magicClass": "",
+        "unlockAttribute": "",
+        "quantity": 1,
+        "durability": 0,
+        "structure": {
+          "value": 0,
+          "max": 0
+        },
+        "mana": {
+          "value": 0,
+          "max": 0
+        },
+        "description": "<p><b>RAM:</b> 1</p><p><b>Бросок:</b> Int + Computer + 4 − защита сети (0 / −2 / −4 / −6). 9-again. Против ICE +1 (специализация).</p><p><b>Эффект:</b> никто не узнает, что ты был в сети и что там сделал.</p><p><b>5+ успехов:</b> эффект и бонус на выбор: второй хак сразу (оплачивается RAM отдельно), цель не замечает взлом или эффект длится дольше.</p>",
+        "availability": 3,
+        "effects": [],
+        "effectsActive": false,
+        "specialEffects": []
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 1925000,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "[Сеть] Бой в Сети (2 RAM)",
+      "type": "equipment",
+      "_id": "DsV0ODpC8olaW5Zj",
+      "img": "systems/mta/icons/placeholders/Equipment.svg",
+      "system": {
+        "dicePool": {
+          "value": 4,
+          "attributes": [
+            "attributes_mental.intelligence",
+            "skills_mental.computer"
+          ],
+          "macro": "",
+          "comment": "9-again; − защита сети: 0 / −2 / −4 / −6 (на вайбах)",
+          "ignoreUnskilled": false
+        },
+        "diceBonus": 0,
+        "size": 0,
+        "equipped": true,
+        "isMagical": false,
+        "magicType": "",
+        "magicClass": "",
+        "unlockAttribute": "",
+        "quantity": 1,
+        "durability": 0,
+        "structure": {
+          "value": 0,
+          "max": 0
+        },
+        "mana": {
+          "value": 0,
+          "max": 0
+        },
+        "description": "<p><b>RAM:</b> 2</p><p><b>Бросок:</b> Int + Computer + 4 − защита сети (0 / −2 / −4 / −6). 9-again. Против ICE +1 (специализация).</p><p><b>Цель:</b> вражеский нетраннер или ICE. ICE бросает Finesse + Resistance, урон идёт в его Corpus.</p><p><b>Урон:</b> летальный = разница успехов. По мозгу нетраннера — мимо брони.</p><p><b>5+ успехов:</b> эффект и бонус на выбор: второй хак сразу (оплачивается RAM отдельно), цель не замечает взлом или эффект длится дольше.</p>",
+        "availability": 3,
+        "effects": [],
+        "effectsActive": false,
+        "specialEffects": []
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 1975000,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "Divination",
+      "type": "spell",
+      "_id": "yadAq3kgbaXfgXJ0",
+      "img": "systems/mta/icons/placeholders/Time.svg",
+      "system": {
+        "arcanum": "time",
+        "practice": "Knowing",
+        "primaryFactor": "Potency",
+        "withstand": "",
+        "level": 1,
+        "roteSkill": "",
+        "creator": "",
+        "description": "<p>Наиболее вероятное будущее цели: вопросов = Потенция, ответы «да», «нет» или «неважно», вопросы общие. +1 Reach: конкретные вопросы и развёрнутые ответы.</p>",
+        "isRote": false,
+        "isPraxis": false,
+        "isInured": false,
+        "isBefouled": false,
+        "addons": []
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 1500000,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "Green Light / Red Light",
+      "type": "spell",
+      "_id": "Ombv8QsOnJxVoHGY",
+      "img": "systems/mta/icons/placeholders/Time.svg",
+      "system": {
+        "arcanum": "time",
+        "practice": "Compelling",
+        "primaryFactor": "Duration",
+        "withstand": "",
+        "level": 1,
+        "roteSkill": "",
+        "creator": "",
+        "description": "<p>Тайминг мелких событий вокруг цели. Плюсом: лифты, транспорт, светофоры, двери срабатывают вовремя. Минусом: всё, что может задержать цель, задерживает. Главный фактор: Длительность.</p>",
+        "isRote": false,
+        "isPraxis": false,
+        "isInured": false,
+        "isBefouled": false,
+        "addons": []
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 1600000,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "Momentary Flux",
+      "type": "spell",
+      "_id": "j1gGSJJC3isYI5dV",
+      "img": "systems/mta/icons/placeholders/Time.svg",
+      "system": {
+        "arcanum": "time",
+        "practice": "Knowing",
+        "primaryFactor": "Potency",
+        "withstand": "",
+        "level": 1,
+        "roteSkill": "",
+        "creator": "",
+        "description": "<p>Узнаёшь, принесёт цель пользу или вред в наиболее вероятном будущем: только «хорошо» или «плохо». +1 Reach: действуя по этой информации, +Потенция к Инициативе.</p>",
+        "isRote": false,
+        "isPraxis": false,
+        "isInured": false,
+        "isBefouled": false,
+        "addons": []
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 1700000,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "Perfect Timing (Праксис)",
+      "type": "spell",
+      "_id": "lkT5yj2H0jHzYlnG",
+      "img": "systems/mta/icons/placeholders/Time.svg",
+      "system": {
+        "arcanum": "time",
+        "practice": "Unveiling",
+        "primaryFactor": "Duration",
+        "withstand": "",
+        "level": 1,
+        "roteSkill": "",
+        "creator": "",
+        "description": "<p>Ход подготовки без движения и без Защиты: следующее обычное мгновенное действие получает +Потенция. Не работает на продолжительные действия и колдовство.</p>",
+        "isRote": false,
+        "isPraxis": true,
+        "isInured": false,
+        "isBefouled": false,
+        "addons": []
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 2000000,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "Postcognition",
+      "type": "spell",
+      "_id": "G9OnqsCsYEGjDvq8",
+      "img": "systems/mta/icons/placeholders/Time.svg",
+      "system": {
+        "arcanum": "time",
+        "practice": "Unveiling",
+        "primaryFactor": "Potency",
+        "withstand": "",
+        "level": 1,
+        "roteSkill": "",
+        "creator": "",
+        "description": "<p>Видишь прошлое цели в реальном времени с выбранного момента. Время 1: только неизменённые цели. Пока смотришь — без Защиты, не действуешь и не колдуешь. +1 Reach: перемотка, пауза, ускорение. +1 Reach: остаёшься в сознании и сохраняешь Защиту.</p>",
+        "isRote": false,
+        "isPraxis": false,
+        "isInured": false,
+        "isBefouled": false,
+        "addons": []
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 1900000,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "Платиновая карта травма тим",
+      "type": "merit",
+      "_id": "r8UGlqPcxpF15n7F",
+      "img": "systems/mta/icons/placeholders/Merit.svg",
+      "system": {
+        "effects": [],
+        "effectsActive": false,
+        "specialEffects": [],
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "description": "",
+        "rating": 1
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 1600000,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "Firefight",
+      "type": "merit",
+      "_id": "8t1RsvczrrwzfA2M",
+      "img": "systems/mta/icons/placeholders/Merit.svg",
+      "system": {
+        "effects": [
+          {
+            "name": "derivedTraits.initiativeMod",
+            "value": 5,
+            "overFive": true
+          }
+        ],
+        "effectsActive": true,
+        "specialEffects": [],
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "description": "<p>● Shoot First: при выхватывании огнестрела +Firearms к Инициативе.</p><p>●● Suppressive Fire: прикрывающий огонь из полуавтомата; Защита действует против Firearms, противник не получает бонус за прицеливание.</p>",
+        "rating": 2
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 1800000,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796038502315,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "Нейропорт (Dedicated Tool) (пропал)",
+      "type": "yantra",
+      "_id": "TLovZ3sXDCsGSuTC",
+      "img": "systems/mta/icons/placeholders/Yantra.svg",
+      "system": {
+        "description": "",
+        "subtype": "tool",
+        "isDedicated": false,
+        "diceBonus": 1
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "[Чип] Athletics",
+      "type": "merit",
+      "_id": "ensIDIXVwiwkqk4f",
+      "img": "systems/mta/icons/placeholders/Merit.svg",
+      "system": {
+        "effects": [
+          {
+            "name": "skills_physical.athletics",
+            "value": 5,
+            "overFive": true
+          }
+        ],
+        "effectsActive": true,
+        "specialEffects": [],
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "description": "<p>Пока чип установлен, Athletics = 5. Чип заменяет навык и не складывается с ним.</p>",
+        "rating": 0
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 2000000,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "[Чип] Firearms",
+      "type": "merit",
+      "_id": "58nBvbjfRy341aYY",
+      "img": "systems/mta/icons/placeholders/Merit.svg",
+      "system": {
+        "effects": [
+          {
+            "name": "skills_physical.firearms",
+            "value": 5,
+            "overFive": true
+          }
+        ],
+        "effectsActive": true,
+        "specialEffects": [],
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "description": "<p>Пока чип установлен, Firearms = 5. Чип заменяет навык и не складывается с ним.</p>",
+        "rating": 0
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 2100000,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036928747,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "[Чип] Stealth",
+      "type": "merit",
+      "_id": "QTi6ySVxa52Uau0z",
+      "img": "systems/mta/icons/placeholders/Merit.svg",
+      "system": {
+        "effects": [
+          {
+            "name": "skills_physical.stealth",
+            "value": 5,
+            "overFive": true
+          }
+        ],
+        "effectsActive": true,
+        "specialEffects": [],
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "description": "<p>Пока чип установлен, Stealth = 5. Чип заменяет навык и не складывается с ним.</p>",
+        "rating": 0
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 2200000,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "[Чип] Science",
+      "type": "merit",
+      "_id": "q0XdAzk1fICrYtCA",
+      "img": "systems/mta/icons/placeholders/Merit.svg",
+      "system": {
+        "effects": [
+          {
+            "name": "skills_mental.science",
+            "value": 5,
+            "overFive": true
+          }
+        ],
+        "effectsActive": true,
+        "specialEffects": [],
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "description": "<p>Пока чип установлен, Science = 5. Чип заменяет навык и не складывается с ним.</p>",
+        "rating": 0
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 2300000,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "[Чип] Crafts",
+      "type": "merit",
+      "_id": "Cda3d0xcLeUgBT5j",
+      "img": "systems/mta/icons/placeholders/Merit.svg",
+      "system": {
+        "effects": [
+          {
+            "name": "skills_mental.crafts",
+            "value": 3,
+            "overFive": true
+          }
+        ],
+        "effectsActive": true,
+        "specialEffects": [],
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "description": "<p>Пока чип установлен, Crafts = 3. Чип заменяет навык и не складывается с ним.</p>",
+        "rating": 0
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 2400000,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796048594066,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "Временные вторые ресурсы",
+      "type": "merit",
+      "_id": "SXj7QiDAtXKBPk8Y",
+      "img": "systems/mta/icons/placeholders/Merit.svg",
+      "system": {
+        "effects": [],
+        "effectsActive": false,
+        "specialEffects": [],
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "description": "",
+        "rating": 2
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 1900000,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "[Сеть] Правила нетраннинга (RED)",
+      "type": "equipment",
+      "_id": "oOpm9La9rcyHxwYt",
+      "img": "systems/mta/icons/placeholders/Equipment.svg",
+      "system": {
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "diceBonus": 0,
+        "size": 0,
+        "equipped": true,
+        "isMagical": false,
+        "magicType": "",
+        "magicClass": "",
+        "unlockAttribute": "",
+        "quantity": 1,
+        "durability": 0,
+        "structure": {
+          "value": 0,
+          "max": 0
+        },
+        "mana": {
+          "value": 0,
+          "max": 0
+        },
+        "description": "<h2>Нетраннинг по RED (корбук стр. 197–207) для Chronicles of Future Darkness</h2><h3>Вход и выход</h3><p><b>Подключение</b> — действие, в 6 м от точки доступа (стена между вами обычно мешает).</p><p><b>Безопасный выход</b> — действие. Он <b>сбрасывает архитектуру</b>: заново придётся проходить с самого начала. Все программы уходят с тобой.</p><p><b>Аварийный выход</b> (ушла дальше 6 м, тебя выдернули, Giant): <b>получаешь эффект каждого встреченного и не убитого Black ICE</b> автоматически.</p><h3>Действия</h3><p><b>Одно действие за ход</b> (решение ДМ; в RED — NET-действия по Interface: 1–3 → 2, 4–6 → 3, 7–9 → 4, 10 → 5). Ход в реальности при этом сохраняется.</p><p><b>Бесплатно, без действия:</b> перемещаться по этажам сколько угодно (но не сквозь Пароль), сохранить копию найденного файла.</p><p><b>Пул:</b> Int + Computer + 4 − штраф архитектуры, 9-again; против ICE +1. В книге это Interface + к10 против DV.</p><p><b>Штраф архитектуры:</b> DV6 → 0 · DV8 → −2 · DV10 → −4 · DV12 → −6.</p><table><tr><th>RED</th><th>Айтем</th><th>RAM</th></tr><tr><td>Scanner — <b>действие в реальности</b></td><td>Ping</td><td>1</td></tr><tr><td>Pathfinder — видно этажей по броску, до первого Пароля сильнее броска</td><td>[Сеть] Взлом</td><td>1</td></tr><tr><td>Backdoor — Пароль</td><td>[Сеть] Взлом (+2 с Worm)</td><td>1</td></tr><tr><td>Eye-Dee — что за файл</td><td>[Сеть] Добыча</td><td>1</td></tr><tr><td>Control — узел (каждым узлом раз за ход; каждая команда — отдельное действие)</td><td>[Сеть] Контроль</td><td>2</td></tr><tr><td>Cloak — следы и вирус</td><td>[Сеть] Следы</td><td>1</td></tr><tr><td>Virus — только нижний этаж, до 2 изменений; ДМ задаёт сложность и число действий</td><td>[Сеть] Вирус</td><td>3</td></tr><tr><td>Zap / атака</td><td>[Сеть] Бой в Сети, Sword</td><td>2</td></tr><tr><td>Slide — раз за ход, не от демонов</td><td>[Сеть] Slide</td><td>1</td></tr></table><p><b>Вирус, примеры из книги:</b> поменять иконки ICE — DV6, 1 действие; отключить один ICE или узел — DV10, 2 действия; удалить весь Black ICE или срезать половину этажей навсегда — DV12, 10 действий.</p><h3>Black ICE</h3><p><b>Встреча:</b> твоя Инициатива (+2 со Speedy) + к10 против Скорости ICE + к10. Если ICE выше — сразу бьёт бесплатно. Потом встаёт <b>первым</b> в очередь инициативы и бьёт раз в ход.</p><p><b>Преследует</b> по всей архитектуре, пока не убит или ты не ушла через Slide.</p><p><b>Анти-персональный ICE бьёт тебя:</b> Power + Finesse − сетевая Защита (Wits 4; Grounding −2; Willpower +2). Урон = успехи + урон ICE, летальный, по мозгу, мимо брони; Armor снимает 1.</p><p><b>Анти-программный ICE бьёт случайную активную программу:</b> Power + Finesse, урон в её REZ.</p><p><b>Ты бьёшь ICE:</b> «Бой в Сети» или Sword против Finesse + Resistance, урон = разница успехов (+3 с Sword по Black ICE).</p><p><b>Конвертация:</b> ATK → Power, PER → Finesse, DEF → Resistance, REZ ÷ 2 → Corpus, урон Xк6 → X.</p><table><tr><th>ICE</th><th>Цель</th><th>Pow</th><th>Fin</th><th>Res</th><th>Скор.</th><th>Corpus</th><th>Урон</th></tr><tr><td>Asp</td><td>нетраннер</td><td>2</td><td>4</td><td>2</td><td>6</td><td>8</td><td>—</td></tr><tr><td>Giant</td><td>нетраннер</td><td>8</td><td>2</td><td>4</td><td>2</td><td>13</td><td>3</td></tr><tr><td>Hellhound</td><td>нетраннер</td><td>6</td><td>6</td><td>2</td><td>6</td><td>10</td><td>2</td></tr><tr><td>Kraken</td><td>нетраннер</td><td>8</td><td>6</td><td>4</td><td>2</td><td>15</td><td>3</td></tr><tr><td>Liche</td><td>нетраннер</td><td>6</td><td>8</td><td>2</td><td>2</td><td>13</td><td>—</td></tr><tr><td>Raven</td><td>нетраннер</td><td>4</td><td>6</td><td>2</td><td>4</td><td>8</td><td>1</td></tr><tr><td>Scorpion</td><td>нетраннер</td><td>2</td><td>2</td><td>2</td><td>6</td><td>8</td><td>—</td></tr><tr><td>Skunk</td><td>нетраннер</td><td>4</td><td>2</td><td>2</td><td>4</td><td>5</td><td>—</td></tr><tr><td>Wisp</td><td>нетраннер</td><td>4</td><td>4</td><td>2</td><td>4</td><td>8</td><td>1</td></tr><tr><td>Dragon</td><td>программы</td><td>6</td><td>6</td><td>6</td><td>4</td><td>15</td><td>6</td></tr><tr><td>Killer</td><td>программы</td><td>6</td><td>4</td><td>2</td><td>8</td><td>10</td><td>4</td></tr><tr><td>Sabertooth</td><td>программы</td><td>6</td><td>8</td><td>2</td><td>6</td><td>13</td><td>6</td></tr></table><p>Подробные эффекты — в итемах [ICE].</p><p><b>Демоны</b> (Imp / Efreet / Balron) управляют узлами и бьют в реальности через турели и дронов. От них нельзя уйти через Slide. По лору хоумбрю могут быть настоящими демонами из Цифровой Бездны.</p><h3>Мясо</h3><p>Без VR-очков ты в реальности без сознания, пока в Сети. С очками — Защита и ход в реальности сохраняются.</p>",
+        "availability": 3,
+        "effects": [],
+        "effectsActive": false,
+        "specialEffects": []
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 2400000,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "[Сеть] Slide — уйти от ICE (1 RAM)",
+      "type": "equipment",
+      "_id": "U1JPN47Q0NrlobOK",
+      "img": "systems/mta/icons/placeholders/Equipment.svg",
+      "system": {
+        "dicePool": {
+          "value": 4,
+          "attributes": [
+            "attributes_mental.intelligence",
+            "skills_mental.computer"
+          ],
+          "macro": "",
+          "comment": "9-again; спор против Finesse + Resistance ICE",
+          "ignoreUnskilled": false
+        },
+        "diceBonus": 0,
+        "size": 0,
+        "equipped": true,
+        "isMagical": false,
+        "magicType": "",
+        "magicClass": "",
+        "unlockAttribute": "",
+        "quantity": 1,
+        "durability": 0,
+        "structure": {
+          "value": 0,
+          "max": 0
+        },
+        "mana": {
+          "value": 0,
+          "max": 0
+        },
+        "description": "<p><b>RAM:</b> 1</p><p><b>Бросок:</b> Int + Computer + 4 − штраф архитектуры, 9-again, против ICE +1. Спор против Finesse + Resistance ICE (в книге — против PER ICE).</p><p><b>Эффект:</b> уходишь на соседний этаж (не сквозь Пароль). ICE перестаёт преследовать и ждёт там, где ты от него ушла.</p><p><b>Ограничения:</b> раз за ход, нельзя заранее, против демонов не работает. Skunk даёт −2.</p>",
+        "availability": 3,
+        "effects": [],
+        "effectsActive": false,
+        "specialEffects": []
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 2500000,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "[RED] Sword (Attacker, 2 RAM)",
+      "type": "equipment",
+      "_id": "B9crpQhV59TMGytv",
+      "img": "systems/mta/icons/placeholders/Equipment.svg",
+      "system": {
+        "dicePool": {
+          "value": 4,
+          "attributes": [
+            "attributes_mental.intelligence",
+            "skills_mental.computer"
+          ],
+          "macro": "",
+          "comment": "9-again; +2 урон по Black ICE",
+          "ignoreUnskilled": false
+        },
+        "diceBonus": 0,
+        "size": 0,
+        "equipped": true,
+        "isMagical": false,
+        "magicType": "",
+        "magicClass": "",
+        "unlockAttribute": "",
+        "quantity": 1,
+        "durability": 0,
+        "structure": {
+          "value": 0,
+          "max": 0
+        },
+        "mana": {
+          "value": 0,
+          "max": 0
+        },
+        "description": "<p><strong>Бросок:</strong> Int + Computer + 4 − штраф архитектуры, 9-again, против ICE +1 (21 куб без штрафа). Спор против Finesse + Resistance цели.</p><p><strong>Урон:</strong> разница успехов <strong>+3 по Black ICE</strong> или <strong>+2 по обычному ICE</strong>, в Corpus. </p>",
+        "availability": 2,
+        "effects": [],
+        "effectsActive": false,
+        "specialEffects": []
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 3800000,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036793800,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "[Имплант] Кибер Анус",
+      "type": "merit",
+      "_id": "nEAaeo3xdEZR6jnR",
+      "img": "systems/mta/icons/placeholders/Merit.svg",
+      "system": {
+        "effects": [],
+        "effectsActive": true,
+        "specialEffects": [
+          "defenseBrawl"
+        ],
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "description": "",
+        "rating": 0
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 1450000,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036793800,
+        "modifiedTime": 1796036886628,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    }
+  ],
+  "effects": [],
+  "ownership": {
+    "default": 3
+  },
+  "flags": {
+    "mta": {
+      "lastRolledItem": "7LOyUvjO9Cx7rBYX",
+      "rollReturn": {
+        "class": "Roll",
+        "options": {},
+        "dice": [],
+        "formula": "20d10x>=9cs>=8",
+        "terms": [
+          {
+            "class": "Die",
+            "options": {
+              "flavor": null
+            },
+            "evaluated": true,
+            "number": 20,
+            "faces": 10,
+            "modifiers": [
+              "x>=9",
+              "cs>=8"
+            ],
+            "results": [
+              {
+                "result": 2,
+                "active": true,
+                "success": false,
+                "count": 0
+              },
+              {
+                "result": 5,
+                "active": true,
+                "success": false,
+                "count": 0
+              },
+              {
+                "result": 6,
+                "active": true,
+                "success": false,
+                "count": 0
+              },
+              {
+                "result": 7,
+                "active": true,
+                "success": false,
+                "count": 0
+              },
+              {
+                "result": 3,
+                "active": true,
+                "success": false,
+                "count": 0
+              },
+              {
+                "result": 8,
+                "active": true,
+                "success": true,
+                "count": 1
+              },
+              {
+                "result": 3,
+                "active": true,
+                "success": false,
+                "count": 0
+              },
+              {
+                "result": 5,
+                "active": true,
+                "success": false,
+                "count": 0
+              },
+              {
+                "result": 2,
+                "active": true,
+                "success": false,
+                "count": 0
+              },
+              {
+                "result": 1,
+                "active": true,
+                "success": false,
+                "count": 0
+              },
+              {
+                "result": 7,
+                "active": true,
+                "success": false,
+                "count": 0
+              },
+              {
+                "result": 2,
+                "active": true,
+                "success": false,
+                "count": 0
+              },
+              {
+                "result": 6,
+                "active": true,
+                "success": false,
+                "count": 0
+              },
+              {
+                "result": 6,
+                "active": true,
+                "success": false,
+                "count": 0
+              },
+              {
+                "result": 6,
+                "active": true,
+                "success": false,
+                "count": 0
+              },
+              {
+                "result": 5,
+                "active": true,
+                "success": false,
+                "count": 0
+              },
+              {
+                "result": 10,
+                "active": true,
+                "exploded": true,
+                "success": true,
+                "count": 1
+              },
+              {
+                "result": 9,
+                "active": true,
+                "exploded": true,
+                "success": true,
+                "count": 1
+              },
+              {
+                "result": 4,
+                "active": true,
+                "success": false,
+                "count": 0
+              },
+              {
+                "result": 1,
+                "active": true,
+                "success": false,
+                "count": 0
+              },
+              {
+                "result": 6,
+                "active": true,
+                "success": false,
+                "count": 0
+              },
+              {
+                "result": 3,
+                "active": true,
+                "success": false,
+                "count": 0
+              }
+            ]
+          }
+        ],
+        "total": 3,
+        "evaluated": true
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "mta",
+    "systemVersion": "0.19.3",
+    "createdTime": 1796036793800,
+    "modifiedTime": 1796049662082,
+    "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": {
+      "worldId": "chicago-spiritorthe-return",
+      "uuid": "Actor.keX3TCTtjQJaOF5G",
+      "coreVersion": "14.370",
+      "systemId": "mta",
+      "systemVersion": "0.19.3"
+    }
+  }
+}

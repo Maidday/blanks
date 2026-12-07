@@ -1,0 +1,2082 @@
+{
+  "folder": "og8wrDFlz15MmE5b",
+  "name": "Брат Калєб",
+  "type": "character",
+  "img": "tokenizer/pc-images/brat_kal_b.Avatar.webp?1796036870285",
+  "system": {
+    "usesDreadPowers": false,
+    "health": {
+      "max": 8,
+      "lethal": 8,
+      "aggravated": 8,
+      "value": 8,
+      "marked": "0,0,0,0,0,0,0,0"
+    },
+    "description": "",
+    "notes": "1)Ничего\n2)Месяц на киче(чистое имя)\n3)Братуха\n4)Бывшая охотник\n5)Союзники номады\n6)Враг детства мужик при встрече дуэль и он тусит с бандой\n7)Легкий осенний флирт\n8)Боевой мерит на 2\n9)Биг браза\n10)Поднял бабла",
+    "derivedTraits": {
+      "size": {
+        "value": 0,
+        "mod": 0
+      },
+      "speed": {
+        "value": 0,
+        "mod": 0
+      },
+      "defense": {
+        "value": 0,
+        "mod": 4
+      },
+      "armor": {
+        "value": 0,
+        "mod": 0
+      },
+      "ballistic": {
+        "value": 0,
+        "mod": 0
+      },
+      "initiativeMod": {
+        "value": 0,
+        "mod": 0
+      },
+      "perception": {
+        "value": 0,
+        "mod": 0
+      },
+      "health": {
+        "value": 0,
+        "mod": 0
+      },
+      "willpower": {
+        "value": 0,
+        "mod": 0
+      },
+      "stability": {
+        "value": 0,
+        "mod": 0
+      }
+    },
+    "generalModifiers": {
+      "allDicePools": {
+        "value": 0
+      },
+      "physicalDicePools": {
+        "value": 0
+      },
+      "socialDicePools": {
+        "value": 0
+      },
+      "mentalDicePools": {
+        "value": 0
+      }
+    },
+    "isNameKnown": false,
+    "isTypeKnown": false,
+    "isDead": false,
+    "potency": 1,
+    "attributes_physical": {
+      "strength": {
+        "value": 3
+      },
+      "dexterity": {
+        "value": 2
+      },
+      "stamina": {
+        "value": 3
+      }
+    },
+    "attributes_social": {
+      "presence": {
+        "value": 2
+      },
+      "manipulation": {
+        "value": 2
+      },
+      "composure": {
+        "value": 2
+      }
+    },
+    "attributes_mental": {
+      "intelligence": {
+        "value": 3
+      },
+      "wits": {
+        "value": 2
+      },
+      "resolve": {
+        "value": 2
+      }
+    },
+    "skills_physical": {
+      "athletics": {
+        "value": 1,
+        "specialties": [],
+        "isRote": false,
+        "final": 1,
+        "isModified": false
+      },
+      "brawl": {
+        "value": 0,
+        "specialties": [],
+        "isRote": false,
+        "final": 0,
+        "isModified": false
+      },
+      "drive": {
+        "value": 4,
+        "specialties": [],
+        "isRote": false,
+        "final": 4,
+        "isModified": false
+      },
+      "firearms": {
+        "value": 2,
+        "specialties": [],
+        "isRote": false,
+        "final": 2,
+        "isModified": false
+      },
+      "larceny": {
+        "value": 0,
+        "specialties": [],
+        "isRote": false,
+        "final": 0,
+        "isModified": false
+      },
+      "stealth": {
+        "value": 0,
+        "specialties": [],
+        "isRote": false,
+        "final": 0,
+        "isModified": false
+      },
+      "survival": {
+        "value": 0,
+        "specialties": [],
+        "isRote": false,
+        "final": 0,
+        "isModified": false
+      },
+      "weaponry": {
+        "value": 4,
+        "specialties": [
+          "long sword"
+        ],
+        "isRote": false,
+        "final": 4,
+        "isModified": false
+      }
+    },
+    "skills_social": {
+      "animalKen": {
+        "value": 0,
+        "specialties": [],
+        "isRote": false,
+        "final": 0,
+        "isModified": false
+      },
+      "empathy": {
+        "value": 2,
+        "specialties": [],
+        "isRote": false,
+        "final": 2,
+        "isModified": false
+      },
+      "expression": {
+        "value": 0,
+        "specialties": [],
+        "isRote": false,
+        "final": 0,
+        "isModified": false
+      },
+      "intimidation": {
+        "value": 0,
+        "specialties": [],
+        "isRote": false,
+        "final": 0,
+        "isModified": false
+      },
+      "persuasion": {
+        "value": 3,
+        "specialties": [
+          "Aggressive negotiations"
+        ],
+        "isRote": false,
+        "final": 3,
+        "isModified": false
+      },
+      "socialize": {
+        "value": 2,
+        "specialties": [],
+        "isRote": false,
+        "final": 2,
+        "isModified": false
+      },
+      "streetwise": {
+        "value": 0,
+        "specialties": [],
+        "isRote": false,
+        "final": 0,
+        "isModified": false
+      },
+      "subterfuge": {
+        "value": 0,
+        "specialties": [],
+        "isRote": false,
+        "final": 0,
+        "isModified": false
+      }
+    },
+    "skills_mental": {
+      "academics": {
+        "value": 0,
+        "specialties": [],
+        "isRote": false,
+        "final": 0,
+        "isModified": false
+      },
+      "computer": {
+        "value": 0,
+        "specialties": [],
+        "isRote": false,
+        "final": 0,
+        "isModified": false
+      },
+      "crafts": {
+        "value": 0,
+        "specialties": [],
+        "isRote": false,
+        "final": 0,
+        "isModified": false
+      },
+      "investigation": {
+        "value": 1,
+        "specialties": [
+          "Следы паранормального"
+        ],
+        "isRote": false,
+        "final": 1,
+        "isModified": false
+      },
+      "medicine": {
+        "value": 0,
+        "specialties": [],
+        "isRote": false,
+        "final": 0,
+        "isModified": false
+      },
+      "occult": {
+        "value": 3,
+        "specialties": [
+          "Pray"
+        ],
+        "isRote": false,
+        "final": 3,
+        "isModified": false
+      },
+      "politics": {
+        "value": 0,
+        "specialties": [],
+        "isRote": false,
+        "final": 0,
+        "isModified": false
+      },
+      "science": {
+        "value": 0,
+        "specialties": [],
+        "isRote": false,
+        "final": 0,
+        "isModified": false
+      }
+    },
+    "age": 0,
+    "sex": "",
+    "faction": "",
+    "virtue": "Верность",
+    "vice": "Обжорство",
+    "beats": 0,
+    "experience": 0,
+    "progress": [
+      {
+        "name": "Большой куш",
+        "beats": 2,
+        "arcaneBeats": 0
+      },
+      {
+        "name": "Короткая цель",
+        "beats": 1,
+        "arcaneBeats": 0
+      },
+      {
+        "name": "партия 1",
+        "beats": 1,
+        "arcaneBeats": 0
+      },
+      {
+        "name": "Партия 2",
+        "beats": 2,
+        "arcaneBeats": 0
+      },
+      {
+        "name": "Партия 3",
+        "beats": 3,
+        "arcaneBeats": 0
+      },
+      {
+        "name": "Прелюдия",
+        "beats": 2,
+        "arcaneBeats": 0
+      }
+    ],
+    "willpower": {
+      "value": 2,
+      "max": 4
+    },
+    "aspirations": "Длительная доказать Ватикану что я достоин (3 статус)\nКороткая Войти\nКороткая Выйти ",
+    "integrity": 6,
+    "scelestiType": "Rabashak",
+    "storedParadox": 0,
+    "patternParadox": 0,
+    "shadowName": "",
+    "mage_traits": {
+      "gnosis": {
+        "value": 0
+      },
+      "wisdom": {
+        "value": 7
+      },
+      "joining": {
+        "value": 1
+      },
+      "activeSpellMaximum": {
+        "value": 0
+      }
+    },
+    "mana": {
+      "value": 0,
+      "max": 0
+    },
+    "arcaneBeats": 0,
+    "arcaneExperience": 0,
+    "obsessions": "",
+    "nimbus": "",
+    "path": "",
+    "order": "",
+    "legacy": "",
+    "arcana_gross": {
+      "forces": {
+        "value": 0,
+        "isInferior": false,
+        "isRuling": false
+      },
+      "life": {
+        "value": 0,
+        "isInferior": false,
+        "isRuling": false
+      },
+      "matter": {
+        "value": 0,
+        "isInferior": false,
+        "isRuling": false
+      },
+      "space": {
+        "value": 0,
+        "isInferior": false,
+        "isRuling": false
+      },
+      "time": {
+        "value": 0,
+        "isInferior": false,
+        "isRuling": false
+      }
+    },
+    "arcana_subtle": {
+      "death": {
+        "value": 0,
+        "isInferior": false,
+        "isRuling": false
+      },
+      "fate": {
+        "value": 0,
+        "isInferior": false,
+        "isRuling": false
+      },
+      "mind": {
+        "value": 0,
+        "isInferior": false,
+        "isRuling": false
+      },
+      "prime": {
+        "value": 0,
+        "isInferior": false,
+        "isRuling": false
+      },
+      "spirit": {
+        "value": 0,
+        "isInferior": false,
+        "isRuling": false
+      }
+    },
+    "clan": "",
+    "bloodline": "",
+    "covenant": "",
+    "family": "",
+    "vampireAge": 0,
+    "vampire_traits": {
+      "bloodPotency": {
+        "value": 0
+      },
+      "humanity": {
+        "value": 7
+      }
+    },
+    "touchstones_vampire": {
+      "1": "",
+      "2": "",
+      "3": "",
+      "4": "",
+      "5": "",
+      "6": "",
+      "7": "",
+      "8": "",
+      "9": "",
+      "10": ""
+    },
+    "vitae": {
+      "value": 0,
+      "max": 0
+    },
+    "banes": "",
+    "disciplines_common": {
+      "celerity": {
+        "value": 0,
+        "isClan": false
+      },
+      "resilience": {
+        "value": 0,
+        "isClan": false
+      },
+      "vigor": {
+        "value": 0,
+        "isClan": false
+      },
+      "animalism": {
+        "value": 0,
+        "isClan": false
+      },
+      "obfuscate": {
+        "value": 0,
+        "isClan": false
+      },
+      "cruac": {
+        "value": 0,
+        "isClan": false
+      }
+    },
+    "disciplines_unique": {
+      "auspex": {
+        "value": 0,
+        "isClan": false
+      },
+      "dominate": {
+        "value": 0,
+        "isClan": false
+      },
+      "majesty": {
+        "value": 0,
+        "isClan": false
+      },
+      "nightmare": {
+        "value": 0,
+        "isClan": false
+      },
+      "protean": {
+        "value": 0,
+        "isClan": false
+      },
+      "thebanSorcery": {
+        "value": 0,
+        "isClan": false
+      }
+    },
+    "disciplines_own": {},
+    "seeming": "",
+    "kith": "",
+    "court": "",
+    "trueFaeTitles": "",
+    "faeTitle": "",
+    "frailties": "",
+    "mienDescription": "",
+    "seemingBlessing": "",
+    "seemingCurse": "",
+    "kithBlessing": "",
+    "touchstones_changeling": {
+      "1": "",
+      "2": ""
+    },
+    "glamour": {
+      "value": 10,
+      "max": 10
+    },
+    "clarity": {
+      "value": 2,
+      "max": 2,
+      "severe": 2
+    },
+    "goblinDebt": {
+      "value": 10,
+      "max": 10
+    },
+    "changeling_traits": {
+      "wyrd": {
+        "value": 1
+      },
+      "mantle": {
+        "value": 1
+      }
+    },
+    "auspice": "",
+    "tribe": "",
+    "werewolf_traits": {
+      "primalUrge": {
+        "value": 1
+      },
+      "harmony": {
+        "value": 7
+      }
+    },
+    "werewolf_renown": {
+      "purity": {
+        "value": 0
+      },
+      "glory": {
+        "value": 0
+      },
+      "honor": {
+        "value": 0
+      },
+      "wisdom": {
+        "value": 0
+      },
+      "cunning": {
+        "value": 0
+      }
+    },
+    "essence": {
+      "value": 0,
+      "max": 10
+    },
+    "isDreaming": false,
+    "attributes_physical_dream": {
+      "power": {
+        "value": 0
+      }
+    },
+    "attributes_social_dream": {
+      "finesse": {
+        "value": 0
+      }
+    },
+    "attributes_mental_dream": {
+      "resistance": {
+        "value": 0
+      }
+    },
+    "dream_health": {
+      "max": 5,
+      "lethal": 5,
+      "aggravated": 5,
+      "value": 5
+    },
+    "incarnation": "",
+    "agenda": "",
+    "catalyst": "",
+    "aether": {
+      "value": 7,
+      "max": 10
+    },
+    "demon_traits": {
+      "primum": {
+        "value": 1
+      }
+    },
+    "cipher": "",
+    "cipherVisible": false,
+    "finalTruth": "",
+    "finalTruthVisible": false,
+    "cell": "",
+    "compact": "",
+    "conspiracy": "",
+    "theCode": "",
+    "hunter_traits": {
+      "advanced_armory": {
+        "value": 0
+      },
+      "benediction": {
+        "value": 2
+      },
+      "elixir": {
+        "value": 0
+      }
+    },
+    "touchstones_hunter": {
+      "1": "",
+      "2": "",
+      "3": "",
+      "4": "",
+      "5": "",
+      "6": "",
+      "7": "",
+      "8": "",
+      "9": "",
+      "10": ""
+    },
+    "geistId": "",
+    "burden": "",
+    "remembranceTraits": [],
+    "sineater_traits": {
+      "synergy": {
+        "value": 1
+      }
+    },
+    "touchstones_sineater": {
+      "1": "",
+      "2": "",
+      "3": "",
+      "4": "",
+      "5": "",
+      "6": "",
+      "7": "",
+      "8": "",
+      "9": "",
+      "10": ""
+    },
+    "plasm": {
+      "value": 10,
+      "max": 10
+    },
+    "haunts": {
+      "boneyard": {
+        "value": 0,
+        "hasAffinity": false
+      },
+      "caul": {
+        "value": 0,
+        "hasAffinity": false
+      },
+      "curse": {
+        "value": 0,
+        "hasAffinity": false
+      },
+      "dirge": {
+        "value": 0,
+        "hasAffinity": false
+      },
+      "marionette": {
+        "value": 0,
+        "hasAffinity": false
+      },
+      "memoria": {
+        "value": 0,
+        "hasAffinity": false
+      },
+      "oracle": {
+        "value": 0,
+        "hasAffinity": false
+      },
+      "rage": {
+        "value": 0,
+        "hasAffinity": false
+      },
+      "shroud": {
+        "value": 0,
+        "hasAffinity": false
+      },
+      "tomb": {
+        "value": 0,
+        "hasAffinity": false
+      },
+      "void": {
+        "value": 0,
+        "hasAffinity": false
+      },
+      "well": {
+        "value": 0,
+        "hasAffinity": false
+      }
+    },
+    "mummy_traits": {
+      "memory": {
+        "value": 3,
+        "max": 10
+      },
+      "sekhem": {
+        "value": 10,
+        "max": 10
+      }
+    },
+    "mummy_pillars": {
+      "ab": {
+        "value": 0,
+        "points": 0
+      },
+      "ba": {
+        "value": 0,
+        "points": 0
+      },
+      "ka": {
+        "value": 0,
+        "points": 0
+      },
+      "ren": {
+        "value": 0,
+        "points": 0
+      },
+      "sheut": {
+        "value": 0,
+        "points": 0
+      }
+    },
+    "deviantOrigin": "",
+    "deviantClade": "",
+    "deviantForms": "",
+    "isDevoted": false,
+    "deviant_traits": {
+      "acclimation": {
+        "value": 0
+      },
+      "stability": {
+        "major": 5,
+        "medium": 5,
+        "value": 5
+      }
+    },
+    "prometheanLineage": "",
+    "prometheanRefinement": "",
+    "prometheanRole": "",
+    "refinementCondition": "",
+    "journeyttr": "no",
+    "dateOfCreation": "",
+    "pandoranType": "",
+    "praecipitatusType": "",
+    "pandoranRank": 1,
+    "stolenPyros": 0,
+    "magnitude": 0,
+    "promethean_traits": {
+      "pilgrimage": {
+        "value": 1
+      },
+      "azoth": {
+        "value": 1
+      },
+      "pyros": {
+        "value": 5,
+        "max": 10
+      }
+    },
+    "characterType": "hunter",
+    "characterVariant": "hunter",
+    "lodge": "",
+    "touchstone_flesh": "",
+    "touchstone_spirit": "",
+    "kuruthTriggers": "",
+    "hunterAspect": "",
+    "auspiceBenefit": "",
+    "hunterCell": "",
+    "hunterCompact": "",
+    "hunterConspiracy": "Malleus Maleficarum",
+    "decree": "",
+    "guild": "",
+    "judge": "",
+    "mummy_touchstones": "",
+    "cult": {
+      "name": "",
+      "type": "conspiracy",
+      "virtue": "",
+      "vice": "",
+      "reach": null,
+      "grasp": null,
+      "beats": null,
+      "exp": null,
+      "doctrines": ""
+    }
+  },
+  "prototypeToken": {
+    "name": "Sergay",
+    "displayName": 0,
+    "actorLink": true,
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "texture": {
+      "src": "tokenizer/pc-images/brat_kal_b.Token.webp?1796036870285",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false
+  },
+  "items": [
+    {
+      "name": "Hishu",
+      "type": "form",
+      "img": "systems/mta/icons/forms/Hishu.svg",
+      "system": {
+        "effects": [
+          {
+            "name": "derivedTraits.perception",
+            "value": 1,
+            "overFive": true
+          }
+        ],
+        "effectsActive": true,
+        "specialEffects": [],
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "description": "",
+        "description_short": "Sheep's Clothing",
+        "subname": "Human"
+      },
+      "_id": "IV4fACygnNmRbtcC",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036800219,
+        "modifiedTime": 1796036800219,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "name": "Dalu",
+      "type": "form",
+      "img": "systems/mta/icons/forms/Dalu.svg",
+      "system": {
+        "effects": [
+          {
+            "name": "attributes_physical.strength",
+            "value": 1,
+            "overFive": true
+          },
+          {
+            "name": "attributes_physical.stamina",
+            "value": 1,
+            "overFive": true
+          },
+          {
+            "name": "attributes_social.manipulation",
+            "value": -1,
+            "overFive": true
+          },
+          {
+            "name": "derivedTraits.size",
+            "value": 1,
+            "overFive": true
+          },
+          {
+            "name": "derivedTraits.perception",
+            "value": 2,
+            "overFive": true
+          }
+        ],
+        "effectsActive": false,
+        "specialEffects": [],
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "description": "",
+        "description_short": "Teeth/Claws +0L\nDefense vs. Firearms\nMild Lunacy\nBadass Motherfucker",
+        "subname": "Near-Human"
+      },
+      "_id": "xf0A4pSbL5OhetaZ",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036800219,
+        "modifiedTime": 1796036800219,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "name": "Gauru",
+      "type": "form",
+      "img": "systems/mta/icons/forms/Gauru.svg",
+      "system": {
+        "effects": [
+          {
+            "name": "attributes_physical.strength",
+            "value": 3,
+            "overFive": true
+          },
+          {
+            "name": "attributes_physical.dexterity",
+            "value": 1,
+            "overFive": true
+          },
+          {
+            "name": "attributes_physical.stamina",
+            "value": 2,
+            "overFive": true
+          },
+          {
+            "name": "derivedTraits.size",
+            "value": 2,
+            "overFive": true
+          },
+          {
+            "name": "derivedTraits.perception",
+            "value": 3,
+            "overFive": true
+          }
+        ],
+        "effectsActive": false,
+        "specialEffects": [],
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "description": "",
+        "description_short": "Teeth/Claws +2L\n(Initiative +3)\nDefense vs. Firearms\nFull Lunacy\nRegeneration\nRage\nPrimal Fear",
+        "subname": "Wolf-Man"
+      },
+      "_id": "XCd2EDjhuZiFZhOp",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036800219,
+        "modifiedTime": 1796036800219,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "name": "Urshul",
+      "type": "form",
+      "img": "systems/mta/icons/forms/Urshul.svg",
+      "system": {
+        "effects": [
+          {
+            "name": "attributes_physical.strength",
+            "value": 2,
+            "overFive": true
+          },
+          {
+            "name": "attributes_physical.dexterity",
+            "value": 2,
+            "overFive": true
+          },
+          {
+            "name": "attributes_physical.stamina",
+            "value": 2,
+            "overFive": true
+          },
+          {
+            "name": "attributes_social.manipulation",
+            "value": -1,
+            "overFive": true
+          },
+          {
+            "name": "derivedTraits.size",
+            "value": 1,
+            "overFive": true
+          },
+          {
+            "name": "derivedTraits.speed",
+            "value": 3,
+            "overFive": true
+          },
+          {
+            "name": "derivedTraits.perception",
+            "value": 3,
+            "overFive": true
+          }
+        ],
+        "effectsActive": false,
+        "specialEffects": [],
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "description": "",
+        "description_short": "Teeth +2L/Claws +1L\nDefense vs. Firearms\nModerate Lunacy\nWeaken the Prey",
+        "subname": "Near-Wolf"
+      },
+      "_id": "WLRTW1yI58UBTTRd",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036800219,
+        "modifiedTime": 1796036800219,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "name": "Urhan",
+      "type": "form",
+      "img": "systems/mta/icons/forms/Urhan.svg",
+      "system": {
+        "effects": [
+          {
+            "name": "attributes_physical.dexterity",
+            "value": 2,
+            "overFive": true
+          },
+          {
+            "name": "attributes_physical.stamina",
+            "value": 1,
+            "overFive": true
+          },
+          {
+            "name": "attributes_social.manipulation",
+            "value": -1,
+            "overFive": true
+          },
+          {
+            "name": "derivedTraits.size",
+            "value": -1,
+            "overFive": true
+          },
+          {
+            "name": "derivedTraits.speed",
+            "value": 3,
+            "overFive": true
+          },
+          {
+            "name": "derivedTraits.perception",
+            "value": 4,
+            "overFive": true
+          }
+        ],
+        "effectsActive": false,
+        "specialEffects": [],
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "description": "",
+        "description_short": "Teeth +1L\nChase Down",
+        "subname": "Wolf"
+      },
+      "_id": "ov4ZyFtRkvL7FDtv",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036800219,
+        "modifiedTime": 1796036800219,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "name": "Professional Training",
+      "type": "merit",
+      "_id": "GMiFe8CjW4IdEAHb",
+      "img": "systems/mta/icons/placeholders/Merit.svg",
+      "system": {
+        "effects": [],
+        "effectsActive": false,
+        "specialEffects": [],
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "description": "<p>Священник</p><p>Оккульт<br>Холодное оружие</p>",
+        "rating": 2
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036800219,
+        "modifiedTime": 1796036800219,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "name": "Деньги",
+      "type": "merit",
+      "_id": "QpP4gMg1KKdgvmrc",
+      "img": "systems/mta/icons/placeholders/Merit.svg",
+      "system": {
+        "effects": [],
+        "effectsActive": false,
+        "specialEffects": [],
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "description": "",
+        "rating": 4
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036800219,
+        "modifiedTime": 1796036800219,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "name": "Молот Ведьм",
+      "type": "merit",
+      "_id": "B3vbUo6IlJkmTopE",
+      "img": "systems/mta/icons/placeholders/Merit.svg",
+      "system": {
+        "effects": [],
+        "effectsActive": false,
+        "specialEffects": [],
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "description": "",
+        "rating": 1
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036800219,
+        "modifiedTime": 1796036800219,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "name": "Млитва Святого Луки",
+      "type": "merit",
+      "_id": "PWknDYBf1N8xlen6",
+      "img": "systems/mta/icons/placeholders/Merit.svg",
+      "system": {
+        "effects": [],
+        "effectsActive": false,
+        "specialEffects": [],
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "description": "",
+        "rating": 6
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036800219,
+        "modifiedTime": 1796036800219,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "name": "Молитва Св. Георгію",
+      "type": "merit",
+      "_id": "YZcCZcP33QILLPdN",
+      "img": "systems/mta/icons/placeholders/Merit.svg",
+      "system": {
+        "effects": [],
+        "effectsActive": false,
+        "specialEffects": [],
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "description": "",
+        "rating": 6
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036800219,
+        "modifiedTime": 1796036800219,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "name": "Св. Мартін",
+      "type": "merit",
+      "_id": "72yqf9HhtsZnYgxf",
+      "img": "systems/mta/icons/placeholders/Merit.svg",
+      "system": {
+        "effects": [],
+        "effectsActive": false,
+        "specialEffects": [],
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "description": "",
+        "rating": 7
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036800219,
+        "modifiedTime": 1796036800219,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "name": "Базовий Нейролінк",
+      "type": "merit",
+      "_id": "xV4TIiuVVLxNGIkr",
+      "img": "systems/mta/icons/placeholders/Merit.svg",
+      "system": {
+        "effects": [],
+        "effectsActive": false,
+        "specialEffects": [],
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "description": "",
+        "rating": 1
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036800219,
+        "modifiedTime": 1796036800219,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "name": "Скін Армор",
+      "type": "merit",
+      "_id": "CjDN7KUCzbZ4Rgbp",
+      "img": "systems/mta/icons/placeholders/Merit.svg",
+      "system": {
+        "effects": [],
+        "effectsActive": false,
+        "specialEffects": [],
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "description": "",
+        "rating": 12
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036800219,
+        "modifiedTime": 1796036800219,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "name": "Союзники номады",
+      "type": "merit",
+      "_id": "rRcuOLZaCzot3ouy",
+      "img": "systems/mta/icons/placeholders/Merit.svg",
+      "system": {
+        "effects": [],
+        "effectsActive": false,
+        "specialEffects": [],
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "description": "",
+        "rating": 2
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036800219,
+        "modifiedTime": 1796036800219,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "name": "Милосердя праведних",
+      "type": "firearm",
+      "_id": "LRvob14q2NcKWOKW",
+      "img": "systems/mta/icons/placeholders/Firearm.svg",
+      "system": {
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "damage": 4,
+        "initiativeMod": -2,
+        "penetration": 4,
+        "noSuccessesToDamage": false,
+        "applyDefense": false,
+        "damageType": "lethal",
+        "autofireModes": [
+          null,
+          null,
+          null
+        ],
+        "strengthReq": 1,
+        "traits": [],
+        "diceBonus": 3,
+        "size": 1,
+        "equipped": false,
+        "isMagical": false,
+        "magicType": "",
+        "magicClass": "",
+        "unlockAttribute": "",
+        "quantity": 1,
+        "durability": 1,
+        "structure": {
+          "value": 1,
+          "max": 1
+        },
+        "mana": {
+          "value": 0,
+          "max": 0
+        },
+        "description": "",
+        "availability": 1,
+        "effects": [],
+        "effectsActive": false,
+        "specialEffects": [],
+        "ranges": {
+          "short": 25,
+          "medium": 50,
+          "long": 100
+        },
+        "capacity": 14,
+        "magazine": null,
+        "cartridge": "11mm"
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036800219,
+        "modifiedTime": 1796036800219,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "name": "Рука Бога",
+      "type": "melee",
+      "_id": "wG7A9PQd2XPSvujz",
+      "img": "systems/mta/icons/placeholders/Melee.svg",
+      "system": {
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "damage": 4,
+        "initiativeMod": -4,
+        "penetration": 4,
+        "noSuccessesToDamage": false,
+        "applyDefense": true,
+        "damageType": "lethal",
+        "autofireModes": [
+          null,
+          null,
+          null
+        ],
+        "strengthReq": 3,
+        "traits": [],
+        "diceBonus": 1,
+        "size": 4,
+        "equipped": true,
+        "isMagical": false,
+        "magicType": "",
+        "magicClass": "",
+        "unlockAttribute": "",
+        "quantity": 1,
+        "durability": 1,
+        "structure": {
+          "value": 1,
+          "max": 1
+        },
+        "mana": {
+          "value": 0,
+          "max": 0
+        },
+        "description": "",
+        "availability": 1,
+        "effects": [],
+        "effectsActive": false,
+        "specialEffects": [],
+        "weaponType": "Melee"
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036800219,
+        "modifiedTime": 1796036800219,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "name": "Облачение консула",
+      "type": "armor",
+      "_id": "N5RofTWNJyWJyt1N",
+      "img": "systems/mta/icons/placeholders/Armor.svg",
+      "system": {
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "strengthReq": 1,
+        "traits": [],
+        "equipped": true,
+        "isMagical": false,
+        "magicType": "",
+        "magicClass": "",
+        "unlockAttribute": "",
+        "quantity": 1,
+        "durability": 1,
+        "structure": {
+          "value": 1,
+          "max": 1
+        },
+        "mana": {
+          "value": 0,
+          "max": 0
+        },
+        "description": "",
+        "availability": 1,
+        "effects": [],
+        "effectsActive": false,
+        "specialEffects": [],
+        "rating": 4,
+        "ballistic": 4,
+        "defenseMod": null,
+        "speedMod": null,
+        "coverage": {
+          "torso": true,
+          "arms": true,
+          "legs": true,
+          "head": true
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036800219,
+        "modifiedTime": 1796036800219,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "name": "New Equipment",
+      "type": "equipment",
+      "_id": "qxI8GHiYaP6nLpSm",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "diceBonus": 1,
+        "size": 1,
+        "equipped": false,
+        "isMagical": false,
+        "magicType": "",
+        "magicClass": "",
+        "unlockAttribute": "",
+        "quantity": 1,
+        "durability": 1,
+        "structure": {
+          "value": 1,
+          "max": 1
+        },
+        "mana": {
+          "value": 0,
+          "max": 0
+        },
+        "description": "",
+        "availability": 1,
+        "effects": [],
+        "effectsActive": false,
+        "specialEffects": []
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036800219,
+        "modifiedTime": 1796036800219,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "name": "Лик Обвиняющий",
+      "type": "merit",
+      "_id": "xrCohAsOKC8iZGpY",
+      "img": "systems/mta/icons/placeholders/Merit.svg",
+      "system": {
+        "effects": [],
+        "effectsActive": false,
+        "specialEffects": [],
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "description": "<p><span style=\"color: oklab(0.952693 0.000792831 -0.00253612); font-family: &#x27;gg sans&#x27;, &#x27;Noto Sans&#x27;, &#x27;Helvetica Neue&#x27;, Helvetica, Arial, sans-serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: break-spaces; background-color: oklab(0.219511 0.00211037 -0.00744569); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;\">+2 аварнес <br> бинокль 20 раз <br> ноктовизор<br> видеокамера 200 минут <br>смарт +1 </span><br class=\"Apple-interchange-newline\"></p>",
+        "rating": 1
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036800219,
+        "modifiedTime": 1796036800219,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "name": "Бронекожа",
+      "type": "armor",
+      "_id": "GxxHTWfOpychejqK",
+      "img": "systems/mta/icons/placeholders/Armor.svg",
+      "system": {
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "strengthReq": 1,
+        "traits": [],
+        "equipped": true,
+        "isMagical": false,
+        "magicType": "",
+        "magicClass": "",
+        "unlockAttribute": "",
+        "quantity": 1,
+        "durability": 1,
+        "structure": {
+          "value": 1,
+          "max": 1
+        },
+        "mana": {
+          "value": 0,
+          "max": 0
+        },
+        "description": "",
+        "availability": 1,
+        "effects": [],
+        "effectsActive": false,
+        "specialEffects": [],
+        "rating": 2,
+        "ballistic": 2,
+        "defenseMod": 0,
+        "speedMod": 0,
+        "coverage": {
+          "torso": true,
+          "arms": true,
+          "legs": true,
+          "head": true
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036800219,
+        "modifiedTime": 1796036800219,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "name": "Боевой стиль Праведного поединка",
+      "type": "merit",
+      "_id": "1WZFjDeB5TF0fUGY",
+      "img": "systems/mta/icons/placeholders/Merit.svg",
+      "system": {
+        "effects": [],
+        "effectsActive": false,
+        "specialEffects": [],
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "description": "<p>1)Олл-Аут дает +3 инициативы<br>2)Выбираем одного противника и не теряем Дифенс при применении Олл-Аут</p>",
+        "rating": 2
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036800219,
+        "modifiedTime": 1796036800219,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "name": "Called Shot",
+      "type": "tactic",
+      "_id": "BuB77TVAEeEJyhFV",
+      "img": "systems/mta/icons/placeholders/Tactic.svg",
+      "system": {
+        "favored": false,
+        "dicepools_primary": [],
+        "dicepools_secondary": [],
+        "description": "<p>Dice Pools: Primary: Strength + Weaponry or Dexterity + Firearms – target’s Defense. Secondary: Manipulation + Persuasion or Subterfuge (baiting, 1/2); Strength + Brawl (tackling, 1/2)</p>"
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036800219,
+        "modifiedTime": 1796036800219,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "name": "Scatter",
+      "type": "tactic",
+      "_id": "35YWMsWjTk0bBoJs",
+      "img": "systems/mta/icons/placeholders/Tactic.svg",
+      "system": {
+        "favored": false,
+        "dicepools_primary": [],
+        "dicepools_secondary": [],
+        "description": "<p>Dice Pools: Primary: Wits + Composure vs. Wits + Composure + Potency. Secondary: Dexterity + Stealth (escape, 1/5); Presence + Expression or Intimidation (distraction, 1/1</p>"
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036800219,
+        "modifiedTime": 1796036800219,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "name": "Controlled Immolation",
+      "type": "tactic",
+      "_id": "gBfJQKKMR6d5VMMr",
+      "img": "systems/mta/icons/placeholders/Tactic.svg",
+      "system": {
+        "favored": false,
+        "dicepools_primary": [],
+        "dicepools_secondary": [],
+        "description": "<p>Dice Pools: Primary: Stamina + Firearms or Athletics vs. Stamina + Athletics + Potency/Rank. Secondary: Wits + Weaponry or Brawl (contain the monster, 1/4); Wits + Survival or Science (contain the blaze, 1/5)</p>"
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036800219,
+        "modifiedTime": 1796036800219,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    }
+  ],
+  "effects": [],
+  "ownership": {
+    "default": 3
+  },
+  "flags": {
+    "mta": {
+      "lastRolledItem": "N5RofTWNJyWJyt1N"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "mta",
+    "systemVersion": "0.19.3",
+    "createdTime": 1796036800219,
+    "modifiedTime": 1796048670749,
+    "lastModifiedBy": "a2tJsUZ7IAv9NxJI",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": {
+      "worldId": "chicago-spiritorthe-return",
+      "uuid": "Actor.CBXbftvplXKgOswk",
+      "coreVersion": "14.370",
+      "systemId": "mta",
+      "systemVersion": "0.19.3"
+    }
+  }
+}

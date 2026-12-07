@@ -1,0 +1,2385 @@
+{
+  "folder": "og8wrDFlz15MmE5b",
+  "name": "Отец Ануфрий",
+  "type": "character",
+  "img": "tokenizer/pc-images/otec_anufriy.Avatar.webp?1795604721982",
+  "system": {
+    "usesDreadPowers": false,
+    "health": {
+      "max": 14,
+      "lethal": 14,
+      "aggravated": 14,
+      "value": 14,
+      "marked": "0,0,0,0,0,0,0,0,0,0,0,0,0,0"
+    },
+    "description": "<p>Носит мини юбки</p><p>Ёжик на голове</p><p>Перчатки с шипами</p><p>Из Украины</p><p>Семья бездомная</p><p>Оба родители живы (ОНИ ПОТЕРЯЛИ ВСЁ)</p><p>ПРОЖИЛ В КОРПАРОТАВНОМ РАЙОНЕ</p><p>НЕТЦУ БРАТЬЕВ И СЕСТЕР</p><p>АНТИСОЦИАЛЬНЫЙ БУНТОВЩИК СО ВСПЫШКАМИ ГНЕВА</p><p>УЧИТЕЛЬ ИЛИ МЕНТОР ТАЧСТОУН</p><p>ЧЕСТЬ ЦЕННЕЕ СЛАВЫ</p><p>НЕйтрально к людям</p><p>Элемент одежды</p><p>Жизненые ивенты: Могущественный корпорат мне должен услугу, я должден 100, счастливый роман, учитель научил стрелять +1, враг детства (ненавидит просто потому что, а мне похуй, избегает, только он)</p><p></p>",
+    "notes": "Пин Сонг - заказчика, репортер, крестная дочь Сокто Капо, связь с мегакорпациями, связи с псиотрядом.\nТансон индастриз\nЯков Бронстей - еврей, микрозайм.",
+    "derivedTraits": {
+      "size": {
+        "value": 0,
+        "mod": 0
+      },
+      "speed": {
+        "value": 0,
+        "mod": 0
+      },
+      "defense": {
+        "value": 0,
+        "mod": 0
+      },
+      "armor": {
+        "value": 0,
+        "mod": 0
+      },
+      "ballistic": {
+        "value": 0,
+        "mod": 0
+      },
+      "initiativeMod": {
+        "value": 0,
+        "mod": 0
+      },
+      "perception": {
+        "value": 0,
+        "mod": 0
+      },
+      "health": {
+        "value": 0,
+        "mod": 0
+      },
+      "willpower": {
+        "value": 0,
+        "mod": 0
+      },
+      "stability": {
+        "value": 0,
+        "mod": 0
+      }
+    },
+    "generalModifiers": {
+      "allDicePools": {
+        "value": 0
+      },
+      "physicalDicePools": {
+        "value": 0
+      },
+      "socialDicePools": {
+        "value": 0
+      },
+      "mentalDicePools": {
+        "value": 0
+      }
+    },
+    "isNameKnown": false,
+    "isTypeKnown": false,
+    "isDead": false,
+    "potency": 1,
+    "attributes_physical": {
+      "strength": {
+        "value": 2
+      },
+      "dexterity": {
+        "value": 3
+      },
+      "stamina": {
+        "value": 3
+      }
+    },
+    "attributes_social": {
+      "presence": {
+        "value": 2
+      },
+      "manipulation": {
+        "value": 2
+      },
+      "composure": {
+        "value": 2
+      }
+    },
+    "attributes_mental": {
+      "intelligence": {
+        "value": 2
+      },
+      "wits": {
+        "value": 2
+      },
+      "resolve": {
+        "value": 3
+      }
+    },
+    "skills_physical": {
+      "athletics": {
+        "value": 3,
+        "specialties": [
+          "Боевое маневрирование"
+        ],
+        "isRote": false,
+        "final": 3,
+        "isModified": false
+      },
+      "brawl": {
+        "value": 2,
+        "specialties": [],
+        "isRote": false,
+        "final": 2,
+        "isModified": false
+      },
+      "drive": {
+        "value": 0,
+        "specialties": [],
+        "isRote": false,
+        "final": 0,
+        "isModified": false
+      },
+      "firearms": {
+        "value": 5,
+        "specialties": [
+          "Тяжелое вооружение",
+          "Дробовики"
+        ],
+        "isRote": false,
+        "final": 5,
+        "isModified": false
+      },
+      "larceny": {
+        "value": 0,
+        "specialties": [],
+        "isRote": false,
+        "final": 0,
+        "isModified": false
+      },
+      "stealth": {
+        "value": 0,
+        "specialties": [],
+        "isRote": false,
+        "final": 0,
+        "isModified": false
+      },
+      "survival": {
+        "value": 1,
+        "specialties": [],
+        "isRote": false,
+        "final": 1,
+        "isModified": false
+      },
+      "weaponry": {
+        "value": 0,
+        "specialties": [],
+        "isRote": false,
+        "final": 0,
+        "isModified": false
+      }
+    },
+    "skills_social": {
+      "animalKen": {
+        "value": 0,
+        "specialties": [],
+        "isRote": false
+      },
+      "empathy": {
+        "value": 0,
+        "specialties": [],
+        "isRote": false
+      },
+      "expression": {
+        "value": 0,
+        "specialties": [],
+        "isRote": false
+      },
+      "intimidation": {
+        "value": 0,
+        "specialties": [],
+        "isRote": false
+      },
+      "persuasion": {
+        "value": 2,
+        "specialties": [],
+        "isRote": false
+      },
+      "socialize": {
+        "value": 2,
+        "specialties": [],
+        "isRote": false
+      },
+      "streetwise": {
+        "value": 0,
+        "specialties": [],
+        "isRote": false
+      },
+      "subterfuge": {
+        "value": 0,
+        "specialties": [],
+        "isRote": false
+      }
+    },
+    "skills_mental": {
+      "academics": {
+        "value": 1,
+        "specialties": [],
+        "isRote": false,
+        "final": 1,
+        "isModified": false
+      },
+      "computer": {
+        "value": 0,
+        "specialties": [],
+        "isRote": false,
+        "final": 0,
+        "isModified": false
+      },
+      "crafts": {
+        "value": 0,
+        "specialties": [],
+        "isRote": false,
+        "final": 0,
+        "isModified": false
+      },
+      "investigation": {
+        "value": 0,
+        "specialties": [],
+        "isRote": false,
+        "final": 0,
+        "isModified": false
+      },
+      "medicine": {
+        "value": 3,
+        "specialties": [
+          "Рипер"
+        ],
+        "isRote": false,
+        "final": 3,
+        "isModified": false
+      },
+      "occult": {
+        "value": 3,
+        "specialties": [
+          "Знание традиций"
+        ],
+        "isRote": false,
+        "final": 3,
+        "isModified": false
+      },
+      "politics": {
+        "value": 0,
+        "specialties": [],
+        "isRote": false,
+        "final": 0,
+        "isModified": false
+      },
+      "science": {
+        "value": 0,
+        "specialties": [],
+        "isRote": false,
+        "final": 0,
+        "isModified": false
+      }
+    },
+    "age": 53,
+    "sex": "Male",
+    "faction": "Биотехника",
+    "virtue": "Решительность",
+    "vice": "Жадность",
+    "beats": 0,
+    "experience": 0,
+    "progress": [
+      {
+        "name": "Бесплатно",
+        "beats": 3,
+        "arcaneBeats": 0
+      },
+      {
+        "name": "Пару гопников и работа",
+        "beats": 1,
+        "arcaneBeats": 0
+      },
+      {
+        "name": "Крит провал",
+        "beats": 1,
+        "arcaneBeats": 0
+      },
+      {
+        "name": "Пощада",
+        "beats": 1,
+        "arcaneBeats": 0
+      },
+      {
+        "name": "Выжить",
+        "beats": 1,
+        "arcaneBeats": 0
+      },
+      {
+        "name": "Бит из за Кунико",
+        "beats": 1,
+        "arcaneBeats": 0
+      },
+      {
+        "name": "Прилюдия к рейду",
+        "beats": 2,
+        "arcaneBeats": 0
+      },
+      {
+        "name": "ВЫХОД ИЗ ДЕПРЕСИИ",
+        "beats": -10,
+        "arcaneBeats": 0
+      }
+    ],
+    "willpower": {
+      "value": 3,
+      "max": 5
+    },
+    "aspirations": "Найти работу (К) +\nВыйти из депрессии (К) +\nВыжить (К) +\nНайти информацию о прибывшем (К) \nСовершить рейд (К)  \nЗаработать на безбедную старость (Д)",
+    "integrity": 3,
+    "scelestiType": "Rabashak",
+    "storedParadox": 0,
+    "patternParadox": 0,
+    "shadowName": "",
+    "mage_traits": {
+      "gnosis": {
+        "value": 0
+      },
+      "wisdom": {
+        "value": 7
+      },
+      "joining": {
+        "value": 1
+      },
+      "activeSpellMaximum": {
+        "value": 0
+      }
+    },
+    "mana": {
+      "value": 0,
+      "max": 0
+    },
+    "arcaneBeats": 0,
+    "arcaneExperience": 0,
+    "obsessions": "",
+    "nimbus": "",
+    "path": "",
+    "order": "",
+    "legacy": "",
+    "arcana_gross": {
+      "forces": {
+        "value": 0,
+        "isInferior": false,
+        "isRuling": false
+      },
+      "life": {
+        "value": 0,
+        "isInferior": false,
+        "isRuling": false
+      },
+      "matter": {
+        "value": 0,
+        "isInferior": false,
+        "isRuling": false
+      },
+      "space": {
+        "value": 0,
+        "isInferior": false,
+        "isRuling": false
+      },
+      "time": {
+        "value": 0,
+        "isInferior": false,
+        "isRuling": false
+      }
+    },
+    "arcana_subtle": {
+      "death": {
+        "value": 0,
+        "isInferior": false,
+        "isRuling": false
+      },
+      "fate": {
+        "value": 0,
+        "isInferior": false,
+        "isRuling": false
+      },
+      "mind": {
+        "value": 0,
+        "isInferior": false,
+        "isRuling": false
+      },
+      "prime": {
+        "value": 0,
+        "isInferior": false,
+        "isRuling": false
+      },
+      "spirit": {
+        "value": 0,
+        "isInferior": false,
+        "isRuling": false
+      }
+    },
+    "clan": "",
+    "bloodline": "",
+    "covenant": "",
+    "family": "",
+    "vampireAge": 0,
+    "vampire_traits": {
+      "bloodPotency": {
+        "value": 0
+      },
+      "humanity": {
+        "value": 7
+      }
+    },
+    "touchstones_vampire": {
+      "1": "",
+      "2": "",
+      "3": "",
+      "4": "",
+      "5": "",
+      "6": "",
+      "7": "",
+      "8": "",
+      "9": "",
+      "10": ""
+    },
+    "vitae": {
+      "value": 0,
+      "max": 0
+    },
+    "banes": "",
+    "disciplines_common": {
+      "celerity": {
+        "value": 0,
+        "isClan": false
+      },
+      "resilience": {
+        "value": 0,
+        "isClan": false
+      },
+      "vigor": {
+        "value": 0,
+        "isClan": false
+      },
+      "animalism": {
+        "value": 0,
+        "isClan": false
+      },
+      "obfuscate": {
+        "value": 0,
+        "isClan": false
+      },
+      "cruac": {
+        "value": 0,
+        "isClan": false
+      }
+    },
+    "disciplines_unique": {
+      "auspex": {
+        "value": 0,
+        "isClan": false
+      },
+      "dominate": {
+        "value": 0,
+        "isClan": false
+      },
+      "majesty": {
+        "value": 0,
+        "isClan": false
+      },
+      "nightmare": {
+        "value": 0,
+        "isClan": false
+      },
+      "protean": {
+        "value": 0,
+        "isClan": false
+      },
+      "thebanSorcery": {
+        "value": 0,
+        "isClan": false
+      }
+    },
+    "disciplines_own": {},
+    "seeming": "",
+    "kith": "",
+    "court": "",
+    "trueFaeTitles": "",
+    "faeTitle": "",
+    "frailties": "",
+    "mienDescription": "",
+    "seemingBlessing": "",
+    "seemingCurse": "",
+    "kithBlessing": "",
+    "touchstones_changeling": {
+      "1": "",
+      "2": ""
+    },
+    "glamour": {
+      "value": 10,
+      "max": 10
+    },
+    "clarity": {
+      "value": 2,
+      "max": 2,
+      "severe": 2
+    },
+    "goblinDebt": {
+      "value": 10,
+      "max": 10
+    },
+    "changeling_traits": {
+      "wyrd": {
+        "value": 1
+      },
+      "mantle": {
+        "value": 1
+      }
+    },
+    "auspice": "",
+    "tribe": "",
+    "werewolf_traits": {
+      "primalUrge": {
+        "value": 1
+      },
+      "harmony": {
+        "value": 7
+      }
+    },
+    "werewolf_renown": {
+      "purity": {
+        "value": 0
+      },
+      "glory": {
+        "value": 0
+      },
+      "honor": {
+        "value": 0
+      },
+      "wisdom": {
+        "value": 0
+      },
+      "cunning": {
+        "value": 0
+      }
+    },
+    "essence": {
+      "value": 0,
+      "max": 10
+    },
+    "isDreaming": false,
+    "attributes_physical_dream": {
+      "power": {
+        "value": 0
+      }
+    },
+    "attributes_social_dream": {
+      "finesse": {
+        "value": 0
+      }
+    },
+    "attributes_mental_dream": {
+      "resistance": {
+        "value": 0
+      }
+    },
+    "dream_health": {
+      "max": 5,
+      "lethal": 5,
+      "aggravated": 5,
+      "value": 5
+    },
+    "incarnation": "",
+    "agenda": "",
+    "catalyst": "",
+    "aether": {
+      "value": 7,
+      "max": 10
+    },
+    "demon_traits": {
+      "primum": {
+        "value": 1
+      }
+    },
+    "cipher": "",
+    "cipherVisible": false,
+    "finalTruth": "",
+    "finalTruthVisible": false,
+    "cell": "",
+    "compact": "",
+    "conspiracy": "",
+    "theCode": "",
+    "hunter_traits": {
+      "advanced_armory": {
+        "value": 0
+      },
+      "benediction": {
+        "value": 0
+      },
+      "elixir": {
+        "value": 0
+      }
+    },
+    "touchstones_hunter": {
+      "1": "",
+      "2": "",
+      "3": "",
+      "4": "",
+      "5": "",
+      "6": "",
+      "7": "",
+      "8": "",
+      "9": "",
+      "10": "Кожанка"
+    },
+    "geistId": "",
+    "burden": "",
+    "remembranceTraits": [],
+    "sineater_traits": {
+      "synergy": {
+        "value": 1
+      }
+    },
+    "touchstones_sineater": {
+      "1": "",
+      "2": "",
+      "3": "",
+      "4": "",
+      "5": "",
+      "6": "",
+      "7": "",
+      "8": "",
+      "9": "",
+      "10": ""
+    },
+    "plasm": {
+      "value": 10,
+      "max": 10
+    },
+    "haunts": {
+      "boneyard": {
+        "value": 0,
+        "hasAffinity": false
+      },
+      "caul": {
+        "value": 0,
+        "hasAffinity": false
+      },
+      "curse": {
+        "value": 0,
+        "hasAffinity": false
+      },
+      "dirge": {
+        "value": 0,
+        "hasAffinity": false
+      },
+      "marionette": {
+        "value": 0,
+        "hasAffinity": false
+      },
+      "memoria": {
+        "value": 0,
+        "hasAffinity": false
+      },
+      "oracle": {
+        "value": 0,
+        "hasAffinity": false
+      },
+      "rage": {
+        "value": 0,
+        "hasAffinity": false
+      },
+      "shroud": {
+        "value": 0,
+        "hasAffinity": false
+      },
+      "tomb": {
+        "value": 0,
+        "hasAffinity": false
+      },
+      "void": {
+        "value": 0,
+        "hasAffinity": false
+      },
+      "well": {
+        "value": 0,
+        "hasAffinity": false
+      }
+    },
+    "mummy_traits": {
+      "memory": {
+        "value": 3,
+        "max": 10
+      },
+      "sekhem": {
+        "value": 10,
+        "max": 10
+      }
+    },
+    "mummy_pillars": {
+      "ab": {
+        "value": 0,
+        "points": 0
+      },
+      "ba": {
+        "value": 0,
+        "points": 0
+      },
+      "ka": {
+        "value": 0,
+        "points": 0
+      },
+      "ren": {
+        "value": 0,
+        "points": 0
+      },
+      "sheut": {
+        "value": 0,
+        "points": 0
+      }
+    },
+    "deviantOrigin": "",
+    "deviantClade": "",
+    "deviantForms": "",
+    "isDevoted": false,
+    "deviant_traits": {
+      "acclimation": {
+        "value": 0
+      },
+      "stability": {
+        "major": 5,
+        "medium": 5,
+        "value": 5,
+        "max": 0
+      }
+    },
+    "prometheanLineage": "",
+    "prometheanRefinement": "",
+    "prometheanRole": "",
+    "refinementCondition": "",
+    "journeyttr": "no",
+    "dateOfCreation": "",
+    "pandoranType": "",
+    "praecipitatusType": "",
+    "pandoranRank": 1,
+    "stolenPyros": 0,
+    "magnitude": 0,
+    "promethean_traits": {
+      "pilgrimage": {
+        "value": 1
+      },
+      "azoth": {
+        "value": 1
+      },
+      "pyros": {
+        "value": 5,
+        "max": 10
+      }
+    },
+    "characterType": "hunter",
+    "characterVariant": "hunter",
+    "lodge": "",
+    "touchstone_flesh": "",
+    "touchstone_spirit": "",
+    "kuruthTriggers": "",
+    "hunterAspect": "",
+    "auspiceBenefit": "",
+    "hunterCell": "",
+    "hunterCompact": "",
+    "hunterConspiracy": "The Cheiron Group",
+    "decree": "",
+    "guild": "",
+    "judge": "",
+    "mummy_touchstones": "",
+    "cult": {
+      "name": "",
+      "type": "conspiracy",
+      "virtue": "",
+      "vice": "",
+      "reach": null,
+      "grasp": null,
+      "beats": null,
+      "exp": null,
+      "doctrines": ""
+    }
+  },
+  "prototypeToken": {
+    "name": "Artem",
+    "displayName": 0,
+    "actorLink": true,
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "texture": {
+      "src": "tokenizer/pc-images/otec_anufriy.Token.webp?1795604721982",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false
+  },
+  "items": [
+    {
+      "name": "Dalu",
+      "type": "form",
+      "img": "systems/mta/icons/forms/Dalu.svg",
+      "system": {
+        "effects": [
+          {
+            "name": "attributes_physical.strength",
+            "value": 1,
+            "overFive": true
+          },
+          {
+            "name": "attributes_physical.stamina",
+            "value": 1,
+            "overFive": true
+          },
+          {
+            "name": "attributes_social.manipulation",
+            "value": -1,
+            "overFive": true
+          },
+          {
+            "name": "derivedTraits.size",
+            "value": 1,
+            "overFive": true
+          },
+          {
+            "name": "derivedTraits.perception",
+            "value": 2,
+            "overFive": true
+          }
+        ],
+        "effectsActive": false,
+        "specialEffects": [],
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "description": "",
+        "description_short": "Teeth/Claws +0L\nDefense vs. Firearms\nMild Lunacy\nBadass Motherfucker",
+        "subname": "Near-Human"
+      },
+      "_id": "pVl43R4Zrc1zYw9M",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036806894,
+        "modifiedTime": 1796036806894,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "name": "Hishu",
+      "type": "form",
+      "img": "systems/mta/icons/forms/Hishu.svg",
+      "system": {
+        "effects": [
+          {
+            "name": "derivedTraits.perception",
+            "value": 1,
+            "overFive": true
+          }
+        ],
+        "effectsActive": true,
+        "specialEffects": [],
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "description": "",
+        "description_short": "Sheep's Clothing",
+        "subname": "Human"
+      },
+      "_id": "FFuTLqaNcFFIEdwT",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036806894,
+        "modifiedTime": 1796036806894,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "name": "Gauru",
+      "type": "form",
+      "img": "systems/mta/icons/forms/Gauru.svg",
+      "system": {
+        "effects": [
+          {
+            "name": "attributes_physical.strength",
+            "value": 3,
+            "overFive": true
+          },
+          {
+            "name": "attributes_physical.dexterity",
+            "value": 1,
+            "overFive": true
+          },
+          {
+            "name": "attributes_physical.stamina",
+            "value": 2,
+            "overFive": true
+          },
+          {
+            "name": "derivedTraits.size",
+            "value": 2,
+            "overFive": true
+          },
+          {
+            "name": "derivedTraits.perception",
+            "value": 3,
+            "overFive": true
+          }
+        ],
+        "effectsActive": false,
+        "specialEffects": [],
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "description": "",
+        "description_short": "Teeth/Claws +2L\n(Initiative +3)\nDefense vs. Firearms\nFull Lunacy\nRegeneration\nRage\nPrimal Fear",
+        "subname": "Wolf-Man"
+      },
+      "_id": "MRbJxm2otMY24b5o",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036806894,
+        "modifiedTime": 1796036806894,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "name": "Urshul",
+      "type": "form",
+      "img": "systems/mta/icons/forms/Urshul.svg",
+      "system": {
+        "effects": [
+          {
+            "name": "attributes_physical.strength",
+            "value": 2,
+            "overFive": true
+          },
+          {
+            "name": "attributes_physical.dexterity",
+            "value": 2,
+            "overFive": true
+          },
+          {
+            "name": "attributes_physical.stamina",
+            "value": 2,
+            "overFive": true
+          },
+          {
+            "name": "attributes_social.manipulation",
+            "value": -1,
+            "overFive": true
+          },
+          {
+            "name": "derivedTraits.size",
+            "value": 1,
+            "overFive": true
+          },
+          {
+            "name": "derivedTraits.speed",
+            "value": 3,
+            "overFive": true
+          },
+          {
+            "name": "derivedTraits.perception",
+            "value": 3,
+            "overFive": true
+          }
+        ],
+        "effectsActive": false,
+        "specialEffects": [],
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "description": "",
+        "description_short": "Teeth +2L/Claws +1L\nDefense vs. Firearms\nModerate Lunacy\nWeaken the Prey",
+        "subname": "Near-Wolf"
+      },
+      "_id": "uYmRMrov6EvHFnNz",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036806894,
+        "modifiedTime": 1796036806894,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "name": "Urhan",
+      "type": "form",
+      "img": "systems/mta/icons/forms/Urhan.svg",
+      "system": {
+        "effects": [
+          {
+            "name": "attributes_physical.dexterity",
+            "value": 2,
+            "overFive": true
+          },
+          {
+            "name": "attributes_physical.stamina",
+            "value": 1,
+            "overFive": true
+          },
+          {
+            "name": "attributes_social.manipulation",
+            "value": -1,
+            "overFive": true
+          },
+          {
+            "name": "derivedTraits.size",
+            "value": -1,
+            "overFive": true
+          },
+          {
+            "name": "derivedTraits.speed",
+            "value": 3,
+            "overFive": true
+          },
+          {
+            "name": "derivedTraits.perception",
+            "value": 4,
+            "overFive": true
+          }
+        ],
+        "effectsActive": false,
+        "specialEffects": [],
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "description": "",
+        "description_short": "Teeth +1L\nChase Down",
+        "subname": "Wolf"
+      },
+      "_id": "kFn8Vj8VS7xFWqgv",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036806894,
+        "modifiedTime": 1796036806894,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "name": "Последнее прибежище",
+      "type": "merit",
+      "_id": "tE5WgmbIbzvsrgwp",
+      "img": "systems/mta/icons/placeholders/Merit.svg",
+      "system": {
+        "effects": [
+          {
+            "name": "attributes_physical.strength",
+            "value": 0,
+            "overFive": false
+          }
+        ],
+        "effectsActive": false,
+        "specialEffects": [],
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "description": "<div><p><span style=\"mso-spacerun:&#x27;yes&#x27;;font-size:12pt;font-family:&#x27;Times New Roman&#x27;;color:rgb(0,0,0);font-weight:bold;\"><strong>Эффект: </strong></span><span style=\"mso-spacerun:&#x27;yes&#x27;;font-size:12pt;font-family:&#x27;Times New Roman&#x27;;color:rgb(0,0,0);\">Охотник получает когти, позволяющие ему наносить летальный урон в</span></p></div><div><p><span style=\"mso-spacerun:&#x27;yes&#x27;;font-size:12pt;font-family:&#x27;Times New Roman&#x27;;color:rgb(0,0,0);\">результате рукопашной атаки, или клыки, наносящие +1 очко летального урона.</span></p></div><div><p><span style=\"mso-spacerun:&#x27;yes&#x27;;font-size:12pt;font-family:&#x27;Times New Roman&#x27;;color:rgb(0,0,0);\">Последнее требует успешного захвата цели перед укусом. Вложив два очка в это</span></p></div><div><p><span style=\"mso-spacerun:&#x27;yes&#x27;;font-size:12pt;font-family:&#x27;Times New Roman&#x27;;color:rgb(0,0,0);\">Преимущество, охотник получает оба вида атаки.</span></p></div><div><p><span style=\"mso-spacerun:&#x27;yes&#x27;;font-size:12pt;font-family:&#x27;Times New Roman&#x27;;color:rgb(0,0,0);font-weight:bold;\"><strong>Особенность: </strong></span><span style=\"mso-spacerun:&#x27;yes&#x27;;font-size:12pt;font-family:&#x27;Times New Roman&#x27;;color:rgb(0,0,0);\">Если только охотник не использует своё оружие на глазах у свидетелей,</span></p></div><div><p><span style=\"mso-spacerun:&#x27;yes&#x27;;font-size:12pt;font-family:&#x27;Times New Roman&#x27;;color:rgb(0,0,0);\">при попытке обнаружить спрятанное оружие у охотника им придётся сделать бросок на</span></p></div><div><p><span style=\"mso-spacerun:&#x27;yes&#x27;;font-size:12pt;font-family:&#x27;Times New Roman&#x27;;color:rgb(0,0,0);\">Сообразительность + Самообладание со штрафом -4. Если у персонажа есть основания</span></p></div><div><p><span style=\"mso-spacerun:&#x27;yes&#x27;;font-size:12pt;font-family:&#x27;Times New Roman&#x27;;color:rgb(0,0,0);\">подозревать охотника в использовании биологических модификаций (например, если он</span></p></div><div><p><span style=\"mso-spacerun:&#x27;yes&#x27;;font-size:12pt;font-family:&#x27;Times New Roman&#x27;;color:rgb(0,0,0);\">уже видел это Достижение в действии или сталкивался с вампирами и аналогичными</span></p></div><div><p><span style=\"mso-spacerun:&#x27;yes&#x27;;font-size:12pt;font-family:&#x27;Times New Roman&#x27;;color:rgb(0,0,0);\">монстрами), штраф понижается до -2.</span></p></div>",
+        "rating": 2
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036806894,
+        "modifiedTime": 1796036806894,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "name": "Профессиональная подготовка",
+      "type": "merit",
+      "_id": "f0TTLarapvoet2RO",
+      "img": "systems/mta/icons/placeholders/Merit.svg",
+      "system": {
+        "effects": [],
+        "effectsActive": false,
+        "specialEffects": [],
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "description": "<p>9-again на огнестрел</p>",
+        "rating": 2
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036806894,
+        "modifiedTime": 1796036806894,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "name": "Контакты",
+      "type": "merit",
+      "_id": "3b0ZGVc2Gqrq65qx",
+      "img": "systems/mta/icons/placeholders/Merit.svg",
+      "system": {
+        "effects": [],
+        "effectsActive": false,
+        "specialEffects": [],
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "description": "<p>Старые сослуживцы</p>",
+        "rating": 2
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036806894,
+        "modifiedTime": 1796036806894,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "name": "Неутомимость",
+      "type": "merit",
+      "_id": "zdQzxbdq7pQG2Pn5",
+      "img": "systems/mta/icons/placeholders/Merit.svg",
+      "system": {
+        "effects": [],
+        "effectsActive": false,
+        "specialEffects": [],
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "description": "<p>Эффект: Штрафы, вызванные усталостью или ранами, сокращаются на уровень этого Преимущества. Например, персонаж, получивший ранение во второй клетке Здоровья с конца, будет игнорировать штраф -2 при обладании вторым уровнем Неутомимости.</p>",
+        "rating": 2
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036806894,
+        "modifiedTime": 1796036806894,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "name": "Ресурсы",
+      "type": "merit",
+      "_id": "szKLnpqImo3avw9M",
+      "img": "systems/mta/icons/placeholders/Merit.svg",
+      "system": {
+        "effects": [],
+        "effectsActive": false,
+        "specialEffects": [],
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "description": "",
+        "rating": 2
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036806894,
+        "modifiedTime": 1796036806894,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "name": "Подкожная броня",
+      "type": "merit",
+      "_id": "GPZso40KDme77Bnj",
+      "img": "systems/mta/icons/placeholders/Merit.svg",
+      "system": {
+        "effects": [
+          {
+            "name": "attributes_physical.dexterity",
+            "value": -1,
+            "overFive": true
+          },
+          {
+            "name": "derivedTraits.armor",
+            "value": 3,
+            "overFive": true
+          },
+          {
+            "name": "derivedTraits.ballistic",
+            "value": 3,
+            "overFive": true
+          }
+        ],
+        "effectsActive": true,
+        "specialEffects": [],
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "description": "",
+        "rating": 2
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036806894,
+        "modifiedTime": 1796036806894,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "name": "Статус",
+      "type": "merit",
+      "_id": "8ihU20ypV4UYqW5e",
+      "img": "systems/mta/icons/placeholders/Merit.svg",
+      "system": {
+        "effects": [],
+        "effectsActive": false,
+        "specialEffects": [],
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "description": "",
+        "rating": 1
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036806894,
+        "modifiedTime": 1796036806894,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "name": "Câblage neuromoteur intégral",
+      "type": "merit",
+      "_id": "dSkgP7edpFLe5Isf",
+      "img": "systems/mta/icons/placeholders/Merit.svg",
+      "system": {
+        "effects": [
+          {
+            "name": "attributes_physical.dexterity",
+            "value": 1,
+            "overFive": true
+          },
+          {
+            "name": "derivedTraits.speed",
+            "value": 1,
+            "overFive": true
+          },
+          {
+            "name": "generalModifiers.physicalDicePools",
+            "value": 2,
+            "overFive": true
+          }
+        ],
+        "effectsActive": true,
+        "specialEffects": [],
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "description": "",
+        "rating": 3
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036806894,
+        "modifiedTime": 1796036806894,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "name": "Fastpath",
+      "type": "merit",
+      "_id": "ysNOK2UTLkVYoC4p",
+      "img": "systems/mta/icons/placeholders/Merit.svg",
+      "system": {
+        "effects": [
+          {
+            "name": "attributes_physical.dexterity",
+            "value": 2,
+            "overFive": true
+          }
+        ],
+        "effectsActive": true,
+        "specialEffects": [],
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "description": "",
+        "rating": 1
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036806894,
+        "modifiedTime": 1796036806894,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "name": "Muscle and bone lace",
+      "type": "merit",
+      "_id": "SZLijVfusvUcGRhz",
+      "img": "systems/mta/icons/placeholders/Merit.svg",
+      "system": {
+        "effects": [
+          {
+            "name": "attributes_physical.strength",
+            "value": 3,
+            "overFive": true
+          },
+          {
+            "name": "attributes_physical.stamina",
+            "value": 3,
+            "overFive": true
+          }
+        ],
+        "effectsActive": true,
+        "specialEffects": [],
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "description": "",
+        "rating": 1
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036806894,
+        "modifiedTime": 1796036806894,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "name": "Endoarmure",
+      "type": "merit",
+      "_id": "zBQoDQdt5OXpIsyT",
+      "img": "systems/mta/icons/placeholders/Merit.svg",
+      "system": {
+        "effects": [
+          {
+            "name": "attributes_physical.strength",
+            "value": -2,
+            "overFive": false
+          },
+          {
+            "name": "attributes_physical.stamina",
+            "value": -2,
+            "overFive": false
+          },
+          {
+            "name": "derivedTraits.armor",
+            "value": 3,
+            "overFive": false
+          },
+          {
+            "name": "derivedTraits.ballistic",
+            "value": 3,
+            "overFive": false
+          }
+        ],
+        "effectsActive": true,
+        "specialEffects": [],
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "description": "",
+        "rating": 1
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036806894,
+        "modifiedTime": 1796036806894,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "name": "Grafted muscle",
+      "type": "merit",
+      "_id": "VoHwwjWCUa8dps7h",
+      "img": "systems/mta/icons/placeholders/Merit.svg",
+      "system": {
+        "effects": [
+          {
+            "name": "attributes_physical.stamina",
+            "value": 2,
+            "overFive": true
+          },
+          {
+            "name": "attributes_physical.strength",
+            "value": 2,
+            "overFive": true
+          }
+        ],
+        "effectsActive": true,
+        "specialEffects": [],
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "description": "",
+        "rating": 2
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036806894,
+        "modifiedTime": 1796036806894,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "name": "Reflex boost",
+      "type": "merit",
+      "_id": "FDl6a5GoVqeMcZhq",
+      "img": "systems/mta/icons/placeholders/Merit.svg",
+      "system": {
+        "effects": [
+          {
+            "name": "attributes_physical.dexterity",
+            "value": 1,
+            "overFive": false
+          }
+        ],
+        "effectsActive": true,
+        "specialEffects": [],
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "description": "",
+        "rating": 1
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036806894,
+        "modifiedTime": 1796036806894,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "name": "PowerAct",
+      "type": "merit",
+      "_id": "wHzrj3ra0xd8E1ry",
+      "img": "systems/mta/icons/placeholders/Merit.svg",
+      "system": {
+        "effects": [
+          {
+            "name": "attributes_physical.stamina",
+            "value": 3,
+            "overFive": false
+          }
+        ],
+        "effectsActive": true,
+        "specialEffects": [],
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "description": "",
+        "rating": 1
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036806894,
+        "modifiedTime": 1796036806894,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "name": "Class 17 security armor",
+      "type": "armor",
+      "_id": "piTutRhXqmJo4eEv",
+      "img": "systems/mta/icons/placeholders/Armor.svg",
+      "system": {
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "strengthReq": 1,
+        "traits": [],
+        "equipped": true,
+        "isMagical": false,
+        "magicType": "",
+        "magicClass": "",
+        "unlockAttribute": "",
+        "quantity": 1,
+        "durability": 1,
+        "structure": {
+          "value": 1,
+          "max": 1
+        },
+        "mana": {
+          "value": 0,
+          "max": 0
+        },
+        "description": "",
+        "availability": 1,
+        "effects": [
+          {
+            "name": "attributes_physical.dexterity",
+            "value": -2,
+            "overFive": false
+          }
+        ],
+        "effectsActive": false,
+        "specialEffects": [],
+        "rating": 4,
+        "ballistic": 4,
+        "defenseMod": 0,
+        "speedMod": 0,
+        "coverage": {
+          "torso": true,
+          "arms": true,
+          "legs": true,
+          "head": true
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036806894,
+        "modifiedTime": 1796036806894,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "name": "Dover GA-1112 Autogun",
+      "type": "firearm",
+      "_id": "QiKsa8DRX7w1z7Xu",
+      "img": "systems/mta/icons/placeholders/Firearm.svg",
+      "system": {
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "damage": 6,
+        "initiativeMod": 0,
+        "penetration": 6,
+        "noSuccessesToDamage": false,
+        "applyDefense": false,
+        "damageType": "lethal",
+        "autofireModes": [
+          "short",
+          null,
+          "long"
+        ],
+        "strengthReq": 1,
+        "traits": [],
+        "diceBonus": 1,
+        "size": 1,
+        "equipped": true,
+        "isMagical": false,
+        "magicType": "",
+        "magicClass": "",
+        "unlockAttribute": "",
+        "quantity": 1,
+        "durability": 1,
+        "structure": {
+          "value": 1,
+          "max": 1
+        },
+        "mana": {
+          "value": 0,
+          "max": 0
+        },
+        "description": "",
+        "availability": 1,
+        "effects": [],
+        "effectsActive": false,
+        "specialEffects": [],
+        "ranges": {
+          "short": 20,
+          "medium": 40,
+          "long": 1000
+        },
+        "capacity": 400,
+        "magazine": {
+          "name": "Пулемет",
+          "type": "ammo",
+          "img": "systems/mta/icons/placeholders/Ammo.svg",
+          "system": {
+            "equipped": false,
+            "isMagical": false,
+            "magicType": "",
+            "magicClass": "",
+            "unlockAttribute": "",
+            "quantity": 400,
+            "durability": 1,
+            "structure": {
+              "value": 1,
+              "max": 1
+            },
+            "mana": {
+              "value": 0,
+              "max": 0
+            },
+            "description": "",
+            "availability": 1,
+            "cartridge": "9mm"
+          },
+          "folder": null,
+          "sort": 0,
+          "ownership": {
+            "default": 0,
+            "v0wm62YSA5CPwMWy": 3
+          },
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.367",
+            "systemId": "mta",
+            "systemVersion": "0.19.1",
+            "createdTime": 1795990175183,
+            "modifiedTime": 1795990182602,
+            "lastModifiedBy": "v0wm62YSA5CPwMWy",
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "cmICYHG6HMsqhIKd",
+          "effects": []
+        },
+        "cartridge": "9mm"
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036806894,
+        "modifiedTime": 1796036806894,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "name": "Cyberdyn Auto Shotgun",
+      "type": "firearm",
+      "_id": "1lLfDDkNoSEcWbHb",
+      "img": "systems/mta/icons/placeholders/Firearm.svg",
+      "system": {
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "damage": 8,
+        "initiativeMod": 0,
+        "penetration": 0,
+        "noSuccessesToDamage": false,
+        "applyDefense": false,
+        "damageType": "lethal",
+        "autofireModes": [
+          "short",
+          null,
+          "long"
+        ],
+        "strengthReq": 1,
+        "traits": [],
+        "diceBonus": 0,
+        "size": 1,
+        "equipped": false,
+        "isMagical": false,
+        "magicType": "",
+        "magicClass": "",
+        "unlockAttribute": "",
+        "quantity": 1,
+        "durability": 1,
+        "structure": {
+          "value": 1,
+          "max": 1
+        },
+        "mana": {
+          "value": 0,
+          "max": 0
+        },
+        "description": "",
+        "availability": 1,
+        "effects": [],
+        "effectsActive": false,
+        "specialEffects": [],
+        "ranges": {
+          "short": 20,
+          "medium": 40,
+          "long": 75
+        },
+        "capacity": 16,
+        "magazine": {
+          "name": "Дробь",
+          "type": "ammo",
+          "img": "systems/mta/icons/placeholders/Ammo.svg",
+          "system": {
+            "equipped": false,
+            "isMagical": false,
+            "magicType": "",
+            "magicClass": "",
+            "unlockAttribute": "",
+            "quantity": 16,
+            "durability": 1,
+            "structure": {
+              "value": 1,
+              "max": 1
+            },
+            "mana": {
+              "value": 0,
+              "max": 0
+            },
+            "description": "",
+            "availability": 1,
+            "cartridge": ".38 Special"
+          },
+          "folder": null,
+          "sort": 0,
+          "ownership": {
+            "default": 0,
+            "v0wm62YSA5CPwMWy": 3
+          },
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.367",
+            "systemId": "mta",
+            "systemVersion": "0.19.1",
+            "createdTime": 1795990164270,
+            "modifiedTime": 1795990170899,
+            "lastModifiedBy": "v0wm62YSA5CPwMWy",
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "aOR13QxPu2CcrZVU",
+          "effects": []
+        },
+        "cartridge": ".38 Special"
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036806894,
+        "modifiedTime": 1796036806894,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "name": "Мгновенное извлечение (•)",
+      "type": "merit",
+      "_id": "Ae9Yfy1hxrEu1FOv",
+      "img": "systems/mta/icons/placeholders/Merit.svg",
+      "system": {
+        "effects": [],
+        "effectsActive": false,
+        "specialEffects": [],
+        "dicePool": {
+          "value": 0,
+          "attributes": [],
+          "macro": "",
+          "comment": "",
+          "ignoreUnskilled": false
+        },
+        "description": "<p>Эффект: Вы способны выхватить любое оружие, соответствующее вашей Специализации, в качестве пассивного действия.</p>",
+        "rating": 1
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036806894,
+        "modifiedTime": 1796036806894,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "name": "New Ammo",
+      "type": "ammo",
+      "_id": "d9trjMJYguXPWv2O",
+      "img": "systems/mta/icons/placeholders/Ammo.svg",
+      "system": {
+        "equipped": false,
+        "isMagical": false,
+        "magicType": "",
+        "magicClass": "",
+        "unlockAttribute": "",
+        "quantity": 400,
+        "durability": 1,
+        "structure": {
+          "value": 1,
+          "max": 1
+        },
+        "mana": {
+          "value": 0,
+          "max": 0
+        },
+        "description": "",
+        "availability": 1,
+        "cartridge": "9mm"
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036806894,
+        "modifiedTime": 1796036806894,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "name": "Called Shot",
+      "type": "tactic",
+      "_id": "8ltb0d3Mb0zdOAX5",
+      "img": "systems/mta/icons/placeholders/Tactic.svg",
+      "system": {
+        "favored": false,
+        "dicepools_primary": [],
+        "dicepools_secondary": [],
+        "description": ""
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036806894,
+        "modifiedTime": 1796036806894,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "name": "Scatter",
+      "type": "tactic",
+      "_id": "eydvAUtWUvKyjtnX",
+      "img": "systems/mta/icons/placeholders/Tactic.svg",
+      "system": {
+        "favored": false,
+        "dicepools_primary": [],
+        "dicepools_secondary": [],
+        "description": ""
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036806894,
+        "modifiedTime": 1796036806894,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "name": "Controlled Immolation",
+      "type": "tactic",
+      "_id": "vqiukqtzcR7lEjkw",
+      "img": "systems/mta/icons/placeholders/Tactic.svg",
+      "system": {
+        "favored": false,
+        "dicepools_primary": [],
+        "dicepools_secondary": [],
+        "description": ""
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "mta",
+        "systemVersion": "0.19.3",
+        "createdTime": 1796036806894,
+        "modifiedTime": 1796036806894,
+        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    }
+  ],
+  "effects": [],
+  "ownership": {
+    "default": 3
+  },
+  "flags": {
+    "mta": {
+      "lastRolledItem": "1lLfDDkNoSEcWbHb",
+      "rollReturn": {
+        "class": "Roll",
+        "options": {},
+        "dice": [],
+        "formula": "1d10x>=8cs>=10",
+        "terms": [
+          {
+            "class": "Die",
+            "options": {
+              "flavor": null
+            },
+            "evaluated": true,
+            "number": 1,
+            "faces": 10,
+            "modifiers": [
+              "x>=8",
+              "cs>=10"
+            ],
+            "results": [
+              {
+                "result": 7,
+                "active": true,
+                "success": false,
+                "count": 0
+              }
+            ]
+          }
+        ],
+        "total": 0,
+        "evaluated": true
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "mta",
+    "systemVersion": "0.19.3",
+    "createdTime": 1796036806894,
+    "modifiedTime": 1796048676315,
+    "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": {
+      "worldId": "chicago-spiritorthe-return",
+      "uuid": "Actor.kPyYzse5NFBmiAFi",
+      "coreVersion": "14.370",
+      "systemId": "mta",
+      "systemVersion": "0.19.3"
+    }
+  }
+}
