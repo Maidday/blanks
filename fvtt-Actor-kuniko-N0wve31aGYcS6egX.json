@@ -1,5 +1,5 @@
 {
-  "folder": "og8wrDFlz15MmE5b",
+  "folder": "2f2UcrkKDkUscbQq",
   "name": "Кунико",
   "type": "character",
   "img": "tokenizer/pc-images/kuniko.Avatar.webp?1796036850559",
@@ -7,12 +7,12 @@
     "usesDreadPowers": false,
     "health": {
       "max": 10,
-      "lethal": 8,
+      "lethal": 7,
       "aggravated": 10,
-      "value": 8,
+      "value": 7,
       "marked": "0,0,0,0,0,0,0,0,0,0"
     },
-    "description": "<p>мельчешение постоянное, сидя на стуле внимание зачекал на телефоне белые нити светятся сквозь телефон заклинание 20 лет назад вызжена надпись [CLEAR] (белый шум заменяется на белые экраны и слышно писк) по радио играет старая передача</p><p>сунган индастрис (1995)главные враги (2003)тенсон (с милитехом) сунган друзья арасака</p><p></p><p></p><p>Акулис (спец охотник на людей, преследует тех кто нарушил табу, и приводит на суд с 10 лет в бизнесе у него 34 военных импланта он принес на суд 60 человек за последний квартал пол года работает</p><p></p><p>4 лифта в одном 110 в другом 80</p><p></p><p>они ищут - добровольцев для новых експерементальных имплантов откликнулось за все время 3 человека 1 из них густав монк (все висят)</p><p></p><p>заклинание дюрейшин 100 лет 2155 (сдавать кровь) 2075 (2025 начало</p>",
+    "description": "<p>мельчешение постоянное, сидя на стуле внимание зачекал на телефоне белые нити светятся сквозь телефон заклинание 20 лет назад вызжена надпись [CLEAR] (белый шум заменяется на белые экраны и слышно писк) по радио играет старая передача</p><p>сунган индастрис (1995)главные враги (2003)тенсон (с милитехом) сунган друзья арасака</p><p>(Qliphoth)</p><p></p><p></p><p>Акулис (спец охотник на людей, преследует тех кто нарушил табу, и приводит на суд с 10 лет в бизнесе у него 34 военных импланта он принес на суд 60 человек за последний квартал пол года работает</p><p></p><p>4 лифта в одном 110 в другом 80</p><p></p><p>они ищут - добровольцев для новых експерементальных имплантов откликнулось за все время 3 человека 1 из них густав монк (все висят)</p><p></p><p>заклинание дюрейшин 100 лет 2155 (сдавать кровь) 2075 (2025 начало</p><p>Л.В</p><p></p><p></p>",
     "notes": "одежда - Мини-юбка\nволосы - Торчащие/вьющиеся \nКольцо в носу\nЯпонец\nБанда кочевников \nродители Погибли в катастрофе\nв небольшой деревушки или поселке, далеко от города\nДружелюбный и отзывчивый\nНикого\nЛюбовь\nЛюди ненадежны. На них нельзя полагаться.\nИнструмент\nдруг брат или сестра (женщина)\n(мерит на 2 стиль боевой)\nкорпорат  мне должен \nдруг коллега (пизда) \nвраг (женщина) враг дества (просто не нравимся друг другу) она меня не любит ударит в спину (правительство против меня) \n\nВторая одержимость (с Gnosis 3): придумать\n",
     "derivedTraits": {
       "size": {
@@ -241,7 +241,7 @@
     },
     "age": 20,
     "sex": "F/М",
-    "faction": "",
+    "faction": "2",
     "virtue": "Любознательный",
     "vice": "Высокомерный",
     "beats": 0,
@@ -301,13 +301,28 @@
         "name": "конец сессиии",
         "beats": 1,
         "arcaneBeats": 0
+      },
+      {
+        "name": "прошел",
+        "beats": 1,
+        "arcaneBeats": 0
+      },
+      {
+        "name": "добил педика",
+        "beats": 1,
+        "arcaneBeats": 0
+      },
+      {
+        "name": "рейд",
+        "beats": 5,
+        "arcaneBeats": 0
       }
     ],
     "willpower": {
-      "value": 3,
+      "value": 4,
       "max": 6
     },
-    "aspirations": "Короткая: Пережить рейд\nКороткая: Узнать больше заклинании\nДолгосрочная: Попасть за черный заслон и вернуться\n\nдокементы на имя - Розита Лопес\n\nзапомнила важную песенку\n\n1\n2черный лед \n3файл черный лед\n4 стена (нету)\n5 узел управления\n6 черный лед\n7 узел безопасности (двери) (карты доступа передача данных и тд)\n8 лед\n9 ядро (обслуживания)\n\n(шестого 10, пятого 4, четвертого - 4, второго 2 первого один)\n\n",
+    "aspirations": "Короткая: Пережить рейд\nКороткая: Узнать больше заклинании\nДолгосрочная: Попасть за черный заслон и вернуться\n\nдокементы на имя - Розита Лопес\n\nзапомнила важную песенку\n\n(шестого 10, пятого 4, четвертого - 4, второго 2 первого один)\n\n",
     "integrity": 2,
     "scelestiType": "Rabashak",
     "storedParadox": 0,
@@ -328,7 +343,7 @@
       }
     },
     "mana": {
-      "value": 10,
+      "value": 8,
       "max": 11
     },
     "arcaneBeats": 0,
@@ -564,24 +579,25 @@
     "isDreaming": false,
     "attributes_physical_dream": {
       "power": {
-        "value": 0
+        "value": 9
       }
     },
     "attributes_social_dream": {
       "finesse": {
-        "value": 0
+        "value": 4
       }
     },
     "attributes_mental_dream": {
       "resistance": {
-        "value": 0
+        "value": 3
       }
     },
     "dream_health": {
-      "max": 5,
-      "lethal": 5,
-      "aggravated": 5,
-      "value": 5
+      "max": 10,
+      "lethal": 7,
+      "aggravated": 10,
+      "value": 7,
+      "marked": "0,0,0,0,0,0,0,0,0,0"
     },
     "incarnation": "",
     "agenda": "",
@@ -920,12 +936,12 @@
       "sort": 0,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -985,12 +1001,12 @@
       "sort": 0,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -1050,12 +1066,12 @@
       "sort": 0,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -1125,12 +1141,12 @@
       "sort": 0,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -1195,12 +1211,12 @@
       "sort": 0,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -1233,12 +1249,12 @@
       "sort": 100000,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -1273,12 +1289,12 @@
       "sort": 200000,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -1311,12 +1327,12 @@
       "sort": 300000,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -1349,12 +1365,12 @@
       "sort": 400000,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -1387,12 +1403,12 @@
       "sort": 500000,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -1425,12 +1441,12 @@
       "sort": 600000,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -1463,12 +1479,12 @@
       "sort": 700000,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -1501,12 +1517,12 @@
       "sort": 800000,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -1539,12 +1555,12 @@
       "sort": 900000,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -1583,12 +1599,12 @@
       "sort": 1000000,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -1637,12 +1653,12 @@
       "sort": 1100000,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -1686,12 +1702,12 @@
       "sort": 1200000,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -1730,12 +1746,12 @@
       "sort": 1300000,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -1774,12 +1790,12 @@
       "sort": 1400000,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -1818,12 +1834,12 @@
       "sort": 1500000,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -1848,12 +1864,12 @@
       "sort": 0,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -1881,11 +1897,6 @@
         "noSuccessesToDamage": false,
         "applyDefense": false,
         "damageType": "lethal",
-        "autofireModes": [
-          "short",
-          "medium",
-          "long"
-        ],
         "strengthReq": 2,
         "traits": [],
         "diceBonus": 2,
@@ -1961,6 +1972,11 @@
           }
         },
         "cartridge": "12mm",
+        "autofireModes": [
+          "short",
+          "medium",
+          "long"
+        ],
         "clip": {
           "value": 30,
           "max": 30
@@ -1971,12 +1987,12 @@
       "sort": 0,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796044983371,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": 1796760610492,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -2004,11 +2020,6 @@
         "noSuccessesToDamage": false,
         "applyDefense": false,
         "damageType": "lethal",
-        "autofireModes": [
-          null,
-          null,
-          null
-        ],
         "strengthReq": 2,
         "traits": [],
         "diceBonus": 2,
@@ -2084,6 +2095,11 @@
           }
         },
         "cartridge": "9mm",
+        "autofireModes": [
+          null,
+          null,
+          null
+        ],
         "clip": {
           "value": 10,
           "max": 10
@@ -2094,12 +2110,12 @@
       "sort": 0,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796044982960,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -2160,12 +2176,12 @@
       "sort": 0,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796037027517,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -2215,12 +2231,12 @@
       "sort": 100000,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -2270,12 +2286,12 @@
       "sort": 200000,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -2325,12 +2341,12 @@
       "sort": 300000,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -2380,12 +2396,12 @@
       "sort": 400000,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -2419,12 +2435,12 @@
       "sort": 2012500,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -2458,12 +2474,12 @@
       "sort": 2025000,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -2494,15 +2510,15 @@
       },
       "effects": [],
       "folder": null,
-      "sort": 2050000,
+      "sort": 2006250,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": 1796761225586,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -2536,12 +2552,12 @@
       "sort": 1993750,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -2575,12 +2591,12 @@
       "sort": 1946485,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -2614,12 +2630,12 @@
       "sort": 1960157,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -2653,12 +2669,12 @@
       "sort": 1949219,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -2692,12 +2708,12 @@
       "sort": 1954688,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -2731,12 +2747,12 @@
       "sort": 2100000,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -2770,12 +2786,12 @@
       "sort": 1976563,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -2810,12 +2826,12 @@
       "sort": 1987500,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -2849,12 +2865,12 @@
       "sort": 1921875,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -2888,12 +2904,12 @@
       "sort": 1943750,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -2927,12 +2943,12 @@
       "sort": 1965625,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -2967,12 +2983,12 @@
       "sort": 0,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -3007,12 +3023,12 @@
       "sort": 0,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -3053,12 +3069,12 @@
       "sort": 0,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796037047754,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -3104,12 +3120,12 @@
       "sort": 0,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796037036063,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -3144,12 +3160,12 @@
       "sort": 0,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -3188,12 +3204,12 @@
       "sort": 0,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -3243,12 +3259,12 @@
       "sort": 500000,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -3287,7 +3303,7 @@
           "value": 0,
           "max": 0
         },
-        "description": "<p><b>Запас RAM:</b> количество = текущий RAM, максимум 9. +1 в начале каждого своего хода, полный запас после сцены.</p>",
+        "description": "<p><strong>Армор: </strong>+4 против ударов в сети броня/2 маг армор/3 кибер дека. в сумме 9</p><p>Деф 4</p>",
         "availability": 3,
         "effects": [],
         "effectsActive": false,
@@ -3298,12 +3314,12 @@
       "sort": 2300000,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": 1796756629107,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -3353,12 +3369,12 @@
       "sort": 600000,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -3411,12 +3427,12 @@
       "sort": 700000,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -3469,12 +3485,12 @@
       "sort": 950000,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -3527,12 +3543,12 @@
       "sort": 900000,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -3585,12 +3601,12 @@
       "sort": 1000000,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -3643,12 +3659,12 @@
       "sort": 1100000,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -3701,12 +3717,12 @@
       "sort": 1200000,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -3759,12 +3775,12 @@
       "sort": 925000,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -3817,12 +3833,12 @@
       "sort": 1250000,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -3875,12 +3891,12 @@
       "sort": 1500000,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -3933,12 +3949,12 @@
       "sort": 1600000,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -3991,12 +4007,12 @@
       "sort": 1700000,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -4049,12 +4065,12 @@
       "sort": 1950000,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -4107,12 +4123,12 @@
       "sort": 1900000,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -4165,12 +4181,12 @@
       "sort": 2000000,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -4223,12 +4239,12 @@
       "sort": 1925000,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -4281,12 +4297,12 @@
       "sort": 1975000,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -4320,12 +4336,12 @@
       "sort": 1500000,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -4359,12 +4375,12 @@
       "sort": 1600000,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -4398,12 +4414,12 @@
       "sort": 1700000,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -4437,12 +4453,12 @@
       "sort": 2000000,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -4476,12 +4492,12 @@
       "sort": 1900000,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -4514,12 +4530,12 @@
       "sort": 1600000,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -4558,12 +4574,12 @@
       "sort": 1800000,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796038502315,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -4588,12 +4604,12 @@
       "sort": 0,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -4632,12 +4648,12 @@
       "sort": 2000000,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -4676,12 +4692,12 @@
       "sort": 2100000,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036928747,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -4720,12 +4736,12 @@
       "sort": 2200000,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -4764,12 +4780,12 @@
       "sort": 2300000,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -4808,12 +4824,12 @@
       "sort": 2400000,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796048594066,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -4844,20 +4860,20 @@
       "effects": [],
       "folder": null,
       "sort": 1900000,
+      "ownership": {
+        "default": 0
+      },
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
-      },
-      "ownership": {
-        "default": 0
       }
     },
     {
@@ -4901,12 +4917,12 @@
       "sort": 2400000,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -4959,12 +4975,12 @@
       "sort": 2500000,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -5017,12 +5033,12 @@
       "sort": 3800000,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036793800,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -5055,20 +5071,20 @@
       "effects": [],
       "folder": null,
       "sort": 1450000,
+      "ownership": {
+        "default": 0
+      },
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036793800,
-        "modifiedTime": 1796036886628,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
-      },
-      "ownership": {
-        "default": 0
       }
     }
   ],
@@ -5078,12 +5094,12 @@
   },
   "flags": {
     "mta": {
-      "lastRolledItem": "7LOyUvjO9Cx7rBYX",
+      "lastRolledItem": "IZHZSRfyr4d93oJy",
       "rollReturn": {
         "class": "Roll",
         "options": {},
         "dice": [],
-        "formula": "20d10x>=9cs>=8",
+        "formula": "14d10r<8x>=8cs>=8",
         "terms": [
           {
             "class": "Die",
@@ -5091,108 +5107,104 @@
               "flavor": null
             },
             "evaluated": true,
-            "number": 20,
+            "number": 14,
             "faces": 10,
             "modifiers": [
-              "x>=9",
+              "r<8",
+              "x>=8",
               "cs>=8"
             ],
             "results": [
               {
-                "result": 2,
+                "result": 8,
                 "active": true,
+                "exploded": true,
+                "success": true,
+                "count": 1
+              },
+              {
+                "result": 9,
+                "active": true,
+                "exploded": true,
+                "success": true,
+                "count": 1
+              },
+              {
+                "result": 10,
+                "active": true,
+                "exploded": true,
+                "success": true,
+                "count": 1
+              },
+              {
+                "result": 5,
+                "active": false,
+                "rerolled": true,
                 "success": false,
                 "count": 0
               },
               {
                 "result": 5,
-                "active": true,
+                "active": false,
+                "rerolled": true,
                 "success": false,
                 "count": 0
               },
               {
-                "result": 6,
+                "result": 2,
+                "active": false,
+                "rerolled": true,
+                "success": false,
+                "count": 0
+              },
+              {
+                "result": 9,
                 "active": true,
+                "exploded": true,
+                "success": true,
+                "count": 1
+              },
+              {
+                "result": 6,
+                "active": false,
+                "rerolled": true,
                 "success": false,
                 "count": 0
               },
               {
                 "result": 7,
-                "active": true,
-                "success": false,
-                "count": 0
-              },
-              {
-                "result": 3,
-                "active": true,
+                "active": false,
+                "rerolled": true,
                 "success": false,
                 "count": 0
               },
               {
                 "result": 8,
                 "active": true,
+                "exploded": true,
                 "success": true,
                 "count": 1
               },
               {
-                "result": 3,
-                "active": true,
-                "success": false,
-                "count": 0
-              },
-              {
                 "result": 5,
-                "active": true,
+                "active": false,
+                "rerolled": true,
                 "success": false,
                 "count": 0
               },
               {
                 "result": 2,
-                "active": true,
+                "active": false,
+                "rerolled": true,
                 "success": false,
                 "count": 0
               },
               {
-                "result": 1,
+                "result": 8,
                 "active": true,
-                "success": false,
-                "count": 0
-              },
-              {
-                "result": 7,
-                "active": true,
-                "success": false,
-                "count": 0
-              },
-              {
-                "result": 2,
-                "active": true,
-                "success": false,
-                "count": 0
-              },
-              {
-                "result": 6,
-                "active": true,
-                "success": false,
-                "count": 0
-              },
-              {
-                "result": 6,
-                "active": true,
-                "success": false,
-                "count": 0
-              },
-              {
-                "result": 6,
-                "active": true,
-                "success": false,
-                "count": 0
-              },
-              {
-                "result": 5,
-                "active": true,
-                "success": false,
-                "count": 0
+                "exploded": true,
+                "success": true,
+                "count": 1
               },
               {
                 "result": 10,
@@ -5203,6 +5215,19 @@
               },
               {
                 "result": 9,
+                "active": true,
+                "exploded": true,
+                "success": true,
+                "count": 1
+              },
+              {
+                "result": 2,
+                "active": true,
+                "success": false,
+                "count": 0
+              },
+              {
+                "result": 10,
                 "active": true,
                 "exploded": true,
                 "success": true,
@@ -5221,7 +5246,90 @@
                 "count": 0
               },
               {
-                "result": 6,
+                "result": 4,
+                "active": true,
+                "success": false,
+                "count": 0
+              },
+              {
+                "result": 7,
+                "active": true,
+                "success": false,
+                "count": 0
+              },
+              {
+                "result": 2,
+                "active": true,
+                "success": false,
+                "count": 0
+              },
+              {
+                "result": 10,
+                "active": true,
+                "exploded": true,
+                "success": true,
+                "count": 1
+              },
+              {
+                "result": 2,
+                "active": true,
+                "success": false,
+                "count": 0
+              },
+              {
+                "result": 7,
+                "active": true,
+                "success": false,
+                "count": 0
+              },
+              {
+                "result": 7,
+                "active": true,
+                "success": false,
+                "count": 0
+              },
+              {
+                "result": 9,
+                "active": true,
+                "exploded": true,
+                "success": true,
+                "count": 1
+              },
+              {
+                "result": 10,
+                "active": true,
+                "exploded": true,
+                "success": true,
+                "count": 1
+              },
+              {
+                "result": 10,
+                "active": true,
+                "exploded": true,
+                "success": true,
+                "count": 1
+              },
+              {
+                "result": 2,
+                "active": true,
+                "success": false,
+                "count": 0
+              },
+              {
+                "result": 4,
+                "active": true,
+                "success": false,
+                "count": 0
+              },
+              {
+                "result": 10,
+                "active": true,
+                "exploded": true,
+                "success": true,
+                "count": 1
+              },
+              {
+                "result": 7,
                 "active": true,
                 "success": false,
                 "count": 0
@@ -5231,30 +5339,36 @@
                 "active": true,
                 "success": false,
                 "count": 0
+              },
+              {
+                "result": 1,
+                "active": true,
+                "success": false,
+                "count": 0
               }
             ]
           }
         ],
-        "total": 3,
+        "total": 14,
         "evaluated": true
       }
     }
   },
   "_stats": {
-    "coreVersion": "14.370",
+    "coreVersion": "14.371",
     "systemId": "mta",
-    "systemVersion": "0.19.3",
-    "createdTime": 1796036793800,
-    "modifiedTime": 1796049662082,
-    "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+    "systemVersion": "0.19.1",
+    "createdTime": 1796745825175,
+    "modifiedTime": 1796760081558,
+    "lastModifiedBy": "7PofcLGhfk7WtV7L",
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": {
-      "worldId": "chicago-spiritorthe-return",
-      "uuid": "Actor.keX3TCTtjQJaOF5G",
-      "coreVersion": "14.370",
+      "worldId": "chronicle",
+      "uuid": "Actor.N0wve31aGYcS6egX",
+      "coreVersion": "14.371",
       "systemId": "mta",
-      "systemVersion": "0.19.3"
+      "systemVersion": "0.19.1"
     }
   }
 }

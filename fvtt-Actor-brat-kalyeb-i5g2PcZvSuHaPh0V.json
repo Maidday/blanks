@@ -1,5 +1,5 @@
 {
-  "folder": "og8wrDFlz15MmE5b",
+  "folder": "2f2UcrkKDkUscbQq",
   "name": "Брат Калєб",
   "type": "character",
   "img": "tokenizer/pc-images/brat_kal_b.Avatar.webp?1796036870285",
@@ -325,6 +325,16 @@
       {
         "name": "Прелюдия",
         "beats": 2,
+        "arcaneBeats": 0
+      },
+      {
+        "name": "гейн воли",
+        "beats": -5,
+        "arcaneBeats": 0
+      },
+      {
+        "name": "Миссия",
+        "beats": 8,
         "arcaneBeats": 0
       }
     ],
@@ -923,20 +933,20 @@
       "effects": [],
       "folder": null,
       "sort": 0,
-      "ownership": {
-        "default": 0
-      },
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036800219,
-        "modifiedTime": 1796036800219,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
+      },
+      "ownership": {
+        "default": 0
       }
     },
     {
@@ -988,20 +998,20 @@
       "effects": [],
       "folder": null,
       "sort": 0,
-      "ownership": {
-        "default": 0
-      },
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036800219,
-        "modifiedTime": 1796036800219,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
+      },
+      "ownership": {
+        "default": 0
       }
     },
     {
@@ -1053,20 +1063,20 @@
       "effects": [],
       "folder": null,
       "sort": 0,
-      "ownership": {
-        "default": 0
-      },
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036800219,
-        "modifiedTime": 1796036800219,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
+      },
+      "ownership": {
+        "default": 0
       }
     },
     {
@@ -1128,20 +1138,20 @@
       "effects": [],
       "folder": null,
       "sort": 0,
-      "ownership": {
-        "default": 0
-      },
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036800219,
-        "modifiedTime": 1796036800219,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
+      },
+      "ownership": {
+        "default": 0
       }
     },
     {
@@ -1198,20 +1208,20 @@
       "effects": [],
       "folder": null,
       "sort": 0,
-      "ownership": {
-        "default": 0
-      },
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036800219,
-        "modifiedTime": 1796036800219,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
+      },
+      "ownership": {
+        "default": 0
       }
     },
     {
@@ -1236,20 +1246,20 @@
       "effects": [],
       "folder": null,
       "sort": 0,
-      "ownership": {
-        "default": 0
-      },
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036800219,
-        "modifiedTime": 1796036800219,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
+      },
+      "ownership": {
+        "default": 0
       }
     },
     {
@@ -1274,20 +1284,20 @@
       "effects": [],
       "folder": null,
       "sort": 0,
-      "ownership": {
-        "default": 0
-      },
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036800219,
-        "modifiedTime": 1796036800219,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
+      },
+      "ownership": {
+        "default": 0
       }
     },
     {
@@ -1312,20 +1322,20 @@
       "effects": [],
       "folder": null,
       "sort": 0,
-      "ownership": {
-        "default": 0
-      },
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036800219,
-        "modifiedTime": 1796036800219,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
+      },
+      "ownership": {
+        "default": 0
       }
     },
     {
@@ -1350,20 +1360,20 @@
       "effects": [],
       "folder": null,
       "sort": 0,
-      "ownership": {
-        "default": 0
-      },
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036800219,
-        "modifiedTime": 1796036800219,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
+      },
+      "ownership": {
+        "default": 0
       }
     },
     {
@@ -1388,20 +1398,20 @@
       "effects": [],
       "folder": null,
       "sort": 0,
-      "ownership": {
-        "default": 0
-      },
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036800219,
-        "modifiedTime": 1796036800219,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
+      },
+      "ownership": {
+        "default": 0
       }
     },
     {
@@ -1426,20 +1436,20 @@
       "effects": [],
       "folder": null,
       "sort": 0,
-      "ownership": {
-        "default": 0
-      },
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036800219,
-        "modifiedTime": 1796036800219,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
+      },
+      "ownership": {
+        "default": 0
       }
     },
     {
@@ -1464,20 +1474,20 @@
       "effects": [],
       "folder": null,
       "sort": 0,
-      "ownership": {
-        "default": 0
-      },
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036800219,
-        "modifiedTime": 1796036800219,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
+      },
+      "ownership": {
+        "default": 0
       }
     },
     {
@@ -1502,20 +1512,20 @@
       "effects": [],
       "folder": null,
       "sort": 0,
-      "ownership": {
-        "default": 0
-      },
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036800219,
-        "modifiedTime": 1796036800219,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
+      },
+      "ownership": {
+        "default": 0
       }
     },
     {
@@ -1540,20 +1550,20 @@
       "effects": [],
       "folder": null,
       "sort": 0,
-      "ownership": {
-        "default": 0
-      },
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036800219,
-        "modifiedTime": 1796036800219,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
+      },
+      "ownership": {
+        "default": 0
       }
     },
     {
@@ -1575,11 +1585,6 @@
         "noSuccessesToDamage": false,
         "applyDefense": false,
         "damageType": "lethal",
-        "autofireModes": [
-          null,
-          null,
-          null
-        ],
         "strengthReq": 1,
         "traits": [],
         "diceBonus": 3,
@@ -1611,25 +1616,30 @@
         },
         "capacity": 14,
         "magazine": null,
-        "cartridge": "11mm"
+        "cartridge": "11mm",
+        "autofireModes": [
+          null,
+          null,
+          null
+        ]
       },
       "effects": [],
       "folder": null,
       "sort": 0,
-      "ownership": {
-        "default": 0
-      },
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036800219,
-        "modifiedTime": 1796036800219,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
+      },
+      "ownership": {
+        "default": 0
       }
     },
     {
@@ -1651,11 +1661,6 @@
         "noSuccessesToDamage": false,
         "applyDefense": true,
         "damageType": "lethal",
-        "autofireModes": [
-          null,
-          null,
-          null
-        ],
         "strengthReq": 3,
         "traits": [],
         "diceBonus": 1,
@@ -1680,25 +1685,30 @@
         "effects": [],
         "effectsActive": false,
         "specialEffects": [],
-        "weaponType": "Melee"
+        "weaponType": "Melee",
+        "autofireModes": [
+          null,
+          null,
+          null
+        ]
       },
       "effects": [],
       "folder": null,
       "sort": 0,
-      "ownership": {
-        "default": 0
-      },
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036800219,
-        "modifiedTime": 1796036800219,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
+      },
+      "ownership": {
+        "default": 0
       }
     },
     {
@@ -1750,20 +1760,20 @@
       "effects": [],
       "folder": null,
       "sort": 0,
-      "ownership": {
-        "default": 0
-      },
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036800219,
-        "modifiedTime": 1796036800219,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
+      },
+      "ownership": {
+        "default": 0
       }
     },
     {
@@ -1805,20 +1815,20 @@
       "effects": [],
       "folder": null,
       "sort": 0,
-      "ownership": {
-        "default": 0
-      },
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036800219,
-        "modifiedTime": 1796036800219,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
+      },
+      "ownership": {
+        "default": 0
       }
     },
     {
@@ -1843,20 +1853,20 @@
       "effects": [],
       "folder": null,
       "sort": 0,
-      "ownership": {
-        "default": 0
-      },
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036800219,
-        "modifiedTime": 1796036800219,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
+      },
+      "ownership": {
+        "default": 0
       }
     },
     {
@@ -1908,20 +1918,20 @@
       "effects": [],
       "folder": null,
       "sort": 0,
-      "ownership": {
-        "default": 0
-      },
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036800219,
-        "modifiedTime": 1796036800219,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
+      },
+      "ownership": {
+        "default": 0
       }
     },
     {
@@ -1946,20 +1956,20 @@
       "effects": [],
       "folder": null,
       "sort": 0,
-      "ownership": {
-        "default": 0
-      },
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036800219,
-        "modifiedTime": 1796036800219,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
+      },
+      "ownership": {
+        "default": 0
       }
     },
     {
@@ -1976,20 +1986,20 @@
       "effects": [],
       "folder": null,
       "sort": 0,
-      "ownership": {
-        "default": 0
-      },
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036800219,
-        "modifiedTime": 1796036800219,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
+      },
+      "ownership": {
+        "default": 0
       }
     },
     {
@@ -2006,20 +2016,20 @@
       "effects": [],
       "folder": null,
       "sort": 0,
-      "ownership": {
-        "default": 0
-      },
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036800219,
-        "modifiedTime": 1796036800219,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
+      },
+      "ownership": {
+        "default": 0
       }
     },
     {
@@ -2036,20 +2046,20 @@
       "effects": [],
       "folder": null,
       "sort": 0,
-      "ownership": {
-        "default": 0
-      },
       "flags": {},
       "_stats": {
-        "coreVersion": "14.370",
+        "coreVersion": "14.371",
         "systemId": "mta",
-        "systemVersion": "0.19.3",
-        "createdTime": 1796036800219,
-        "modifiedTime": 1796036800219,
-        "lastModifiedBy": "hPloxjOYmjmg2Ewe",
+        "systemVersion": "0.19.1",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
+      },
+      "ownership": {
+        "default": 0
       }
     }
   ],
@@ -2063,20 +2073,20 @@
     }
   },
   "_stats": {
-    "coreVersion": "14.370",
+    "coreVersion": "14.371",
     "systemId": "mta",
-    "systemVersion": "0.19.3",
-    "createdTime": 1796036800219,
-    "modifiedTime": 1796048670749,
-    "lastModifiedBy": "a2tJsUZ7IAv9NxJI",
+    "systemVersion": "0.19.1",
+    "createdTime": 1796745834664,
+    "modifiedTime": 1796760360292,
+    "lastModifiedBy": "M7w1QdytKsNbVPmw",
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": {
-      "worldId": "chicago-spiritorthe-return",
-      "uuid": "Actor.CBXbftvplXKgOswk",
-      "coreVersion": "14.370",
+      "worldId": "chronicle",
+      "uuid": "Actor.i5g2PcZvSuHaPh0V",
+      "coreVersion": "14.371",
       "systemId": "mta",
-      "systemVersion": "0.19.3"
+      "systemVersion": "0.19.1"
     }
   }
 }
